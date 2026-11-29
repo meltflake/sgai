@@ -145,6 +145,150 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v160',
+    title: '从AIAP毕业生到AI领导者',
+    titleEn: 'The AIAP Graduate Who Turned Into an AI Leader',
+    titleJa: 'AIAP卒業生からAIリーダーへ',
+    titleKo: 'AIAP 졸업생에서 AI 리더로',
+    speaker: 'Nick Yeo',
+    speakerTitle: '海尼根全球GenAI实验室负责人',
+    speakerTitleEn: "Head of Heineken's Global GenAI Lab",
+    speakerTitleJa: 'ハイネケングローバルGenAI実験室長',
+    speakerTitleKo: '하이네켄 글로벌 GenAI 실험실 책임자',
+    speakerType: 'industry',
+    date: '2026-11-28',
+    duration: '01:21',
+    summary: 'AIAP第二批毕业生尼克·耶奥从环境研究起步，经历金融审计工作，现领导海尼根全球GenAI实验室。',
+    summaryEn:
+      "AIAP Batch 2 graduate Nick Yeo began in environmental research, worked in finance and audit, and now leads Heineken's global GenAI lab.",
+    summaryJa:
+      'AIAP第二期卒業生ニック・ヨーは、環境研究から出発し、金融監査業務を経て、現在ハイネケングローバルGenAI実験室を率いています。',
+    summaryKo:
+      'AIAP 2기 졸업생 Nick Yeo는 환경 연구로부터 시작하여 금융 감사 업무를 거쳐, 현재 하이네켄 글로벌 GenAI 실험실을 이끌고 있습니다.',
+    whyItMatters: 'AIAP 第二批毕业生执掌海尼根全球 GenAI 实验室，为新加坡人才管道能否产出全球级 AI 领导者给出正面例证',
+    whyItMattersEn:
+      "An AIAP second-batch graduate leads Heineken's global GenAI laboratory, providing positive evidence that Singapore's talent pipeline can produce global-level AI leaders",
+    whyItMattersJa:
+      'AIAP第2期卒業生がハイネケンのグローバルGenAI実験室を率いることで、シンガポール人材パイプラインがグローバル級のAIリーダーを輩出できるかという問題に対して肯定的な例証を示しています。',
+    whyItMattersKo:
+      'AIAP 2기 졸업생이 Heineken 글로벌 GenAI 랩을 이끌며, 싱가포르 인재 파이프라인이 세계급 AI 리더를 배출할 수 있다는 긍정적 사례를 보여줍니다',
+    topic: 'AI 人才与教育',
+    topicEn: 'AI Talent & Education',
+    topicJa: 'AI 人材と教育',
+    topicKo: 'AI 인재와 교육',
+    youtubeUrl: 'https://www.youtube.com/watch?v=hqgUM33bXu8',
+    channel: 'AI Singapore',
+    addedAt: '2026-11-29',
+  },
+  {
+    id: 'v161',
+    title: 'Vivian Balakrishnan论AI学习与日常应用',
+    titleEn: 'Vivian Balakrishnan on treating AI as a learning exercise for daily use',
+    titleJa: 'Vivian BalakrishnanによるAI学習と日常応用',
+    titleKo: 'Vivian Balakrishnan의 AI 학습과 일상 활용',
+    speaker: 'Vivian Balakrishnan',
+    speakerTitle: '新加坡外交部长',
+    speakerTitleEn: 'Minister for Foreign Affairs, Singapore',
+    speakerTitleJa: 'シンガポール外交部長',
+    speakerTitleKo: '싱가포르 외교부 장관',
+    speakerType: 'government',
+    date: '2026-11-27',
+    duration: '02:28',
+    summary: '外交部长鼓励新加坡人实验和训练AI，使其在日常生活中有用。',
+    summaryEn:
+      'Foreign Minister Vivian Balakrishnan encourages Singaporeans to experiment with AI and train it for daily use.',
+    summaryJa: '外務省（MFA）大臣がシンガポール人にAIの実験と訓練を奨励し、日常生活での活用を推進しています。',
+    summaryKo:
+      '외교부（MFA） 장관이 싱가포르 국민에게 AI를 실험하고 훈련하도록 권장하여 일상생활에서 활용할 수 있도록 합니다.',
+    whyItMatters:
+      '外交部长在 SPH Media 的 Asia Future Summit 2026 闭幕对话上亲自喊话全民实验 AI，推动新加坡的 AI 战略从顶层政策转向全民日常实践',
+    whyItMattersEn:
+      "At the Asia Future Summit 2026 closing dialogue hosted by SPH Media, the Ministry of Foreign Affairs(MFA) Minister personally calls on the entire population to experiment with AI, advancing Singapore's AI strategy from top-level policy to nationwide daily practice",
+    whyItMattersJa:
+      '外務大臣がSPH MediaのAsia Future Summit 2026の閉幕対話で、全国民によるAI実験の実施を直接呼びかけ、シンガポールのAI戦略をトップダウン政策から全民による日常実践へと転換することを推進しています。',
+    whyItMattersKo:
+      '외교부（MFA） 장관이 SPH Media의 Asia Future Summit 2026 폐막 대화에서 직접 국민 모두에게 AI 실험을 촉구하며, 싱가포르의 AI 전략을 최상층 정책에서 국민 일상 실천으로 전환하도록 추진합니다',
+    topic: 'AI 战略与愿景',
+    topicEn: 'AI Strategy & Vision',
+    topicJa: 'AI 戦略とビジョン',
+    topicKo: 'AI 전략 및 비전',
+    youtubeUrl: 'https://www.youtube.com/watch?v=H8Ht6Sy3cTw',
+    channel: 'The Straits Times',
+    addedAt: '2026-11-29',
+  },
+  {
+    id: 'v162',
+    title: '马来西亚经济部长谈新柔特区规划',
+    titleEn: 'Malaysian Economic Minister on Johor-Singapore Economic Zone',
+    titleJa: 'マレーシア経済大臣が新ジョーホール特別地区の計画について語る',
+    titleKo: '말레이시아 경제부 장관, 조호르-싱가포르 특구 계획 논의',
+    speaker: 'Akmal Nasir',
+    speakerTitle: '马来西亚经济部长',
+    speakerTitleEn: 'Malaysian Economy Minister',
+    speakerTitleJa: 'マレーシア経済部長',
+    speakerTitleKo: '말레이시아 경제부 장관',
+    speakerType: 'government',
+    date: '2026-11-27',
+    duration: '12:21',
+    summary: '马来西亚经济部长讨论新柔特区蓝图推迟至2027年初，并探讨跨边界连接及美国芯片限制的经济影响。',
+    summaryEn:
+      'The Malaysian Economy Minister discussed the Johor-Singapore Special Economic Zone blueprint deferral to early 2027, and addressed cross-border connectivity and the economic impact of US chip import restrictions.',
+    summaryJa:
+      'マレーシア経済部長が、ジョホール・シンガポール特別経済区の青写真の2027年初への延期について論議し、国境を越えた接続とアメリカのチップ制限の経済的影響について探討しました。',
+    summaryKo:
+      '말레이시아 경제부 장관이 조호르-싱가포르 특구 청사진 연기(2027년 초로)와 국경 간 연결성, 미국 반도체 제한의 경제적 영향을 논의합니다.',
+    whyItMatters: '蓝图为纳入新加坡反馈推迟至 2027 年初，可见新柔特区走向仍由新加坡拍板，美国芯片限制也已绕不开',
+    whyItMattersEn:
+      "The blueprint incorporating Singapore feedback has been postponed to early 2027, indicating that the Singapore-Johor Special Economic Zone's direction is still decided by Singapore, and US chip restrictions cannot be avoided",
+    whyItMattersJa:
+      '青写真がシンガポールのフィードバック組み込みのため2027年初まで延期されたことから見て、シンガポール・ジョホール特別経済区の方向性がいまだシンガポール主導で決定され、米国のチップ制限も避けられないことが分かります。',
+    whyItMattersKo:
+      '청사진이 싱가포르 피드백을 반영하여 2027년 초로 연기되었으며, 싱가포르-조호르 특구의 방향이 여전히 싱가포르가 결정함을 보여줍니다. 미국 칩 제한도 이미 피할 수 없습니다',
+    topic: '国际合作与对标',
+    topicEn: 'International Cooperation & Benchmarking',
+    topicJa: '国際協力とベンチマーク',
+    topicKo: '국제 협력과 벤치마크',
+    youtubeUrl: 'https://www.youtube.com/watch?v=3ABjThGy2Pw',
+    channel: 'The Straits Times',
+    addedAt: '2026-11-29',
+  },
+  {
+    id: 'v163',
+    title: '从 AIAP 学员到海尼根 GenAI 负责人',
+    titleEn: 'From AIAP Graduate to Leading GenAI at Heineken',
+    titleJa: 'AIAP学員からハイネケン GenAI責任者へ',
+    titleKo: 'AIAP 교육생에서 하이네켄 GenAI 책임자로',
+    speaker: 'Nick Yeo',
+    speakerTitle: '海尼根生成 AI 负责人',
+    speakerTitleEn: 'Head of Generative AI, Heineken',
+    speakerTitleJa: 'ハイネケン生成 AI責任者',
+    speakerTitleKo: '하이네켄 생성 AI 책임자',
+    speakerType: 'industry',
+    date: '2026-11-27',
+    duration: '01:21',
+    summary: 'AIAP 第二期学员 Nick Yeo 分享其从环境研究到领导海尼根生成 AI 项目的职业历程。',
+    summaryEn:
+      'AIAP Batch 2 graduate Nick Yeo discusses his journey from environmental research to leading generative AI initiatives at Heineken.',
+    summaryJa:
+      'AIAP第2期学員のNick Yeoが、環境研究からハイネケン生成 AIプロジェクトの主導までの職業経歴をシェアしました。',
+    summaryKo:
+      'AIAP 2기 교육생 Nick Yeo는 환경 연구 분야에서 하이네켄 생성 AI 프로젝트를 이끌기까지의 경력을 공유합니다.',
+    whyItMatters: 'AIAP 二期学员出任海尼根 GenAI 负责人，印证学徒制而非学历背景是新加坡 AI 人才供给的核心路径',
+    whyItMattersEn:
+      "An AIAP second-cohort trainee takes the role of Heineken GenAI lead, confirming that apprenticeship training, not academic credentials, is Singapore's core pathway for AI talent supply",
+    whyItMattersJa:
+      'AIAP第2期研修生がハイネケンのGenAI責任者に就任したことで、シンガポールのAI人材供給では、学位背景ではなく見習い制度こそが中核的な道筋であることが実証されています。',
+    whyItMattersKo:
+      'AIAP 2기 졸업생이 Heineken GenAI 담당자로 임명되며, 학력 배경이 아닌 도제 제도가 싱가포르 AI 인재 공급의 핵심 경로임을 입증합니다',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=ARRxFCsDJdI',
+    channel: 'AI Singapore',
+    addedAt: '2026-11-29',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',
