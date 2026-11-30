@@ -145,6 +145,42 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v164',
+    title: 'AI何时应该让位给医生?',
+    titleEn: 'When should AI step aside for doctors?',
+    titleJa: 'AIはいつ医者に判断を委ねるべきか？',
+    titleKo: 'AI는 언제 의사에게 자리를 내주어야 합니까?',
+    speaker: 'Ong Ye Kung',
+    speakerTitle: '新加坡卫生部长',
+    speakerTitleEn: 'Minister for Health, Singapore',
+    speakerTitleJa: 'シンガポール衛生大臣',
+    speakerTitleKo: '싱가포르 보건부 장관',
+    speakerType: 'government',
+    date: '2026-11-29',
+    duration: '00:27',
+    summary: '卫生部长翁永武解释AI在医疗中需要明确目的,以及如何定义医生和AI的角色以支持而非替代人类判断。',
+    summaryEn:
+      'Health Minister Ong Ye Kung explains why AI must serve a clear purpose in healthcare and how the roles of doctors and AI must be carefully defined to support, not replace, human judgment.',
+    summaryJa:
+      '保健省長（MOH）オンヨンウ氏は、医療分野でのAIは明確な目的が必要であること、ならびに医者とAIの役割を、人間の判断を支援する（代替ではなく）ものとして定義する方法について説明しています。',
+    summaryKo:
+      '보건부（MOH） 장관 웅영우는 의료 분야에서 AI가 명확한 목적을 가져야 하며, 인간의 판단을 대체하지 않고 지원하기 위해 의사와 AI의 역할을 어떻게 정의해야 하는지 설명했습니다.',
+    whyItMatters: '翁永武以卫生部长身份公开定调,新加坡医疗 AI 的采用门槛将是角色是否清晰界定,而非技术能力上限',
+    whyItMattersEn:
+      "As Minister of Health(MOH), Ong Ye Kung has publicly stated that the adoption threshold for Singapore's healthcare AI will be whether roles are clearly defined, rather than technical capability limits.",
+    whyItMattersJa:
+      'オン・ヨン・ウーが保健省（MOH）大臣の立場で公開的に定調を述べた。シンガポール医療 AI の採用のしきい値は、技術能力の上限ではなく、役割が明確に定義されているかどうかになるという。',
+    whyItMattersKo:
+      '웅영우 보건부（MOH）장관은 싱가포르 의료 AI의 도입 기준이 역할의 명확한 규정 여부일 것이며, 기술 역량의 한계가 아님을 공개 입장으로 밝혔습니다.',
+    topic: 'AI 治理与监管',
+    topicEn: 'AI Governance & Regulation',
+    topicJa: 'AI ガバナンスと規制',
+    topicKo: 'AI 거버넌스와 규제',
+    youtubeUrl: 'https://www.youtube.com/watch?v=C1GhrJpd1S8',
+    channel: 'govsg',
+    addedAt: '2026-11-30',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',

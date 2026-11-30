@@ -14560,6 +14560,28 @@ export const videoTranscripts: Record<string, VideoTranscript> = {
     translationSource: 'claude',
     translationModel: 'haiku',
   },
+  v164: {
+    videoId: 'v164',
+    youtubeId: 'C1GhrJpd1S8',
+    captionLanguage: 'en',
+    fetchedAt: '2026-11-30',
+    source: 'youtube-subtitles',
+    paragraphs: [
+      '无论我们在医院中为AI做什么，都必须以用例为中心。用例是指我们希望AI实现某个特定目的，同时也要考虑如何将其融入工作流程。AI何时启动？AI何时停止？人类医生何时接管？所有这些都需要经过有意识的设计。你不能仅因为技术存在就部署它。',
+    ],
+    paragraphsEn: [
+      "Whatever we do for AI in the hospitals has to be use case centric. Use case in the sense that we want the AI to achieve a certain purpose, but also how to work it into the workflow. When does AI start? When does AI stop? When does a human doctor takes over? All that need to be designed consciously. You don't just implement it because the technology is there.",
+    ],
+    paragraphsKo: [
+      '병원에서 AI로 무엇을 하든 반드시 사용 사례를 중심으로 해야 합니다. 사용 사례란 우리가 AI를 통해 달성하고자 하는 특정한 목적을 의미하며, 동시에 이를 업무 흐름에 어떻게 통합할지 고려해야 합니다. AI는 언제 시작되어야 합니까? AI는 언제 중단되어야 합니까? 의사는 언제 개입해야 합니까? 이 모든 것은 의도적인 설계를 통해 이루어져야 합니다. 기술이 존재한다는 이유만으로는 이를 배포할 수 없습니다.',
+    ],
+    paragraphsJa: [
+      '病院におけるAI活用について何をするにしても、すべてはユースケース中心である必要があります。ユースケースとは、AIが特定の目的を実現することを望む一方で、それをワークフローにどのように統合するかを考慮することを意味します。AIはいつ起動するのか？AIはいつ停止するのか？人間の医師はいつ引き継ぐのか？これらすべてについて、意識的な設計が必要です。単に技術が存在するという理由だけで、それを導入することはできません。',
+    ],
+    translatedAt: '2026-11-30',
+    translationSource: 'claude',
+    translationModel: 'haiku',
+  },
 };
 
 export function getVideoTranscript(videoId: string): VideoTranscript | undefined {
