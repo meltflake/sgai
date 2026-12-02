@@ -73,7 +73,7 @@
   "closing-speech-by-s-iswaran-2nd-reading-eta-bill": {
     "reason": "pre-floor",
     "date": "2021-02-01",
-    "decidedAt": "2026-11-18"
+    "decidedAt": "2026-11-06"
   },
   "closing-speech-by-sms-janil-puthucheary-at-the-2nd-reading-of-cybersecurity-amendment-bill": {
     "reason": "pre-floor",
@@ -92,8 +92,8 @@
   },
   "mas--building-trusted-foundations-for-digital-finance": {
     "reason": "non-ai",
-    "decidedAt": "2026-11-18",
-    "note": "The speech addresses digital finance infrastructure, tokenization, digital assets, digital money, and distributed ledger"
+    "decidedAt": "2026-11-11",
+    "note": "The speech focuses entirely on digital finance infrastructure—tokenization, digital assets, stablecoins, CBDCs, distribu"
   },
   "mas--connecting-capital-and-opportunity-building-a-trusted-growth-capital-ecosystem": {
     "reason": "non-ai",
@@ -157,8 +157,8 @@
   },
   "mas--opening-address-by-mr-marcus-lim-amd-mas-at-the-gaip-insurance-case-competition-2026-dinner": {
     "reason": "non-ai",
-    "decidedAt": "2026-11-22",
-    "note": "The speech substantively concerns insurance industry challenges, protection gaps, and consumer trust; AI is mentioned on"
+    "decidedAt": "2026-11-06",
+    "note": "The speech focuses on insurance protection gaps and consumer behaviour; AI is mentioned once in line 29 as one of severa"
   },
   "mas--opening-of-nasdaq-new-office-in-singapore": {
     "reason": "non-ai",
@@ -392,8 +392,8 @@
   },
   "moh--community-support-services-to-address-gaming-disorder-among-young-adults": {
     "reason": "non-ai",
-    "decidedAt": "2026-11-18",
-    "note": "Parliamentary question addresses gaming disorder and online safety regulation (age verification, app store safeguards), "
+    "decidedAt": "2026-11-06",
+    "note": "Document addresses gaming disorder prevention and youth support services through counselling programs and app store age-"
   },
   "moh--corrective-measures-taken-to-address-findings-observed-in-auditor-general-s-report-for-2025-2026": {
     "reason": "non-ai",
@@ -7865,6 +7865,11 @@
     "decidedAt": "2026-11-24",
     "note": "The speech reports Singapore-China bilateral cooperation on trade services, finance linkages, and public health; 'scienc"
   },
+  "pmo--dpm-gan-kim-yong-dialogue-at-the-sph-asia-future-summit-2026": {
+    "reason": "non-ai",
+    "decidedAt": "2026-12-02",
+    "note": "The speech is fundamentally about ASEAN cooperation, trust, and Singapore's regional economic role; AI chips and compute"
+  },
   "pmo--dpm-gan-kim-yong-opening-remarks-at-the-20th-jcbc": {
     "reason": "pre-floor",
     "date": "2024-11-11",
@@ -10709,25 +10714,5 @@
     "reason": "pre-floor",
     "date": "2016-11-09",
     "decidedAt": "2026-08-03"
-  },
-  "closing-speech-by-s-iswaran-2nd-reading-eta-bill": {
-    "reason": "pre-floor",
-    "date": "2021-02-01",
-    "decidedAt": "2026-11-06"
-  },
-  "mas--opening-address-by-mr-marcus-lim-amd-mas-at-the-gaip-insurance-case-competition-2026-dinner": {
-    "reason": "non-ai",
-    "decidedAt": "2026-11-06",
-    "note": "The speech focuses on insurance protection gaps and consumer behaviour; AI is mentioned once in line 29 as one of severa"
-  },
-  "moh--community-support-services-to-address-gaming-disorder-among-young-adults": {
-    "reason": "non-ai",
-    "decidedAt": "2026-11-06",
-    "note": "Document addresses gaming disorder prevention and youth support services through counselling programs and app store age-"
-  },
-  "mas--building-trusted-foundations-for-digital-finance": {
-    "reason": "non-ai",
-    "decidedAt": "2026-11-11",
-    "note": "The speech focuses entirely on digital finance infrastructure—tokenization, digital assets, stablecoins, CBDCs, distribu"
   }
 }
