@@ -145,6 +145,43 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v165',
+    title: '工会副秘书长Patrick Tay谈新加坡就业与2027年前景',
+    titleEn: 'Labour MP Patrick Tay on layoffs, job hugging and the 2027 job market outlook',
+    titleJa: '工会副秘書長パトリック・テイがシンガポール雇用と2027年の展望について語る',
+    titleKo: 'NTUC 부비서장 Patrick Tay, 싱가포르 고용 및 2027년 전망 논의',
+    speaker: 'Patrick Tay',
+    speakerTitle: '全国工会联合会副秘书长、先驱集选区议员',
+    speakerTitleEn: 'NTUC Assistant Secretary-General and Member of Parliament for Pioneer SMC',
+    speakerTitleJa: '全国工会連合会副秘書長、パイオニアGRC議員',
+    speakerTitleKo: 'NTUC 부비서장, Pioneer GRC 의원',
+    speakerType: 'government',
+    date: '2026-12-02',
+    duration: '44:31',
+    summary:
+      '新加坡经济增长预期下,却面临裁员、招聘谨慎和AI冲击导致的就业焦虑。讨论为何这些压力正压挤应届毕业生和中职专业人士的机会。',
+    summaryEn:
+      'Singapore experiences job market anxiety from layoffs, cautious hiring, and AI disruption. Patrick Tay discusses why these pressures disadvantage fresh graduates and mid-career professionals.',
+    summaryJa:
+      'シンガポール経済の成長見通しの中で、人員削減、採用の慎重さ、及びAIの衝撃に起因する雇用不安に直面しています。これらの圧力が応届卒業生と中職専門職の機会をいかに圧迫しているのかについて論じています。',
+    summaryKo:
+      '싱가포르는 경제 성장이 예상되는 가운데서도 감원, 신중한 채용, AI 충격으로 인한 고용 불안감에 직면하고 있습니다. 이러한 압력이 신입 졸업생과 직업 전문가들의 기회를 압박하는 이유를 논의합니다.',
+    whyItMatters: '经济增长预测达 6%，却掩不住裁员焦虑，暴露 NTUC 要在推广 AI 与稳住劳动力信心之间两线作战',
+    whyItMattersEn:
+      'Economic growth forecast reaches 6%, yet cannot hide retrenchment anxiety, revealing that NTUC must wage a two-front battle—promoting AI while maintaining workforce confidence',
+    whyItMattersJa:
+      '経済成長予測が 6% に達する一方で、人員削減への不安は隠しようがなく、NTUC が AI 推進と労働力の信心維持の間で二正面作戦を展開する必要が浮き彫りになった。',
+    whyItMattersKo:
+      '경제성장 예측이 6%에 달했으나 감원 불안감을 감출 수 없으며, 이는 NTUC가 AI 추진과 노동력 신뢰 유지 사이에서 양면 전투를 벌여야 함을 드러냅니다.',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=yoQ0fMwErK8',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-03',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',
