@@ -538,5 +538,71 @@
     "reason": "non-sg",
     "decidedAt": "2026-11-21",
     "ref": "score 2: This is a South Korea-only exam-security story with no Singapore link, and AI appears only as the feared cheating method, not as policy or adoption news."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/malaysia-asks-us-names-firms-import-nvidia-chips-6595596",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: Malaysia's request for US chip-customer data is a national enforcement move on export controls, but it is mainly about Malaysia, with Singapore appearing only via a linked firm under probe."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/beyond-our-control-anthropic-openai-ceos-call-reining-advanced-ai-systems",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: Anthropic and OpenAI's CEOs made concrete safety moves (a model pretraining delay, a call for government halt powers) that will shape global frontier-AI governance debates Singapore follows, "
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: The story is about Nvidia chip export-control evasion tracked to Taiwan and Malaysia, with no substantial Singapore angle."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: This is fresh news on a major US congressional probe into Nvidia chip export controls and China smuggling, significant for global AI chip policy but with no Singapore connection in the text."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/japans-data-centre-boom-urban-revolt-6584226",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: Reports on resident backlash against Japan's AI-driven data centre boom and a resulting government regulatory review, useful as international comparison but not a concrete Singapore policy ac"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/companies-markets/spacex-wins-government-approval-launch-space-data-centres",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: This is a US FCC regulatory approval letting SpaceX launch orbital AI data centres, a first-of-its-kind global infrastructure milestone but with no Singapore connection."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/alice-huang-linked-firms-listed-us270-million-ai-servers-china-records-show",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 2: The report is an investigation into China-based financing of AI servers, with the Singapore-registered Megaspeed named only as background on Alice Huang."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/tech-stocks-jensen-huang-nvidia-rally-reverses-6580451",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 1: This is a regional stock-market report about Asian tech shares after Jensen Huang's return to Nvidia, with no Singapore angle and no AI policy or ecosystem content."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-03",
+    "ref": "score 4: Nvidia's CEO admitted under oath to Congress that AI chips reached China, a major US export-control and national-security story that only mentions Singapore in passing."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-public-ai-service-dec-15-6597936",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-03",
+    "ref": "score 4: South Korea's presidentially-backed launch of a sovereign public AI service across government functions is a first-of-its-kind national deployment, even though it has no direct Singapore link"
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-03",
+    "ref": "score 4: A new national-level Ministry of Education framework on AI literacy in China's schools, useful as an international benchmark but not Singapore news itself."
   }
 ]

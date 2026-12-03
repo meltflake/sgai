@@ -46,6 +46,26 @@ export interface Signal {
 
 export const signals: Signal[] = [
   {
+    id: 'sig-20261126-nvidia-halts-sea-chip-shipments',
+    date: '2026-11-26',
+    title: '英伟达暂停向新加坡等东南亚四国发货芯片',
+    titleEn: 'Nvidia suspends chip shipments to Singapore and other Southeast Asian countries',
+    titleJa: 'NVIDIA、シンガポール等東南アジア四ヶ国へのチップ出荷を一時停止',
+    titleKo: 'NVIDIA, 싱가포르 등 동남아 4개국으로 칩 발송 중단',
+    whyItMatters:
+      '英伟达经 Dell、Supermicro 切断对新加坡等四国芯片供货，暴露其 AI 枢纽定位仍受美国出口管制摆布而非自主可控',
+    whyItMattersEn:
+      'Nvidia severed chip supplies to Singapore and three other countries via Dell and Supermicro, exposing that its AI hub positioning remains under U.S. export control rather than being autonomous.',
+    whyItMattersJa:
+      'NVIDIAがDellおよびSupermicroを通じてシンガポール等4ヶ国へのチップ供給を遮断したことは、シンガポールのAIハブとしての地位が依然として米国の輸出管制に操られており、自主的に統制可能でないことを露呈しています',
+    whyItMattersKo:
+      '엔비디아가 델(Dell), 슈퍼마이크로(Supermicro)를 거쳐 싱가포르 등 4개국에 반도체 공급을 차단했으며, 이는 싱가포르의 AI 허브 위상이 여전히 미국 수출 규제에 종속되어 자주적 통제를 갖지 못함을 드러냈습니다',
+    sourceUrl: 'https://www.channelnewsasia.com/asia/nvidia-halts-chip-shipments-southeast-asia-6584351',
+    sourceName: 'CNA',
+    topicIds: ['infrastructure-research', 'national-security', 'international'],
+    addedAt: '2026-12-03',
+  },
+  {
     id: 'sig-20261120-mistral-singapore-apac-headquarters',
     date: '2026-11-20',
     title: 'Mistral 新加坡设亚太总部及科学枢纽',
