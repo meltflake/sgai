@@ -145,6 +145,43 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v166',
+    title: '新加坡漫展：人类艺术品获高溢价',
+    titleEn: 'Human artwork draws premium amid AI rise',
+    titleJa: 'シンガポール・マンガ展：人類芸術作品が高いプレミアムを獲得',
+    titleKo: '싱가포르 만화 전시회: 인간 예술 작품 고가 거래',
+    speaker: 'Beatrice Yap',
+    speakerTitle: '记者',
+    speakerTitleEn: 'Journalist',
+    speakerTitleJa: '記者',
+    speakerTitleKo: '기자',
+    speakerType: 'industry',
+    date: '2026-12-05',
+    duration: '01:46',
+    summary:
+      '随着人工智能发展，原创人类艺术品需求增长30%，部分作品售价超S$30,000。收藏者越来越看重作品的人类创意价值。',
+    summaryEn:
+      "Demand for human-created artwork has risen 30% amid AI's growth, with pieces selling for over S$30,000. Collectors increasingly value the human touch in creative works.",
+    summaryJa:
+      'AIの発展に伴い、人間による創作芸術作品への需要が30%増加し、一部の作品の販売価格はS$30,000を超えています。コレクターはますます作品の人間的創意の価値を重視しています。',
+    summaryKo:
+      '인공지능이 발전함에 따라 창작 인간 예술 작품의 수요가 30% 증가하고 있으며, 일부 작품은 싱가포르 달러 30,000을 초과하는 가격에 거래되고 있습니다. 수집가들은 작품의 인간 창작 가치를 점점 더 중시하고 있습니다.',
+    whyItMatters: '需求增长 30% 显示，AI 越普及，人类原创稀缺性溢价越高，是新加坡推广 AI 时需正视的反向市场信号',
+    whyItMattersEn:
+      'A 30% demand increase indicates that as AI becomes more prevalent, the premium for human-created scarcity rises—a counter-market signal Singapore must directly confront when promoting AI.',
+    whyItMattersJa:
+      '需要の 30% 増加は、AI が普及するほど人間による創作の希少性プレミアムが高まることを示しており、シンガポールが AI を推進する際に直視する必要がある逆向き市場信号です。',
+    whyItMattersKo:
+      '수요 증가 30%는 AI가 보편화될수록 인간 창작의 희소성 프리미엄이 높아진다는 것을 보여줍니다. 이는 싱가포르가 AI를 추진할 때 정면으로 직시해야 할 역방향 시장 신호입니다.',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=kA9zxbYeWWM',
+    channel: 'CNA',
+    addedAt: '2026-12-06',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',

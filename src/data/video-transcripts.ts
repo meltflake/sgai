@@ -14560,6 +14560,32 @@ export const videoTranscripts: Record<string, VideoTranscript> = {
     translationSource: 'claude',
     translationModel: 'haiku',
   },
+  v166: {
+    videoId: 'v166',
+    youtubeId: 'kA9zxbYeWWM',
+    captionLanguage: 'en',
+    fetchedAt: '2026-12-06',
+    source: 'youtube-subtitles',
+    paragraphs: [
+      '原创人类创作的艺术品需求上升了多达30%，一些作品价格超过30,000新加坡元。新加坡艺术家表示，他们看到了对人类创作作品的兴趣不断增长，同时人工智能生成内容也在增加。Beatrice Yap从新加坡漫展带来了更多报道。[音乐] 「来吧，猫。」「彼得·帕克在哪里？」「你友好的邻居蜘蛛侠现在离家更近了。」面具后的是22岁的Nero Omar，他与朋友一起制作了自己的粉丝电影。用仅仅1000美元让这位超级英雄在新加坡活灵活现绝非易事。这部电影的制作中没有使用人工智能，因为对于这位年轻的电影制作人来说，快乐在于创意过程本身。',
+      '「我爱他，不仅因为我认为他是一个非常人性化、脚踏实地的超级英雄，呃，而且因为他某种程度上给了我一份职业。他，他把我引入了艺术领域，我爱上了整个过程。」「这种人类的触感是一种宝贵的商品。」新加坡艺术家Stanley Lau曾与Marvel和DC合作，表示对手工作品的需求正在增长。「我意识到，在过去的五年里，由于人工智能，许多人厌倦了看假的东西，更多人开始收购原创艺术作品。所以我确实看到了原创艺术收藏的兴起。这是一件好事。」粉丝愿意为此支付溢价，Stanley的作品价格超过30,000美元。对于这里许多人来说，艺术超越了价格标签。这是关于每件作品背后的人。',
+    ],
+    paragraphsEn: [
+      'Demand for original human created artwork has risen by as much as 30% with some pieces fetching more than 30,000 Singapore dollars. Singapore artists say that they are seeing growing interest in human-made works and with the rise of AI generated content. Beatrice Yap with more from the Singapore Comic Con. [music] >> Come on, cat. >> Where is Peter Parker? >> Your friendly neighborhood Spider-Man just got a little closer to home. Behind the mask is 22-year-old Nero Omar who teamed up with friends to make his very own fan film. And with just $1,000 bringing the superhero to life in Singapore was no easy feat. No AI was used in the making of this film because for the young filmmaker the joy lies in the creative process itself.',
+      ">> Not only do I just love him because I think he's a very human and and down-to-earth superhero, um but because he's kind of given me a career. Like he is he introduced me into the arts and I fell in love with the process of it all. >> That human touch is a valuable commodity. Singaporean artist Stanley Lau, who's worked with Marvel and DC, says demand for handmade pieces is growing. >> I realized that in the past five years because of AI many people got tired of looking at fake stuff and more people start to jump into the original art collections. So I do see the rise of original art collecting. So that's a good thing. >> Fans are willing to pay a premium with Stanley's work fetching more than $30,000. For many here art goes beyond the price tag. It's about the humans behind every piece.",
+    ],
+    paragraphsKo: [
+      '오리지널 인간 창작 미술품에 대한 수요가 최대 30% 증가했으며, 일부 작품의 가격은 30,000싱가포르 달러를 넘고 있습니다. 싱가포르 미술가들은 인간 창작 작품에 대한 관심이 계속 증가하는 가운데 인공지능 생성 콘텐츠도 증가하고 있다고 말했습니다. Beatrice Yap이 싱가포르 만화 이벤트에서 더 많은 보도를 전해왔습니다. [음악] 「이리 와, 고양이.」 「피터 파커는 어디에?」 「너의 친근한 이웃 스파이더맨이 지금 더 가깝습니다.」 가면 뒤의 사람은 22세의 Nero Omar로, 그는 친구들과 함께 자신의 팬 영화를 제작했습니다. 단 1000달러로 이 슈퍼히어로를 싱가포르에서 생생하게 표현하기는 결코 쉽지 않습니다. 이 영화는 제작 과정에서 인공지능을 사용하지 않았는데, 이 젊은 영화 제작자에게는 행복이 창의적인 과정 자체에 있기 때문입니다.',
+      '「나는 그를 사랑합니다. 그가 매우 인간적이고 현실적인 슈퍼히어로라고 생각하기 때문만은 아니고, 어, 그가 어떤 의미에서 나에게 직업을 주었기 때문입니다. 그, 그가 나를 미술 분야에 소개했고, 나는 전체 과정을 사랑하게 되었습니다.」 「이러한 인간적 감각은 귀중한 상품입니다.」 싱가포르 미술가인 Stanley Lau는 Marvel과 DC와 협력한 적이 있으며, 수공예 작품에 대한 수요가 증가하고 있다고 말했습니다. 「나는 깨달았습니다. 지난 5년 동안 인공지능 때문에 많은 사람들이 가짜 것을 보는 것에 지쳐 있고, 더 많은 사람들이 오리지널 미술 작품을 수집하기 시작했습니다. 따라서 나는 오리지널 미술 수집의 증가를 정말 목격했습니다. 이것은 좋은 일입니다.」 팬들은 이에 대해 프리미엄을 지불하려고 하며, Stanley의 작품 가격은 30,000달러를 넘고 있습니다. 여기 많은 사람들에게 미술은 가격표를 초월합니다. 이것은 각 작품 뒤에 있는 사람에 관한 것입니다.',
+    ],
+    paragraphsJa: [
+      '人間が創作した芸術作品への需要は最大30%増加し、いくつかの作品は30,000シンガポール・ドルを超える価格が付いています。シンガポール の芸術家たちは、人間が創作した作品への関心が高まり続ける一方で、AI生成コンテンツも増加していると述べています。ベアトリス・ヤップがシンガポール・コミック・コンからさらに詳しい報告をもたらしました。[音楽]「さあ、来いよ、ネコ。」「ピーター・パーカーはどこだ?」「君の友好的な隣人スパイダーマンが今、家に近いよ。」マスクの背後にいるのは22歳のネロ・オマルで、彼は友人たちと一緒に自分自身のファン映画を制作しました。たったの1000ドルでこのスーパーヒーローをシンガポールで生き生きと現すのは容易なことではありません。この映画の制作にはAIが使用されていません。なぜなら、この若い映画製作者にとって、喜びは創作プロセス自体にあるからです。',
+      '「彼を愛しています。彼が非常に人間らしく、足を地につけたスーパーヒーローだと思うからだけではなく、彼はある意味で私にキャリアを与えてくれたからです。彼が、彼が、私を芸術の分野に導いてくれて、私はプロセス全体に虜になりました。」「このような人間的なタッチは、貴重な商品です。」シンガポール の芸術家スタンレー・ラウはマーベルやDCと協力してきており、手工芸作品への需要が増加していると述べています。「私は気づいています。過去5年間で、AIのため、多くの人が偽のものを見ることに疲れてきました。そしてより多くの人がオリジナルの芸術作品を購入し始めています。ですから、私は本当にオリジナルアート収集の興起を見ています。これは良いことです。」ファンはこれに対してプレミアムを支払う意思があり、スタンレーの作品は30,000米ドルを超える価格が付いています。ここの多くの人々にとって、芸術は価格を超えています。それはそれぞれの作品の背後にいる人についてです。',
+    ],
+    translatedAt: '2026-12-06',
+    translationSource: 'claude',
+    translationModel: 'haiku',
+  },
 };
 
 export function getVideoTranscript(videoId: string): VideoTranscript | undefined {
