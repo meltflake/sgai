@@ -811,4 +811,25 @@ export const autoDiscovered: AutoDiscoveredEntry[] = [
     sourceUrl: 'https://aisingapore.org/ai-in-finance-global-challenge-startup-grant-awardee/',
     discoveredAt: '2026-09-04',
   },
+  {
+    title: '英伟达CEO詹森·黄承认芯片被转向中国,推翻多年否认',
+    titleEn: 'Jensen Huang says Nvidia chips were diverted to China, reversing denials',
+    titleJa: 'NVIDIA CEO ジェンセン・フアン、チップが中国に転向されたことを認める、多年の否定を推翻',
+    titleKo: 'Nvidia CEO Jensen Huang, 칩 중국 전향 인정...다년간 부인 뒤집다',
+    description:
+      '英伟达首席执行官詹森·黄在美国国会作证时承认,该公司的人工智能芯片被转向中国,推翻了多年来关于此类违规未曾发生的否认。这一承认发生在黄因婚外情而被罢免11天后。美国当局长期以来对英伟达产品的黑市表示担忧,该黑市在美国2022年限制对华销售AI芯片后出现。',
+    descriptionEn:
+      "Nvidia CEO Jensen Huang acknowledged under oath that the company's AI chips were diverted to China, reversing years of denials that such breaches occurred. This admission came after Huang's 11-day ouster over extramarital affairs. US authorities have long expressed concerns about the black market for Nvidia's products, which emerged after the US restricted AI chip sales to China in 2022.",
+    descriptionJa:
+      'NVIDIA CEO ジェンセン・フアンが米国議会での証言時に、同社のAIチップが中国に転向されたことを認め、そのような違反が発生しなかったという多年間の否定を推翻した。この認識は、フアンが不倫により罷免されてから11日後に起きた。米国当局は長期間にわたってNVIDIA製品の闇市場について懸念を表明してきており、その闇市場は米国が2022年に中国へのAIチップ販売を制限した後に出現した。',
+    descriptionKo:
+      'Nvidia 최고경영자 Jensen Huang이 미국 국회에 증언하면서 해당 회사의 인공지능 칩이 중국으로 전향되었다고 인정했으며, 이는 그러한 위반 행위가 발생하지 않았다는 다년간의 부인을 뒤집는 것입니다. 이번 인정은 Huang이 혼외정사를 이유로 해임된 지 11일 후에 발생했습니다. 미국 당국은 오랫동안 Nvidia 제품의 암시장에 대해 우려를 제기해왔습니다. 이 암시장은 2022년 미국이 중국으로의 AI 칩 판매를 제한한 후에 나타났습니다.',
+    category: '独角兽',
+    confidence: 'low',
+    sourceUrl:
+      'https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials',
+    discoveredAt: '2026-12-07',
+    reasonForLowConfidence:
+      'Article covers Nvidia, a US-based semiconductor company and US legislative proceedings. Not related to Singapore AI startup ecosystem companies, funding rounds, exits, or investment institutions. While Singapore is mentioned (prosecutors reference), primary subject is a US company and US political matter outside the Singapore AI ecosystem scope.',
+  },
 ];
