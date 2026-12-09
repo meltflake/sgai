@@ -145,6 +145,78 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v167',
+    title: '新毕业生在AI时代的职业挑战',
+    titleEn: 'Is AI taking away entry-level jobs?',
+    titleJa: '新卒業生のAI時代におけるキャリア課題',
+    titleKo: '에이아이 시대의 신규 졸업생 직업 도전',
+    speaker: 'govsg',
+    speakerTitle: '新加坡政府',
+    speakerTitleEn: 'Singapore Government',
+    speakerTitleJa: 'シンガポール政府',
+    speakerTitleKo: '싱가포르 정부',
+    speakerType: 'government',
+    date: '2026-12-08',
+    duration: '00:30',
+    summary: '新毕业生在AI能处理初级任务的时代入职。视频讨论如何获得实践经验、发展技能并在AI驱动的职场中保持竞争力。',
+    summaryEn:
+      'Fresh graduates enter workforce as AI handles tasks traditionally performed by juniors. The video explores strategies to gain hands-on experience, develop skills, and stay relevant in AI-driven workplaces.',
+    summaryJa:
+      '新卒業生はAIが初級レベルのタスクを処理できる時代に入職しています。本ビデオでは、実践経験をいかに獲得し、スキルを向上させ、AI駆動型の職場で競争力を維持するかについて論じています。',
+    summaryKo:
+      '신규 졸업생들이 에이아이가 초급 업무를 처리할 수 있는 시대에 입직합니다. 본 영상은 실무 경험을 얻고, 기술을 개발하며, 에이아이 기반 직장에서 경쟁력을 유지하는 방법을 논의합니다.',
+    whyItMatters: 'govsg 借播客谈新人焦虑却未提具体政策，暴露新加坡应对 AI 冲击初级岗位的政策空白',
+    whyItMattersEn:
+      "GovSG discusses newcomer anxiety through a podcast but presents no concrete policies, exposing Singapore's policy gap on addressing AI's impact on entry-level positions",
+    whyItMattersJa:
+      'GovSGはポッドキャストを通じて新人の不安について論じているが、具体的な政策を提示していない。シンガポールのAIによる初級職への衝撃に対応する政策の空白が露呈している。',
+    whyItMattersKo:
+      '고브에스지(GOVSG)가 팟캐스트로 신입 불안감을 다루면서도 구체적 정책을 제시하지 않아, AI가 초급 직급에 미치는 영향에 대한 싱가포르의 정책 공백을 드러냈습니다.',
+    topic: 'AI 人才与教育',
+    topicEn: 'AI Talent & Education',
+    topicJa: 'AI 人材と教育',
+    topicKo: 'AI 인재와 교육',
+    youtubeUrl: 'https://www.youtube.com/watch?v=JFNvu9LONP8',
+    channel: 'govsg',
+    addedAt: '2026-12-09',
+  },
+  {
+    id: 'v168',
+    title: 'AI 正在改变工作，你准备好了吗？',
+    titleEn: 'AI is changing your job. Are you ready?',
+    titleJa: 'AIが仕事を変えています。皆さんは準備ができていますか。',
+    titleKo: '에이아이가 업무를 변화시키고 있습니다. 준비가 되셨습니까?',
+    speaker: 'Yeo Wee Siong',
+    speakerTitle: '首席技能官',
+    speakerTitleEn: 'Chief Skills Officer',
+    speakerTitleJa: 'チーフスキルオフィサー',
+    speakerTitleKo: '최고 기술 담당자',
+    speakerType: 'government',
+    date: '2026-12-08',
+    duration: '33:58',
+    summary: 'AI 改变工作，冲击初级岗位。员工和雇主需通过提升技能来应对。',
+    summaryEn:
+      'AI is transforming work and displacing entry-level tasks. Workers and employers must upskill to navigate this change.',
+    summaryJa:
+      'AIが仕事を変え、初級職に衝撃を与えています。従業員と雇用主はスキルの向上を通じて対応する必要があります。',
+    summaryKo:
+      '에이아이가 업무를 변화시키고 초급 직위에 영향을 미칩니다. 직원과 고용주는 기술 향상을 통해 대응해야 합니다.',
+    whyItMatters: 'SWDA 首席技能官与 NTUC 代表这场对谈，把焦点从岗位流失转向升级技能的时间从哪里来',
+    whyItMattersEn:
+      "In a dialogue between SWDA's chief skills officer and an NTUC representative, the focus shifts from job losses to skills upgrading—but where will the time come from?",
+    whyItMattersJa:
+      'SWDA首席技能官とNTUC代表のこの対談は、焦点を職位喪失からスキルアップへシフトさせているが、そのための時間はどこから来るのか。',
+    whyItMattersKo:
+      'SWDA 최고 기술 담당관과 NTUC 대표의 이번 대화에서 초점이 직무 손실에서 기술 향상으로 옮겨갔으나, 그 시간을 어디에서 얻을지가 문제입니다.',
+    topic: 'AI 人才与教育',
+    topicEn: 'AI Talent & Education',
+    topicJa: 'AI 人材と教育',
+    topicKo: 'AI 인재와 교육',
+    youtubeUrl: 'https://www.youtube.com/watch?v=j-jtTDczKPw',
+    channel: 'govsg',
+    addedAt: '2026-12-09',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',
