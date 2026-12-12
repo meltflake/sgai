@@ -145,6 +145,115 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v174',
+    title: '榜鹅数字区启动：万名员工与机器人投入运营',
+    titleEn: 'Punggol Digital District launches with 10,000 employees and 50 robots',
+    titleJa: 'バンガデジタルゾーン始動：万人の従業員とロボットが運用に投入されます',
+    titleKo: '뱅어 디지털 구역 시작: 만 명 직원 및 로봇 운영 개시',
+    speaker: 'Lawrence Wong',
+    speakerTitle: '新加坡总理',
+    speakerTitleEn: 'Prime Minister of Singapore',
+    speakerTitleJa: 'シンガポール首相',
+    speakerTitleKo: '싱가포르 총리',
+    speakerType: 'government',
+    date: '2026-12-11',
+    duration: '05:44',
+    summary: '新加坡榜鹅数字区正式启动，万名员工和五十台机器人将投入运营，预期支持逾二万八千个工作岗位。',
+    summaryEn:
+      "Singapore's Punggol Digital District officially launches with 10,000 employees and 50 robots starting operations. The precinct will support approximately 28,000 jobs when fully operational.",
+    summaryJa:
+      'シンガポールのバンガデジタルゾーンが正式に稼働を開始し、万人の従業員と50台のロボットが運用に投入され、2万8千を超える職位の創出が期待されます。',
+    summaryKo:
+      '싱가포르 뱅어 디지털 구역이 정식 시작됩니다. 만 명의 직원과 50대 로봇이 운영에 투입될 예정이며, 2만 8천여 개의 일자리 창출이 예상됩니다.',
+    whyItMatters:
+      '十余年筹建后榜鹅数字区把机器人测试从实验室搬进真实职场用 28000 个岗位检验新加坡能否规模化复制这一模式',
+    whyItMattersEn:
+      'After more than a decade of planning, Punggol Digital District moved robot testing from the laboratory to real workplaces, using 28,000 positions to test whether Singapore can replicate this model at scale.',
+    whyItMattersJa:
+      '10年以上の建設期間を経て、パンゴル・デジタル区はロボットテストを実験室から実際の職場へ移し、28,000のポジションでシンガポールがこのモデルを規模化し複製できるかを検証しています。',
+    whyItMattersKo:
+      '십여 년의 준비 끝에 펑골 디지털 구역은 로봇 테스트를 실험실에서 실제 업무 현장으로 옮겨, 28,000개 직무를 통해 싱가포르가 이 모델을 규모화하여 복제할 수 있는지를 검증합니다.',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=zoaCBvUny2A',
+    channel: 'CNA',
+    addedAt: '2026-12-12',
+  },
+  {
+    id: 'v175',
+    title: '新加坡试用 AI 防御网络威胁',
+    titleEn: 'Singapore trials AI for cyber defense',
+    titleJa: 'シンガポール、AIによるサイバー脅威防御を試行しています',
+    titleKo: '싱가포르, AI로 사이버 위협 방어 시범',
+    speaker: 'CNA',
+    speakerTitle: '亚洲新闻台报道',
+    speakerTitleEn: 'CNA report',
+    speakerTitleJa: 'アジアニュース放送による報道',
+    speakerTitleKo: '아시아 뉴스 채널 보도',
+    speakerType: 'industry',
+    date: '2026-12-11',
+    duration: '02:26',
+    summary: '面对网络事件激增,新加坡试用 AI 防御技术,建立跨部门沙箱共享网络防御经验。',
+    summaryEn:
+      'Singapore is testing AI for cyber defense as reported incidents surge. A sandbox has been set up across critical sectors to share lessons on using AI effectively for cybersecurity operations.',
+    summaryJa:
+      'サイバーインシデントの急増に対応して、シンガポールはAIを用いた防御技術を試行し、部門横断的なサンドボックスを構築してネットワーク防御経験を共有しています。',
+    summaryKo:
+      '사이버 사건의 급증에 대응하여 싱가포르는 AI 기반 방어 기술을 시범 도입하고, 부처 간 샌드박스를 구축하여 사이버 방어 경험을 공유하고 있습니다.',
+    whyItMatters: '网络事件月均数自 9 月起增至前 8 个月的三倍,暴露单点防御跟不上威胁速度,促使 CSA 建跨部门 AI 共享沙箱',
+    whyItMattersEn:
+      'Starting in September, the average monthly number of network incidents increased to three times that of the previous eight months, exposing that point defense cannot keep pace with the speed of threats, prompting the CSA to establish a cross-department shared AI sandbox.',
+    whyItMattersJa:
+      'ネットワークインシデントの月平均件数が9月から前8ヶ月の3倍に増加し、ポイント防御が脅威速度に追いつけないことを暴露し、CSAが部門横断的なAI共有サンドボックスの構築を促しました。',
+    whyItMattersKo:
+      '사이버 사건의 월평균 발생 건수가 9월부터 직전 8개월 평균의 3배로 증가했으며, 이는 단일 지점 방어가 위협의 속도를 따라잡을 수 없음을 드러냈고, CSA가 부처 간 AI 공유 샌드박스를 구축하도록 촉발했습니다.',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=kluKZPuG_dU',
+    channel: 'CNA',
+    addedAt: '2026-12-12',
+  },
+  {
+    id: 'v176',
+    title: '2027年榜鹅数字区部署50多台机器人',
+    titleEn: 'Over 50 Robots for Punggol Digital District in 2027',
+    titleJa: '2027年、バンガデジタルゾーンに50台以上のロボットが配置されます',
+    titleKo: '2027년 뱅어 디지털 구역에 50대 이상의 로봇 배치',
+    speaker: 'The Straits Times',
+    speakerTitle: '海峡时报报道',
+    speakerTitleEn: 'The Straits Times report',
+    speakerTitleJa: 'ストレーツ・タイムズの報道',
+    speakerTitleKo: '스트레이츠 타임즈 보도',
+    speakerType: 'industry',
+    date: '2026-12-11',
+    duration: '01:50',
+    summary: '50多台机器人将于2027年在榜鹅数字区进行巡逻、清洁、导航和礼宾服务。该项目由JTC、IMDA等机构主导。',
+    summaryEn:
+      'Over 50 robots will patrol, clean, assist navigation and provide concierge services at Punggol Digital District from 2027. Led by JTC, IMDA and Singapore Institute of Technology.',
+    summaryJa:
+      '50台以上のロボットが2027年にバンガデジタルゾーンで巡回、清掃、ナビゲーション、コンシェルジュサービスを実施する予定です。本プロジェクトはJTC、IMDAなどの機関が主導しています。',
+    summaryKo:
+      '50대 이상의 로봇이 2027년 뱅어 디지털 구역에서 순찰, 청소, 길 안내 및 안내 서비스를 수행할 예정입니다. 이 프로젝트는 JTC, IMDA 등의 기관이 주도하고 있습니다.',
+    whyItMatters: 'JTC、IMDA 与 SIT 联合主导的榜鹅机器人试点，检验新加坡能否在 2027 年前把服务机器人变成城市治理标配',
+    whyItMattersEn:
+      'The Punggol robot trial jointly led by JTC, IMDA, and SIT tests whether Singapore can make service robots a standard feature of city management by 2027.',
+    whyItMattersJa:
+      'JTC、IMDA、SITが共同で主導するパンゴル・ロボット試験は、シンガポールが2027年までにサービスロボットを都市ガバナンスの標準設備にできるかを検証しています。',
+    whyItMattersKo:
+      'JTC, IMDA, SIT이 공동으로 주도하는 펑골 로봇 시범 사업은 싱가포르가 2027년 전에 서비스 로봇을 도시 거버넌스의 표준으로 정착할 수 있는지를 검증합니다.',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=lycqA-j34v0',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-12',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',
