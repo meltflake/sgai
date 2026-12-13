@@ -58,5 +58,29 @@
     "reason": "off-topic",
     "decidedAt": "2026-11-06",
     "ref": "Speech focuses on Singapore's smart city strategy and digital infrastructure (Singpass, PayNow, 5G); AI mentioned only twice in passing (sustainability context "
+  },
+  {
+    "url": "https://www.mddi.gov.sg/newsroom/4-mous-2nd-sgchina-smartcityinitiative-joint-implementation-committee/",
+    "reason": "off-topic",
+    "decidedAt": "2026-12-06",
+    "ref": "The MOUs address digital economy cooperation (e-invoicing, IoT, blockchain, robotics, digital twins) between Singapore and Shenzhen, but do not substantively de"
+  },
+  {
+    "url": "https://www.mddi.gov.sg/newsroom/eight-mous-signed-at-sg-china-smart-city-initiative/",
+    "reason": "off-topic",
+    "decidedAt": "2026-12-06",
+    "ref": "The announcement is primarily about the Singapore-China Smart City Initiative's cooperation, digital transformation, digital trade facilitation (eBLs/TradeTrust"
+  },
+  {
+    "url": "https://www.mddi.gov.sg/newsroom/making-digitalisation-more-inclusive-for-all/",
+    "reason": "off-topic",
+    "decidedAt": "2026-12-06",
+    "ref": "The article addresses digital services accessibility and inclusion for seniors, not AI policy, governance, strategy, or regulation."
+  },
+  {
+    "url": "https://www.mddi.gov.sg/newsroom/a-smart-nation-for-a-future-ready-singapore/",
+    "reason": "off-topic",
+    "decidedAt": "2026-12-06",
+    "ref": "The article details Singapore's digital government transformation and Smart Nation initiatives (cloud migration, digital identity, online services, COVID-19 res"
   }
 ]
