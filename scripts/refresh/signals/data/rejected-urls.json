@@ -592,5 +592,47 @@
     "reason": "non-sg",
     "decidedAt": "2026-11-25",
     "ref": "score 2: South Korea's domestic exam-cheating political fallout has no Singapore link and AI is a peripheral cheating-method detail, not a policy or adoption story."
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/the-smart-move-from-quantum-computing-to-ai-why-global-companies-choose-singapore-for-international-expansion",
+    "reason": "non-ai",
+    "decidedAt": "2026-12-09",
+    "ref": "score 2: This is EDB promotional content profiling a quantum-computing hardware R&D investment (Universal Quantum), with AI only a passing buzzword in the title, not the main subject."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/batam-data-centres-protests-water-power-supply-6627176",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 3: BP Batam is only beginning to draft a management roadmap for data centre growth, and the story centers on Indonesia's Batam, not Singapore."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: Taiwan's review to expand chip export controls is a national-level policy move tied to the Nvidia smuggling scandal, but it has no Singapore angle."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/ai-private-company-exits-could-be-among-biggest-sources-deal-supply-jpmorgan",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 2: This is a global analyst outlook from JPMorgan on AI-driven M&A trends, carried by a Singapore paper but not substantially about Singapore, and offers no concrete deal, policy, or funding eve"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: Nvidia's CEO admitted under oath to Congress that AI chips reached China, a major US export-control and national-security story that only mentions Singapore in passing."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-public-ai-service-dec-15-6597936",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: South Korea's presidentially-backed launch of a sovereign public AI service across government functions is a first-of-its-kind national deployment, even though it has no direct Singapore link"
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: A new national-level Ministry of Education framework on AI literacy in China's schools, useful as an international benchmark but not Singapore news itself."
   }
 ]
