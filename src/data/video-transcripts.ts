@@ -14560,6 +14560,40 @@ export const videoTranscripts: Record<string, VideoTranscript> = {
     translationSource: 'claude',
     translationModel: 'haiku',
   },
+  v177: {
+    videoId: 'v177',
+    youtubeId: 'UNiZoGcseLY',
+    captionLanguage: 'en',
+    fetchedAt: '2026-12-13',
+    source: 'youtube-subtitles',
+    paragraphs: [
+      '新加坡大学正在适应由人工智能重塑的就业市场，改革课程和职业支持，以更好地为学生做好进入劳动力市场的准备。但教育工作者警告说，即使有更多的培训，工作机会短缺仍然是一个关键挑战。>> 一个由青年为青年创办的社区，通过实际接触行业工具来使人工智能更加平易近人。该小组还与专业人士组织交流会议，帮助青年探索职业道路。>> 所以我认为判断力更为关键，这就是为什么我这个年龄的人或在校生试图获得这些实习机会，以帮助他们培养判断力。但问题是，由于人工智能正在取代许多初级职位，这种经验的门槛被设置得相当高，有点难以获得。',
+      '>> 人力部的数据显示，截至6月，新加坡自主大学的约五分之一应届毕业生仍在寻找工作。大学正在通过更新课程和职业指导作出回应。在新加坡科技学院（Singapore Institute of Technology），一项新计划将允许学生在工作场所花费近两年时间，而无需延长学位。新加坡科技设计大学（Singapore University of Technology and Design）已将其职业准备计划更新为线下形式。不过，一位分析人士表示，大学的能力有限。>> 首先是人工智能的到来。其次是地缘政治挑战和不确定时期。所有这些都在影响雇主能够提供的机会及其招聘意愿。',
+      '因此，如果这个差距不解决，无论我们如何提升和准备我们的毕业生，他们在未来获得有意义工作的机会中将始终存在差距。>> 为了帮助弥补这一点，MOM正在探索更长期的结构化培训，配合导师指导，帮助应届毕业生在工作中学习。除了获得经验外，招聘人员表示重要的是毕业生如何运用它。>> 如果我是一名应届毕业生，假设我花了相当多的时间使用人工智能应用程序，我可能没有优势。但是，如果我是一名应届毕业生，我曾寻求实习机会或从事项目，并试图理解各种人工智能工具的含义及其如何转化为业务成果，我认为我将拥有明显的优势，因为许多这些工具是新的。',
+      '>> 他补充说，随着新工作的出现，能够适应并掌握正确技能的毕业生在劳动力市场演变时可能具有优势。',
+    ],
+    paragraphsEn: [
+      "Singapore's universities are adapting to a job market being reshaped by AI, revamping their courses and career support to better prepare students for the workforce. But educators warn that even with more training, a shortage of job opportunities remains a key challenge. >> A community by youths, for youths to make AI more accessible through hands-on experience with industry tools. The group also organizes networking sessions with professionals to help youths explore career paths. >> So I think that judgment is more critical and that's why people my age or people in school are trying to get these internships to help them build that judgment. But the catch is that since AI is replacing so many entry-level roles, that experience has been kind of placed at a higher bar and it's a bit hard to attain.",
+      ">> Figures from the Manpower Ministry show as of June, about one in five fresh graduates from Singapore's autonomous universities were still looking for work. Universities are responding by updating their curriculum and career guidance. At the Singapore Institute of Technology, a new program will allow students to spend almost two years in the workplace without extending their degree. The Singapore University of Technology and Design has updated its career preparation program to an in-person format. Still, one analyst says there's only so much universities can do. >> The first thing is that the advent of AI. The second, geopolitical challenges, uncertain times. All these are affecting the opportunities that employers can offer and their willingness to recruit.",
+      "So if that gap is not addressed, no matter how much we upskill and prepare our graduates, there will always remain a gap in the opportunities for them to secure meaningful jobs in the future. >> To help bridge this, MOM is exploring a longer term structured training with mentorship to help fresh grads learn on the job. Beyond gaining experience, recruiters say what matters is how graduates put it to use. >> If I'm a fresh grad, hypothetically, and I have spent quite a little quite a bit of time uh using AI applications, I may not have an advantage. However, if I'm a fresh grad who has gone and maybe sought internships or done projects and I have tried to understand the implications of the various AI tools and how that may translate to business outcomes, I think I will have a clear distinct advantage because a lot of these tools are new.",
+      '>> He adds that as new jobs emerge, graduates who adapt and pick up the right skills could have an edge as the labor market evolves.',
+    ],
+    paragraphsKo: [
+      '싱가포르 대학교는 인공지능이 재구성한 취업 시장에 적응하고 있으며, 교과과정과 직업 지원을 개혁하여 학생들이 노동력 시장에 진입할 수 있도록 더 잘 준비하고 있습니다. 그러나 교육자들은 더 많은 훈련이 있어도 일자리 부족이 여전히 핵심 과제라고 경고하고 있습니다. >> 청년이 청년을 위해 설립한 커뮤니티는 산업 도구에 대한 실제 접촉을 통해 인공지능을 더 접근 가능하게 만들고 있습니다. 이 그룹은 또한 전문가들과 교류 회의를 조직하여 청년들이 직업 경로를 탐색하도록 돕습니다. >> 따라서 판단력이 더욱 중요하다고 생각합니다. 이것이 제 또래의 사람들이나 재학생들이 판단력을 기르도록 돕기 위해 인턴십 기회를 얻으려고 노력하는 이유입니다. 하지만 인공지능이 많은 초급 직책을 대체하고 있기 때문에, 이러한 경험을 얻기 위한 진입 장벽이 상당히 높아져서 획득하기 다소 어렵다는 것입니다.',
+      '>> 인력부（MOM）의 데이터에 따르면, 6월까지 싱가포르 자율 대학교의 약 5분의 1의 최근 졸업생이 여전히 일자리를 찾고 있습니다. 대학들은 교과과정과 직업 지도를 업데이트함으로써 대응하고 있습니다. Singapore Institute of Technology에서는 새로운 계획이 학생들이 학위 연장 없이 직장에서 약 2년을 보낼 수 있도록 허용할 것입니다. Singapore University of Technology and Design은 이미 직업 준비 계획을 대면 형식으로 업데이트했습니다. 그러나 한 분석가는 대학의 능력이 제한적이라고 말합니다. >> 먼저 인공지능의 도래가 있습니다. 둘째, 지정학적 과제와 불확실한 시기가 있습니다. 이 모든 것이 고용주가 제공할 수 있는 기회와 채용 의향에 영향을 미치고 있습니다.',
+      '따라서 이 격차가 해결되지 않으면, 우리가 졸업생을 어떻게 향상시키고 준비시키든 간에, 그들은 미래에 의미 있는 일을 얻을 기회에서 항상 불리할 것입니다. >> 이를 메우기 위해 MOM은 멘토 지도와 함께 더욱 장기적인 구조화된 훈련을 탐색하고 있으며, 최근 졸업생이 일하면서 배우도록 돕습니다. 경험을 얻는 것 외에도, 채용담당자들은 졸업생이 그것을 어떻게 활용하는지가 중요하다고 말합니다. >> 제가 최근 졸업생이고 인공지능 애플리케이션 사용에 상당한 시간을 소비했다고 가정하면, 저는 이점이 없을 수도 있습니다. 하지만 제가 최근 졸업생이고 인턴십 기회를 모색했거나 프로젝트를 수행했으며, 다양한 인공지능 도구의 의미와 그것이 비즈니스 성과로 어떻게 전환되는지 이해하려고 노력했다면, 이러한 도구들 중 많은 것이 새로운 것이기 때문에 저는 명백한 이점을 가질 것이라고 생각합니다.',
+      '>> 그는 새로운 일자리의 출현에 따라, 적응하고 올바른 기술을 습득할 수 있는 졸업생이 변화하는 노동력 시장에서 우위를 가질 수 있다고 덧붙였습니다.',
+    ],
+    paragraphsJa: [
+      'シンガポール大学はAIによって再構築された就職市場に適応するため、カリキュラムと職業支援を改革し、学生がより良く労働市場に進むための準備をしています。しかし、教育者は、より多くのトレーニングがあったとしても、職の不足は依然として重要な課題であると警告しています。>> 青年による青年のためのコミュニティが、業界ツールへの実際の接触を通じてAIをより身近にしています。このグループはまた、専門家と共にセッションを開催し、青年がキャリアパスを探索するのを支援しています。>> したがって、判断力がより重要であると考えます。これが、私の年代の人々や在校生が自分たちの判断力を育てるため、これらのインターンシップ機会を獲得しようとする理由です。しかし問題は、AIが多くのエントリーレベル職を置き換えているため、このような経験へのアクセス門戸はかなり高く設定されており、取得が若干困難であるということです。',
+      '>> 人材省（MOM）のデータは、6月までに、シンガポール自主大学の約5分の1の卒業生がまだ職を探していることを示しています。大学はカリキュラムとキャリア指導の更新で対応しています。シンガポール工科大学（Singapore Institute of Technology）では、新しいプログラムにより、学生は学位を延長することなく、職場で約2年間を過ごすことができるようになります。シンガポール科学技術設計大学（Singapore University of Technology and Design）は、キャリア準備プログラムを対面形式に更新しています。しかし、あるアナリストは、大学の能力に限界があると述べています。>> まず、AIの到来があります。次に、地政学的な課題と不確実な時期があります。これらすべてが、雇用主が提供できる機会と採用意欲に影響を与えています。',
+      'したがって、この格差が解決されなければ、我々の卒業生をどのようにアップスキルし準備させても、彼らは将来有意義な仕事を得る機会に常に差があるでしょう。>> これを補うため、MOMはより長期の構造化トレーニングを探索しており、メンター指導と合わせて、新卒者が職場で学習するのを支援しています。経験を得ることに加えて、採用担当者は、卒業生がそれをどのように活用するかが重要であると述べています。>> もし私が新卒者であり、かなりの時間をAIアプリケーションの使用に費やしたと仮定すれば、私には優位性がないかもしれません。しかし、もし私が新卒者であり、インターンシップ機会を求めたり、プロジェクトに従事したり、様々なAIツールの意味とそれがビジネス成果にどのように転換されるかを理解しようと試みたりしたなら、これらの多くのツールが新しいため、私には明確な優位性があると思います。',
+      '>> 彼はまた、新しい職種の出現に伴い、適応でき、正しいスキルを習得できる卒業生は、労働力市場の進化に応じて優位性を持つ可能性があると述べています。',
+    ],
+    translatedAt: '2026-12-13',
+    translationSource: 'claude',
+    translationModel: 'haiku',
+  },
 };
 
 export function getVideoTranscript(videoId: string): VideoTranscript | undefined {

@@ -145,6 +145,42 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v177',
+    title: '新加坡大学调整课程应对AI就业市场',
+    titleEn: 'Universities revamping courses for AI job market',
+    titleJa: 'シンガポール大学、AI就業市場に対応するため課程を調整',
+    titleKo: '싱가포르 대학들이 AI 취업 시장에 대응하기 위해 교과 과정을 조정합니다',
+    speaker: 'CNA',
+    speakerTitle: '亚洲新闻台报道',
+    speakerTitleEn: 'CNA report',
+    speakerTitleJa: 'アジアニュース放送による報道',
+    speakerTitleKo: '아시아 뉴스 채널 보도',
+    speakerType: 'industry',
+    date: '2026-12-12',
+    duration: '02:46',
+    summary: '新加坡大学调整课程和职业支持，帮助学生适应AI驱动的就业市场。教育工作者警告就业机会仍然有限。',
+    summaryEn:
+      "Singapore's universities are revamping courses and career support to help students prepare for an AI-driven job market. Educators warn that job opportunities remain limited.",
+    summaryJa:
+      'シンガポール大学が課程と職業支援を調整し、学生がAI駆動型の就業市場に適応するのを支援しています。教育者は就業機会がまだ限定的であると警告しています。',
+    summaryKo:
+      '싱가포르 대학들이 교과 과정과 직업 지원을 조정하여 학생들이 AI가 주도하는 취업 시장에 적응하도록 도움을 줍니다. 교육자들은 취업 기회가 여전히 제한적이라고 경고합니다.',
+    whyItMatters: 'MOM 数据显示六月有五分之一毕业生仍未就业，暴露新加坡 AI 技能培训与岗位供给的落差',
+    whyItMattersEn:
+      "MOM data shows that one-fifth of June graduates remain unemployed, exposing the gap between Singapore's AI skills training and job supply.",
+    whyItMattersJa:
+      'MOMのデータが示すように、六月には卒業生の五分の一が引き続き未就職の状態にあり、シンガポールのAI技能訓練と職務供給のギャップが露呈しています。',
+    whyItMattersKo:
+      'MOM 데이터는 6월 졸업생의 5분의 1이 여전히 취업하지 못했음을 보여주며, 싱가포르 AI 기술 교육과 일자리 공급 간의 격차를 드러냅니다.',
+    topic: 'AI 人才与教育',
+    topicEn: 'AI Talent & Education',
+    topicJa: 'AI 人材と教育',
+    topicKo: 'AI 인재와 교육',
+    youtubeUrl: 'https://www.youtube.com/watch?v=UNiZoGcseLY',
+    channel: 'CNA',
+    addedAt: '2026-12-13',
+  },
+  {
     id: 'v152',
     title: '印度城市在数据中心扩建时向新加坡学习水安全',
     titleEn: 'Indian city seeks Singapore water security ideas amid data centre expansion',
