@@ -158,7 +158,7 @@ export const videos: VideoItem[] = [
     speakerType: 'government',
     date: '2026-12-13',
     duration: '02:43',
-    summary: '数字发展与信息部长指出,AI可帮助网络防御人员更快速、有效地发现漏洞和应对威胁。',
+    summary: '数码发展及新闻部长指出,AI可帮助网络防御人员更快速、有效地发现漏洞和应对威胁。',
     summaryEn:
       'The Minister for Digital Development and Information emphasized that AI can help cyberdefenders work faster and more effectively to discover vulnerabilities and respond to threats.',
     summaryJa:
