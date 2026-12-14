@@ -15350,6 +15350,36 @@ export const videoTranscripts: Record<string, VideoTranscript> = {
     translationSource: 'claude',
     translationModel: 'haiku',
   },
+  v178: {
+    videoId: 'v178',
+    youtubeId: 'FPuDWpsPwJA',
+    captionLanguage: 'en',
+    fetchedAt: '2026-12-14',
+    source: 'youtube-subtitles',
+    paragraphs: [
+      '如果你的印象是最近网络事件似乎增加了很多，你是对的。CSA自9月以来的数据显示，报告的网络事件月均数量是1月至8月平均数的三倍。这些事件接连不断地发生。存在一股全球性的机会主义攻击浪潮，我们陷入其中。威胁行为者也在利用人工智能做坏事。他们有充分的动机在网络防御者之前发现漏洞。他们有充分的动机在网络防御者修补我们的漏洞之前发起网络攻击。人工智能也应该是我们应对的一部分。它能帮助防御者工作得更快、更好。人工智能可以发现漏洞、筛选大量警报、发现异常模式和应对事件。',
+      'CSA还为关键基础设施所有者举办了威胁狩猎工作坊。它展示了AI如何利用最新威胁情报在攻击者发动攻击前找到躲在系统中的攻击者。与此同时，CSA正在通过沙盒环境在关键部门试点AI安全运营。虽然AI可以为我们的决策提供信息，但它不能做决策。人类判断和问责仍然至关重要。因此，我们必须继续培养我们的防御者及其周围的生态系统。要有效对抗攻击者，我们需要具备正确技能和判断力的有能力的专业人士、为未来提供强大的人才管道，以及重视网络安全的组织。',
+      '每个组织，无论大小，都必须对自己的防御负责，包括所持有的个人数据及供应商和合作伙伴带来的风险。随着越来越多的系统相互连接，一个组织的安全越来越不仅取决于自身防御，也取决于所依赖方的安全。',
+    ],
+    paragraphsEn: [
+      "If your impression is that there seems to be many more cyber incidents recently, you are right. CSA's data since September shows that the average monthly number of reported cyber incidents is three times the average between January and August. These incidents are coming fast and furious. There is a global tide of opportunistic attacks, and we are caught in it. Threat actors are also using AI to do bad things. They have every incentive to discover vulnerabilities before cyber defenders do. They have every incentive to launch cyber attacks before cyber defenders patch our vulnerabilities. AI should also be part of our answer. It can help defenders work faster and better. AI can find vulnerabilities, sift through large volumes of alerts, spot unusual patterns, and respond to incidents.",
+      'CSA also held a threat hunting workshop for our critical infrastructure owners. It showed how AI can use the latest threat intelligence to find attackers hiding in their systems before they strike. At the same time, CSA is piloting AI in security operations through a sandbox across our critical sectors. While AI can inform our decisions, it cannot own them. Human judgment and accountability remain critical. Therefore, we must continue to build up our defenders and the ecosystem around them. To be effective against attackers, we need capable professionals with the right skills and judgment, a strong pipeline of talent for the future, and organizations that take cyber security seriously.',
+      "Every organization, large or small, must take responsibility for its own defenses, including the personal data it holds and the risks arising from suppliers as well as partners. As more systems become interconnected, an organization's security increasingly depends not just on what it does for itself, but also on the security of those it relies on.",
+    ],
+    paragraphsKo: [
+      '최근 사이버 사건이 크게 증가한 것 같다면, 맞습니다. CSA의 9월 이후 데이터는 보고된 사이버 사건의 월평균 개수가 1월부터 8월까지의 평균의 3배임을 보여줍니다. 이런 사건들이 계속해서 발생합니다. 전 세계적인 기회주의적 공격의 물결이 존재하며, 우리는 그 속에 있습니다. 위협 행위자들도 인공지능을 악용하고 있습니다. 그들은 사이버 방어자보다 먼저 취약점을 발견할 충분한 동기가 있습니다. 그들은 사이버 방어자가 우리의 취약점을 패치하기 전에 사이버 공격을 시작할 충분한 동기가 있습니다. 인공지능도 우리의 대응의 일부여야 합니다. 이것은 방어자들이 더 빠르고 더 잘 일하도록 도울 수 있습니다. 인공지능은 취약점을 발견하고, 많은 경고를 걸러내고, 비정상적인 패턴을 탐지하고, 사건에 대응할 수 있습니다.',
+      'CSA는 또한 주요 기반시설 소유자들을 위해 위협 헌팅 워크숍을 개최했습니다. 이것은 AI가 최신 위협 정보를 활용하여 공격자가 공격을 시작하기 전에 시스템에 숨어 있는 공격자를 찾는 방법을 보여줍니다. 동시에, CSA는 샌드박스 환경을 통해 주요 부문에서 AI 보안 운영을 시범 운영하고 있습니다. AI가 우리의 의사결정에 정보를 제공할 수 있지만, 의사결정 자체를 할 수는 없습니다. 인간의 판단과 책임 추적성은 여전히 매우 중요합니다. 따라서 우리는 계속해서 우리의 방어자들과 그들을 둘러싼 생태계를 양성해야 합니다. 공격자에 효과적으로 대항하려면, 올바른 기술과 판단력을 가진 유능한 전문가, 미래를 위한 강력한 인재 파이프라인, 그리고 사이버보안을 중시하는 조직이 필요합니다.',
+      '모든 조직, 규모와 관계없이 자신의 방어에 책임이 있으며, 여기에는 보유한 개인 데이터와 공급업체 및 파트너로 인한 위험이 포함됩니다. 더 많은 시스템이 상호 연결됨에 따라, 조직의 보안은 점점 더 자신의 방어뿐만 아니라 의존하는 당사자들의 보안에도 달려 있습니다.',
+    ],
+    paragraphsJa: [
+      '最近のサイバーインシデントが大幅に増加しているというご印象は正確です。CSAが9月以降に収集したデータでは、報告されたサイバーインシデントの月間平均件数は、1月から8月の平均の3倍に達しています。これらのインシデントは絶え間なく発生しています。世界規模での日和見的な攻撃の波が存在し、我々はその渦中にあります。脅威行為者もまたAIを悪用して悪事を働いています。彼らは防御者よりも先に脆弱性を発見する強い動機を持っています。彼らは防御者が我々の脆弱性をパッチする前にサイバー攻撃を実行する強い動機を持っています。AIもまた我々の対応方針の一部であるべきです。AIは防御者がより速く、より効果的に機能するのを支援できます。AIは脆弱性を発見し、大量のアラートをスクリーニングし、異常なパターンを検出し、インシデントに対応することができます。',
+      'CSAは重要インフラの所有者向けに脅威ハンティングワークショップも開催しています。これは、AIが最新の脅威インテリジェンスを活用して、攻撃者が攻撃を仕掛ける前にシステム内に潜んでいる攻撃者を特定する方法を実証しています。同時に、CSAは重要部門でサンドボックス環境を通じたAIセキュリティ運用のパイロット実施を進めています。AIは我々の意思決定に情報を提供することはできますが、意思決定そのものを下すことはできません。人間の判断と責任性は依然として最も重要です。したがって、我々は防御者とその周辺のエコシステムの育成を継続する必要があります。攻撃者に効果的に対抗するには、適切なスキルと判断力を備えた有能なプロフェッショナル、将来への強い人材パイプライン、およびサイバーセキュリティを重視する組織が必要です。',
+      'すべての組織は、規模の大小を問わず、自らの防御に責任を持つ必要があります。これには、所有する個人データと、ベンダーとパートナーがもたらすリスクが含まれます。ますます多くのシステムが相互に接続される中で、ある組織のセキュリティは、自らの防御だけでなく、依存先のセキュリティにもますます依存するようになっています。',
+    ],
+    translatedAt: '2026-12-14',
+    translationSource: 'claude',
+    translationModel: 'haiku',
+  },
 };
 
 export function getVideoTranscript(videoId: string): VideoTranscript | undefined {

@@ -145,6 +145,43 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v178',
+    title: 'AI应成为新加坡应对网络攻击的利器',
+    titleEn: "AI Should Be Part of Singapore's Cyberattack Defense",
+    titleJa: 'AIはシンガポールのサイバー攻撃対策の有力な手段となるべきです。',
+    titleKo: 'AI는 싱가포르가 사이버 공격에 대응하는 주요 도구가 되어야 합니다.',
+    speaker: 'Josephine Teo',
+    speakerTitle: '通讯及新闻部长',
+    speakerTitleEn: 'Minister for Digital Development and Information, Singapore',
+    speakerTitleJa: '通信情報省（MCI）大臣',
+    speakerTitleKo: '통신정보부(MCI) 장관',
+    speakerType: 'government',
+    date: '2026-12-13',
+    duration: '02:43',
+    summary: '数字发展与信息部长指出,AI可帮助网络防御人员更快速、有效地发现漏洞和应对威胁。',
+    summaryEn:
+      'The Minister for Digital Development and Information emphasized that AI can help cyberdefenders work faster and more effectively to discover vulnerabilities and respond to threats.',
+    summaryJa:
+      'MDDI大臣は、AIがサイバー防御担当者の脆弱性検出と脅威対応をより迅速かつ効果的に支援することができると指摘しました。',
+    summaryKo:
+      'MDDI 장관은 AI가 사이버 방어 인력의 취약점 발견과 위협 대응을 더욱 신속하고 효과적으로 지원할 수 있다고 지적했습니다.',
+    whyItMatters:
+      'Josephine Teo 12 月 11 日在第九届 Cybersecurity Awards 公开喊话，把 AI 防御从技术选项提升为政策基准线',
+    whyItMattersEn:
+      'At the Ninth Cybersecurity Awards on December 11, Josephine Teo publicly called for raising AI defense from a technical option to a policy baseline.',
+    whyItMattersJa:
+      'ジョセフィン・テオは12月11日の第9回 Cybersecurity Awards で、AI防御を技術的選択肢から政策的基準線へと引き上げることを公開で提唱しました。',
+    whyItMattersKo:
+      'Josephine Teo는 12월 11일 제9회 Cybersecurity Awards에서 AI 방어를 기술 옵션에서 정책 기준선으로 격상해야 한다고 공개 주장했습니다.',
+    topic: 'AI 战略与愿景',
+    topicEn: 'AI Strategy & Vision',
+    topicJa: 'AI 戦略とビジョン',
+    topicKo: 'AI 전략 및 비전',
+    youtubeUrl: 'https://www.youtube.com/watch?v=FPuDWpsPwJA',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-14',
+  },
+  {
     id: 'v158',
     title: 'AI会让医生变懒吗?',
     titleEn: 'Will AI make doctors lazy?',
