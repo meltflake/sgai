@@ -145,6 +145,79 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v179',
+    title: 'Josephine Teo 谈 AI 与网络防护',
+    titleEn: 'Josephine Teo on AI and Cybersecurity',
+    titleJa: 'ジョセフィン・テオがAIとネットワーク防護について語ります',
+    titleKo: 'Josephine Teo가 AI와 사이버 보안을 논하다',
+    speaker: 'Josephine Teo',
+    speakerTitle: '通讯及新闻部长',
+    speakerTitleEn: 'Minister for Digital Development and Information, Singapore',
+    speakerTitleJa: '通信情報省（MCI）大臣',
+    speakerTitleKo: '통신정보부(MCI) 장관',
+    speakerType: 'government',
+    date: '2026-12-14',
+    duration: '17:47',
+    summary: '数字发展及信息部长建议网络卫士利用 AI 应对日益复杂的网络攻击。',
+    summaryEn:
+      'The Minister for Digital Development and Information urges cyberdefenders to harness AI against increasingly sophisticated cyberattacks.',
+    summaryJa:
+      'デジタル発展・情報部長は、サイバー防衛者にAIを活用して日益複雑化するサイバー攻撃に対応することを勧告しています。',
+    summaryKo:
+      '디지털발전정보부 장관은 사이버 보안 전문가들이 점점 복잡해지는 사이버 공격에 대응하기 위해 AI를 활용할 것을 권장합니다.',
+    whyItMatters: 'Josephine Teo 12 月 11 日呼吁网络卫士用 AI 反制，显示新加坡网络防御正跟攻击方的 AI 节奏追赶',
+    whyItMattersEn:
+      "On December 11, Josephine Teo called on cyber defenders to use AI for counter-measures, showing Singapore's cyber defence is catching up with attackers' AI pace",
+    whyItMattersJa:
+      'ジョセフィーン・テオ氏は12月11日、サイバーセキュリティ専門家にAIを用いて対抗するよう呼びかけました。これはシンガポールのサイバー防御が攻撃者のAIペースに追いつこうとしている状況を示しています。',
+    whyItMattersKo:
+      'Josephine Teo가 12월 11일 사이버 방위 전문가들에게 AI를 활용해 대응할 것을 촉구했으며, 싱가포르의 사이버 방위가 공격자의 AI 속도를 따라잡고 있음을 보여준다',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=KEMy4Z5bzKk',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-15',
+  },
+  {
+    id: 'v180',
+    title: 'PSA新加坡两天AI编码助手实战',
+    titleEn: 'How PSA Singapore Put AI Coding Assistants to Work in Just 2 Days',
+    titleJa: 'PSAシンガポールの二日間AIコーディングアシスタント実践',
+    titleKo: 'PSA 싱가포르 2일 AI 코딩 도우미 실습',
+    speaker: 'AI Singapore',
+    speakerTitle: 'AI 研究与人才培养机构',
+    speakerTitleEn: 'AI research and talent-development organisation',
+    speakerTitleJa: 'AI 研究と人材育成機関',
+    speakerTitleKo: 'AI 연구 및 인재 양성 기관',
+    speakerType: 'academic',
+    date: '2026-12-14',
+    duration: '02:23',
+    summary: 'PSA新加坡举办两天工作坊助力工程师掌握AI编码助手,课程涵盖提示工程、智能体开发及多智能体协调。',
+    summaryEn:
+      'PSA Singapore held a two-day intensive workshop for engineers on AI coding assistants. Training covered prompt engineering, agent development and multi-agent orchestration.',
+    summaryJa:
+      'PSAシンガポールは、エンジニアがAIコーディングアシスタントをマスターするのを支援する二日間のワークショップを開催しています。コース内容はプロンプトエンジニアリング、エージェント開発、マルチエージェント協調をカバーしています。',
+    summaryKo:
+      'PSA 싱가포르는 엔지니어들이 AI 코딩 도우미를 습득하도록 2일 워크숍을 개최합니다. 과정은 프롬프트 엔지니어링, 에이전트 개발 및 다중 에이전트 조율을 포함합니다.',
+    whyItMatters:
+      '两天工作坊成为 AIxTech 完成 Power-Up 阶段的替代通道，显示 AI Singapore 正把技能战略重心从个人试验转向企业整队赋能',
+    whyItMattersEn:
+      'A two-day workshop became an alternative pathway for AIxTech to complete the Power-Up phase, showing AI Singapore is shifting its skills strategy focus from individual experimentation to enterprise team empowerment',
+    whyItMattersJa:
+      '2日間のワークショップがAIxTechのPower-Upステージ完了の代替経路となり、AI Singaporeが技能戦略の焦点を個別試験から企業チームのエンパワーメントへシフトしている状況を示しています。',
+    whyItMattersKo:
+      '2일 워크숍이 AIxTech의 Power-Up 단계 완료를 위한 대체 경로가 되었으며, AI Singapore가 기술 전략의 초점을 개인 실험에서 기업 조직의 역량 강화로 옮기고 있음을 보여준다',
+    topic: 'AI 产业与应用',
+    topicEn: 'AI Industry & Applications',
+    topicJa: 'AI 産業と応用',
+    topicKo: 'AI 산업 및 응용',
+    youtubeUrl: 'https://www.youtube.com/watch?v=diHXC1q0Qc8',
+    channel: 'AI Singapore',
+    addedAt: '2026-12-15',
+  },
+  {
     id: 'v158',
     title: 'AI会让医生变懒吗?',
     titleEn: 'Will AI make doctors lazy?',
