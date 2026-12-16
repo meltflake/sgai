@@ -538,5 +538,143 @@
     "reason": "non-sg",
     "decidedAt": "2026-11-21",
     "ref": "score 2: This is a South Korea-only exam-security story with no Singapore link, and AI appears only as the feared cheating method, not as policy or adoption news."
+  },
+  {
+    "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
+    "reason": "non-ai",
+    "decidedAt": "2026-11-25",
+    "ref": "score 3: A routine new programme partnership (scam-awareness training) where AI is only one listed threat among general scam education, not the main subject."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/nvidia-suppliers-startups-asia-cheer-huangs-return-6577521",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 1: The item is Taiwan-centric market and personnel reaction to Jensen Huang's reinstatement, with no Singapore angle and no AI policy or technology substance."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/asian-stocks-rally-jensen-huang-nvidia-return-revives-ai-trade-6576636",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 1: This is a global markets story about Nvidia stock and Jensen Huang's return, with no Singapore-specific content and no substantive AI policy or technology subject."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/trillion-dollar-question-behind-ai-trade",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 2: This is a VC columnist's opinion/analysis piece on AI-trade economics and hyperscaler capex, built around an already-reported Anthropic IPO, with Singapore only named in passing re: chip expo"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/companies-markets/ai-agents-and-stablecoins-perfect-match-payments-says-metacomps-tin-pei-ling",
+    "reason": "non-ai",
+    "decidedAt": "2026-11-25",
+    "ref": "score 2: This is a marketing-style opinion quote from a payments company executive about AI agents and stablecoins, with no new policy, deal, or deployment."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/india-visakhapatnam-singapore-ideas-water-shortages-6574501",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 2: The story is about Visakhapatnam's water strain from AI data-centre growth and only name-checks Singapore's water model as a possible inspiration, with no concrete Singapore action or deal."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/wall-street-banks-set-banner-year-anthropic-spacex-ipos-generate-us1-billion-fees",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 1: This is a Wall Street finance story about IPO underwriting fees with no connection to Singapore or AI policy/tech."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/tech-in-asia/anthropics-after-party-south-east-asia-invited",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 2: Opinion piece speculating whether Anthropic's US IPO will loosen VC funding for Southeast Asian AI startups, with only a passing Singapore mention (GIC)."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-education-chief-resigns-ai-cheating-scandal-suneung-6572626",
+    "reason": "non-sg",
+    "decidedAt": "2026-11-25",
+    "ref": "score 2: South Korea's domestic exam-cheating political fallout has no Singapore link and AI is a peripheral cheating-method detail, not a policy or adoption story."
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/the-smart-move-from-quantum-computing-to-ai-why-global-companies-choose-singapore-for-international-expansion",
+    "reason": "non-ai",
+    "decidedAt": "2026-12-09",
+    "ref": "score 2: This is EDB promotional content profiling a quantum-computing hardware R&D investment (Universal Quantum), with AI only a passing buzzword in the title, not the main subject."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/batam-data-centres-protests-water-power-supply-6627176",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 3: BP Batam is only beginning to draft a management roadmap for data centre growth, and the story centers on Indonesia's Batam, not Singapore."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: Taiwan's review to expand chip export controls is a national-level policy move tied to the Nvidia smuggling scandal, but it has no Singapore angle."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/ai-private-company-exits-could-be-among-biggest-sources-deal-supply-jpmorgan",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 2: This is a global analyst outlook from JPMorgan on AI-driven M&A trends, carried by a Singapore paper but not substantially about Singapore, and offers no concrete deal, policy, or funding eve"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: Nvidia's CEO admitted under oath to Congress that AI chips reached China, a major US export-control and national-security story that only mentions Singapore in passing."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-public-ai-service-dec-15-6597936",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: South Korea's presidentially-backed launch of a sovereign public AI service across government functions is a first-of-its-kind national deployment, even though it has no direct Singapore link"
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-09",
+    "ref": "score 4: A new national-level Ministry of Education framework on AI literacy in China's schools, useful as an international benchmark but not Singapore news itself."
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/from-classroom-to-cutting-edge-ai-how-microsoft-is-nurturing-singapores-next-generation-of-talent",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is an EDB/Microsoft PR feature marking MSRA Singapore's first anniversary and highlighting existing talent programmes (internships, joint PhDs, summer school), not a new policy or fundin"
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/hakuhodo-network-in-singapore-launches-a-multi-million-ai-rd-hub-to-get-deeper-into-the-heart-of-human-behaviour",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is a company-issued PR piece about an EDB-supported AI marketing hub from an ad network, a routine corporate launch rather than policy or a major (>=S$100m) funding event."
+  },
+  {
+    "url": "https://www.a-star.edu.sg/cfar/news/features/proposalforge-team-wins-top-prize-at-cfar-agentic-ai-hackathon",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: A routine feature on an internal A*STAR hackathon winner, not a policy, funding or deployment milestone."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/amid-fears-ai-driven-job-losses-young-professionals-may-have-edge-says-linqalpha-co-founder",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: It is an opinion piece by a US-based startup co-founder on AI and career advantage, with no Singapore-specific policy, deal, or institution involved."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: This is a South Korea commentary on AI-assisted exam cheating with no substantial Singapore connection."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: The piece recaps AI math milestones from May through November as a global trend/career-anxiety feature with no Singapore angle, not a fresh single event."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 1: This is a global OpenAI hardware/supply-chain story about a China entity, with no Singapore connection and no AI policy, model, or adoption content."
   }
 ]

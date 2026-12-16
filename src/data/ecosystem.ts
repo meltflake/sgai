@@ -758,6 +758,37 @@ But AISG's bottlenecks are real: **talent retention is weak** (apprentices leave
         ],
         updated: '2026-06-10',
       },
+      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
+      {
+        id: 'granite-asia',
+        name: 'Granite Asia',
+        nameEn: 'Granite Asia',
+        nameJa: 'Granite Asia',
+        nameKo: 'Granite Asia',
+        description:
+          'Granite Asia 是一个多资产投资平台，由 GGV Capital 的美洲和亚洲业务分拆而来，由 Jenny Lee 和 Foo Jixin 担任高级管理合伙人。公司致力于与创业者合作、连接各类网络，应对地缘政治紧张和人工智能转型带来的挑战，投资重点集中在 AI 原生公司、AI 应用和 AI 转型三个领域。通过与新加坡港务集团(PSA)合作推出 5000 万美元供应链创新基金，与 Integral Group 建立伙伴关系，以及与新交所(SGX)共同运营 NextGen Tech 30 项目，该公司为科技公司在亚洲及以外地区的扩张提供生态支持。',
+        descriptionEn:
+          "Granite Asia is a multi-asset platform founded by Jenny Lee and Foo Jixin from the split of GGV Capital's US and Asia operations. The firm focuses on working with founders and connecting networks to navigate geopolitical tensions and AI transformation, with investment concentrated in three AI segments: AI-native companies, AI applications, and AI transformation. Through partnerships with PSA for a $50 million supply chain innovation fund and collaborations with Integral Group and SGX, Granite Asia builds ecosystem support for tech companies seeking to expand across Asia and beyond.",
+        descriptionJa:
+          'Granite Asiaはマルチアセット投資プラットフォームであり、GGV Capitalの米国およびアジア事業から分離して設立されました。Jenny LeeとFoo Jixinが上級管理パートナーを務めています。同社は起業家との協力とネットワーク構築に注力し、地政学的緊張とAIの転換がもたらす課題に対処しています。投資の重点はAIネイティブ企業、AIアプリケーション、AIトランスフォーメーションの3分野に集中しています。シンガポール港湾庁(PSA)との提携による5,000万米ドルのサプライチェーン革新基金の立ち上げ、Integral Groupとのパートナーシップ確立、およびシンガポール取引所(SGX)とのNextGen Tech 30プロジェクトの共同運営を通じて、同社はアジア及びその他地域でのテクノロジー企業の拡大に対してエコシステム支援を提供しています。',
+        descriptionKo:
+          'Granite Asia는 GGV Capital의 미주 및 아시아 사업에서 분리되어 출범한 다중자산 투자 플랫폼이며, Jenny Lee와 Foo Jixin이 시니어 매니징 파트너입니다. 회사는 창업가들과의 협력 및 다양한 네트워크 연결을 통해 지정학적 긴장과 인공지능 전환으로 인한 도전에 대응하고 있으며, 투자 초점은 AI 네이티브 기업, AI 애플리케이션, AI 전환의 세 가지 영역에 집중되어 있습니다. PSA(싱가포르항만청)와의 협력을 통해 5천만 싱가포르 달러 규모의 공급망 혁신 펀드를 출범하고, Integral Group과 파트너십을 체결하며, SGX(싱가포르거래소)와 함께 NextGen Tech 30 프로젝트를 공동 운영함으로써, 아시아 및 그 이상의 지역에서 기술 기업의 확장을 위한 생태계 지원을 제공하고 있습니다.',
+        url: 'https://www.businesstimes.com.sg/startups-tech/technology/focusing-founders-and-networks-key-multi-asset-platform-granite-asia',
+        entityType: 'partner',
+        status: 'active',
+        sources: [
+          // i18n-allow-unpaired — provenance for the pending-review stub above
+          {
+            label: 'Business Times Tech',
+            url: 'https://www.businesstimes.com.sg/startups-tech/technology/focusing-founders-and-networks-key-multi-asset-platform-granite-asia',
+            date: '2026-12-01',
+          },
+        ],
+        updated: '2026-12-06',
+        _pendingReview: true,
+        discoveryNote:
+          'Auto-discovered via Business Times Tech; headline: "Focusing on founders and networks key for multi-asset platform Granite Asia"; confidence=high; entity=high',
+      },
     ],
   },
   {
@@ -6043,6 +6074,69 @@ Take: Synergos is one of AISG's "frontier bets" — solid technically, slow to l
           },
         ],
         updated: '2026-05-02',
+      },
+      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
+      {
+        id: 'aws-quick',
+        name: 'AWS Quick',
+        nameEn: 'AWS Quick',
+        nameJa: 'AWS Quick',
+        nameKo: 'AWS Quick',
+        description:
+          '亚马逊通过AWS Quick套件推出AI文档、电子表格和演示应用，与微软Office竞争。Quick Docs现处测试阶段，Quick Sheets和Quick Slides将于2027年1月推出，价格为每用户每月3至40美元。应用使用AI编程代理开发，设计适应人们的工作方式。此举是AWS利用AI进入新市场、实现差异化的更广泛战略。',
+        descriptionEn:
+          "Amazon is launching AI-powered document, spreadsheet, and presentation applications through Amazon Web Services' Quick suite to compete with Microsoft Office. Quick Docs is currently in testing, while Quick Sheets and Quick Slides will launch in January 2027, priced between $3–$40 per user per month. The applications were built with significant assistance from AI coding agents and designed to adapt to how people work. This represents AWS's broader strategy to leverage AI tools to enter new markets and differentiate from existing workplace productivity software.",
+        descriptionJa:
+          'アマゾンはAWS Quickスイートを通じてAI文書、スプレッドシート、プレゼンテーションアプリケーションを発表し、Microsoft Officeと競争しています。Quick Docsは現在テスト段階にあり、Quick SheetsとQuick Slidesは2027年1月に発表される予定で、価格はユーザーあたり月額3〜40ドルです。これらのアプリケーションはAIプログラミングエージェントを使用して開発されており、人々の働き方に適応するように設計されています。このイニシアティブは、AWSがAIを活用して新しい市場に進出し、差別化を実現するための広範な戦略の一部です。',
+        descriptionKo:
+          '아마존이 AWS Quick 스위트를 통해 AI 문서, 스프레드시트, 프레젠테이션 애플리케이션을 출시하여 마이크로소프트 Office와 경쟁하고 있습니다. Quick Docs는 현재 베타 단계에 있으며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다. 가격은 사용자당 월 3~40달러입니다. 이 애플리케이션들은 AI 코딩 에이전트를 사용하여 개발되었으며, 사람들의 업무 방식에 맞게 설계되었습니다. 이는 AWS가 AI를 활용하여 새로운 시장에 진출하고 차별화를 이루려는 광범위한 전략의 일부입니다.',
+        url: 'https://www.businesstimes.com.sg/startups-tech/technology/amazon-challenges-microsoft-document-spreadsheet-apps',
+        entityType: 'platform',
+        status: 'active',
+        sources: [
+          // i18n-allow-unpaired — provenance for the pending-review stub above
+          {
+            label: 'Business Times Tech',
+            url: 'https://www.businesstimes.com.sg/startups-tech/technology/amazon-challenges-microsoft-document-spreadsheet-apps',
+            date: '2026-11-30',
+          },
+        ],
+        updated: '2026-12-06',
+        _pendingReview: true,
+        discoveryNote:
+          'Auto-discovered via Business Times Tech; headline: "Amazon challenges Microsoft with document, spreadsheet apps"; confidence=high; entity=medium; entity note: The article announces new productivity products (Quick Docs, Quick Sheets, Quick Slides) added to AWS Quick, Amazon\'s platform to compete with Microsoft Office.',
+      },
+      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
+      {
+        id: 'antiscam-pango',
+        name: 'AntiScam Pango',
+        nameEn: 'AntiScam Pango',
+        nameJa: 'AntiScam Pango',
+        nameKo: 'AntiScam Pango',
+        description:
+          'AntiScam Pango 是由新加坡政府技术局与谷歌 DeepMind 合作推出的 Android 应用。该应用使用本地 AI 模型分析接收的信息，检测具有诈骗特征的会话并向用户发出警报，同时在设备本地进行分析以保护隐私。应用支持 WhatsApp、Telegram 和短信等多个平台，AI 模型基于新加坡诈骗模式训练，可识别针对本地用户的常见诈骗手段。',
+        descriptionEn:
+          'AntiScam Pango is a new Android application launched by GovTech Singapore in collaboration with Google DeepMind to help users identify suspicious messages and scam patterns. The app uses on-device AI analysis to detect conversations showing scam characteristics and alerts users while maintaining privacy through local device processing. It supports WhatsApp, Telegram, and SMS, with its AI model trained on scam patterns specific to Singapore. The beta launch complements existing anti-scam tools like ScamShield and provides users proactive protection against evolving scam tactics.',
+        descriptionJa:
+          'AntiScam Pangoはシンガポール政府技術庁とGoogle DeepMindの協力によって開発されたAndroidアプリケーションです。このアプリケーションはローカルのAIモデルを使用して受け取った情報を分析し、詐欺的な特性を持つ会話を検出してユーザーにアラートを発信します。同時にデバイスのローカルで分析を実行してプライバシーを保護します。このアプリケーションはWhatsApp、Telegram、短信など複数のプラットフォームをサポートしており、シンガポール固有の詐欺パターンに基づいてトレーニングされたAIモデルは、ローカルユーザーを対象とした一般的な詐欺手段を識別することができます。',
+        descriptionKo:
+          'AntiScam Pango는 싱가포르 정부 기술청과 구글 DeepMind가 협력하여 출시한 Android 애플리케이션입니다. 이 애플리케이션은 로컬 AI 모델을 사용하여 수신한 정보를 분석하고, 사기 특성이 있는 대화를 감지하여 사용자에게 경고를 발송합니다. 동시에 기기 내에서 로컬로 분석하여 개인정보를 보호합니다. 애플리케이션은 WhatsApp, Telegram, 단문 메시지 등 여러 플랫폼을 지원하며, AI 모델은 싱가포르 사기 패턴을 기반으로 훈련되어 현지 사용자를 대상으로 하는 일반적인 사기 수법을 식별할 수 있습니다.',
+        url: 'https://www.tech.gov.sg/media/govtech-launches-antiscam-pango-beta-to-help-users-spot-suspicious-scam-messages-/',
+        entityType: 'product',
+        status: 'active',
+        founded: '2026',
+        sources: [
+          // i18n-allow-unpaired — provenance for the pending-review stub above
+          {
+            label: 'GovTech Singapore',
+            url: 'https://www.tech.gov.sg/media/govtech-launches-antiscam-pango-beta-to-help-users-spot-suspicious-scam-messages-/',
+            date: '2026-11-04',
+          },
+        ],
+        updated: '2026-12-06',
+        _pendingReview: true,
+        discoveryNote:
+          'Auto-discovered via GovTech Singapore; headline: "GovTech Launches AntiScam Pango Beta to Help Users Spot Suspicious Scam Messages"; confidence=high; entity=high',
       },
     ],
   },
