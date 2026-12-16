@@ -1055,6 +1055,46 @@ This is not just a regional-HQ story. It connects OpenAI’s deployment engineer
         relatedTimelineYears: [],
         relatedPostSlugs: [],
       },
+      {
+        id: 'national-ai-missions',
+        title: '国家人工智能任务',
+        titleEn: 'National AI Missions',
+        titleJa: '国家AI任務',
+        titleKo: '국가 인공지능 임무',
+        date: '2026-11',
+        source: '智慧国家与数字政府办公室 (SNDGO)',
+        sourceOrgUrl: 'https://www.smartnation.gov.sg/',
+        sourceUrl: 'https://www.smartnation.gov.sg/initiatives/national-ai-missions/',
+        summary:
+          '新加坡国家人工智能任务计划汇聚企业、研究机构和政府部门，在先进制造、连接、金融服务和医疗保健四个优先部门开发、测试、部署和扩展人工智能解决方案。该计划利用新加坡的基础设施、人才、资本和国际位置创建人工智能创新的真实场景测试平台。在新加坡开发的解决方案可在亚太地区及全球范围扩展。该倡议建立在新加坡国家人工智能战略基础上，旨在加强人工智能转型所需的人才、研究能力和基础设施。',
+        content: `新加坡国家人工智能任务计划汇聚企业、研究机构和政府部门，在先进制造、连接、金融服务和医疗保健四个优先部门开发、测试、部署和扩展人工智能解决方案。该计划利用新加坡的基础设施、人才、资本和国际位置创建人工智能创新的真实场景测试平台。在新加坡开发的解决方案可在亚太地区及全球范围扩展。该倡议建立在新加坡国家人工智能战略基础上，旨在加强人工智能转型所需的人才、研究能力和基础设施。`,
+        summaryEn:
+          "Singapore's National AI Missions unite companies, researchers and government to develop and deploy AI solutions across Advanced Manufacturing, Connectivity, Financial Services and Healthcare. The missions leverage Singapore's infrastructure, talent, capital and international position to create real-world testbeds for AI innovation. Solutions developed in Singapore can scale across the Asia-Pacific region and beyond. The initiative builds on Singapore's National AI Strategy to strengthen talent, research capabilities and infrastructure.",
+        contentEn: `Singapore's National AI Missions unite companies, researchers and government to develop and deploy AI solutions across Advanced Manufacturing, Connectivity, Financial Services and Healthcare. The missions leverage Singapore's infrastructure, talent, capital and international position to create real-world testbeds for AI innovation. Solutions developed in Singapore can scale across the Asia-Pacific region and beyond. The initiative builds on Singapore's National AI Strategy to strengthen talent, research capabilities and infrastructure.`,
+        summaryJa:
+          'シンガポール国家AI任務計画は、企業、研究機関、政府部門を集結し、先進製造、接続性、金融サービス、医療保健の4つの優先部門においてAI解決案を開発、テスト、展開、拡張します。この計画は、シンガポールのインフラストラクチャ、人材、資本、および国際的な立地を活用して、AI革新のための実世界テストベッドを作成します。シンガポールで開発された解決案は、アジア太平洋地域および世界規模で拡張できます。この取り組みはシンガポール国家AI戦略の基礎の上に構築されており、AI変革に必要な人材、研究能力、およびインフラストラクチャを強化することを目指しています。',
+        contentJa: `シンガポール国家AI任務計画は、企業、研究機関、政府部門を集結し、先進製造、接続性、金融サービス、医療保健の4つの優先部門においてAI解決案を開発、テスト、展開、拡張します。この計画は、シンガポールのインフラストラクチャ、人材、資本、および国際的な立地を活用して、AI革新のための実世界テストベッドを作成します。シンガポールで開発された解決案は、アジア太平洋地域および世界規模で拡張できます。この取り組みはシンガポール国家AI戦略の基礎の上に構築されており、AI変革に必要な人材、研究能力、およびインフラストラクチャを強化することを目指しています。`,
+        summaryKo:
+          '싱가포르 국가 인공지능 임무 프로그램은 기업, 연구 기관 및 정부 부서를 모아, 첨단 제조, 연결, 금융 서비스, 의료 보건의 네 가지 우선 부문에서 인공지능 솔루션을 개발, 테스트, 배포 및 확장합니다. 이 계획은 싱가포르의 기반시설, 인재, 자본 및 국제적 위치를 활용하여 인공지능 혁신을 위한 실제 환경 테스트 플랫폼을 조성합니다. 싱가포르에서 개발한 솔루션은 아시아-태평양 지역 및 전 세계적으로 확장될 수 있습니다. 이 사업은 싱가포르 국가 인공지능 전략을 기초로 하며, 인공지능 전환에 필요한 인재, 연구 능력 및 기반시설을 강화하는 것을 목표로 합니다.',
+        contentKo: `싱가포르 국가 인공지능 임무 프로그램은 기업, 연구 기관 및 정부 부서를 모아, 첨단 제조, 연결, 금융 서비스, 의료 보건의 네 가지 우선 부문에서 인공지능 솔루션을 개발, 테스트, 배포 및 확장합니다. 이 계획은 싱가포르의 기반시설, 인재, 자본 및 국제적 위치를 활용하여 인공지능 혁신을 위한 실제 환경 테스트 플랫폼을 조성합니다. 싱가포르에서 개발한 솔루션은 아시아-태평양 지역 및 전 세계적으로 확장될 수 있습니다. 이 사업은 싱가포르 국가 인공지능 전략을 기초로 하며, 인공지능 전환에 필요한 인재, 연구 능력 및 기반시설을 강화하는 것을 목표로 합니다.`,
+        whyItMatters: '新加坡把国家 AI 战略收窄至贡献近 40% GDP 的四大行业，SNDGO 押注集中资源换取可规模化样板效应',
+        whyItMattersEn:
+          'Singapore narrows its national AI strategy to four major industries contributing nearly 40% of GDP, with SNDGO betting that concentrated resources will generate scalable model effects.',
+        whyItMattersJa:
+          'シンガポール は国家 AI 戦略を、国内総生産（GDP）の約 40% に貢献する 4 つの主要産業に絞り込んでいます。SNDGO は、集中したリソースによって、規模化可能なモデル効果を得ることに賭けています。',
+        whyItMattersKo:
+          '싱가포르는 국가 AI 전략을 GDP의 약 40%를 차지하는 4대 산업으로 축소하고 있으며, SNDGO는 자원 집중이 확장 가능한 모범 효과를 가져올 수 있다고 판단합니다',
+        sourceEn: 'Smart Nation and Digital Government Office (SNDGO)',
+        sourceJa: 'スマート国家・デジタル政府オフィス (SNDGO)',
+        sourceKo: '스마트네이션·디지털정부청 (SNDGO)',
+        ministry: undefined,
+        authorPersonIds: [],
+        relatedDebateIds: [],
+        relatedLeverNumbers: [],
+        relatedTimelineYears: [],
+        relatedPostSlugs: [],
+        addedAt: '2026-12-06',
+      },
     ],
   },
   {
