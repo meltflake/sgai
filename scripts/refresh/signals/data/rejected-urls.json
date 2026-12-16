@@ -634,5 +634,47 @@
     "reason": "non-sg",
     "decidedAt": "2026-12-09",
     "ref": "score 4: A new national-level Ministry of Education framework on AI literacy in China's schools, useful as an international benchmark but not Singapore news itself."
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/from-classroom-to-cutting-edge-ai-how-microsoft-is-nurturing-singapores-next-generation-of-talent",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is an EDB/Microsoft PR feature marking MSRA Singapore's first anniversary and highlighting existing talent programmes (internships, joint PhDs, summer school), not a new policy or fundin"
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/hakuhodo-network-in-singapore-launches-a-multi-million-ai-rd-hub-to-get-deeper-into-the-heart-of-human-behaviour",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is a company-issued PR piece about an EDB-supported AI marketing hub from an ad network, a routine corporate launch rather than policy or a major (>=S$100m) funding event."
+  },
+  {
+    "url": "https://www.a-star.edu.sg/cfar/news/features/proposalforge-team-wins-top-prize-at-cfar-agentic-ai-hackathon",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: A routine feature on an internal A*STAR hackathon winner, not a policy, funding or deployment milestone."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/amid-fears-ai-driven-job-losses-young-professionals-may-have-edge-says-linqalpha-co-founder",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: It is an opinion piece by a US-based startup co-founder on AI and career advantage, with no Singapore-specific policy, deal, or institution involved."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: This is a South Korea commentary on AI-assisted exam cheating with no substantial Singapore connection."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: The piece recaps AI math milestones from May through November as a global trend/career-anxiety feature with no Singapore angle, not a fresh single event."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 1: This is a global OpenAI hardware/supply-chain story about a China entity, with no Singapore connection and no AI policy, model, or adoption content."
   }
 ]
