@@ -92,6 +92,16 @@ test('topEmployers normalizes casing/whitespace and keeps dominant casing', () =
   assert.deepEqual(top[1], { employer: 'GovTech', openings: 1 });
 });
 
+test('topEmployers skips licensed recruitment agencies', () => {
+  const jobs = [
+    job({ uuid: 'a', postedCompany: { name: 'PERSOL SINGAPORE PTE. LTD.' } }),
+    job({ uuid: 'b', postedCompany: { name: 'Persol Singapore Pte. Ltd.' } }),
+    job({ uuid: 'c', postedCompany: { name: 'RANDSTAD PTE. LIMITED' } }),
+    job({ uuid: 'd', postedCompany: { name: 'TIKTOK PTE. LTD.' } }),
+  ];
+  assert.deepEqual(topEmployers(jobs), [{ employer: 'TIKTOK PTE. LTD.', openings: 1 }]);
+});
+
 // ── role rules ──────────────────────────────────────────────────────────
 
 test('role rules: precedence and coverage', () => {

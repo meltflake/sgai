@@ -93,9 +93,21 @@ export function dedupByUuid(batches: McfJob[][]): McfJob[] {
 // ── Top employers ───────────────────────────────────────────────────────
 
 /** Normalization key: trimmed, whitespace-collapsed, case-insensitive.
- *  Display name = the most frequent original casing. Recruiters stay in
- *  v1; AGENCY_DENYLIST grows via PR review when they crowd the table. */
-export const AGENCY_DENYLIST: string[] = [];
+ *  Display name = the most frequent original casing. AGENCY_DENYLIST holds
+ *  recruitment agencies that post for unnamed clients; it grows via PR
+ *  review. Keys are lowercase. It filters only this table — totals,
+ *  salaries and role counts still include agency postings. */
+export const AGENCY_DENYLIST: string[] = [
+  // Added 2026-12-17 after the Dec snapshot (PERSOL led every month).
+  'persol singapore pte. ltd.',
+  'persol outsourcing singapore pte. ltd.',
+  'randstad pte. limited',
+  'the supreme hr advisory pte. ltd.',
+  'recruitpedia pte. ltd.',
+  'scientec consulting pte. ltd.', // EA licence 11C5781
+  'flintex consulting pte. ltd.', // EA licence 17C8724
+  'rn care pte. ltd.', // EA licence 17C8900
+];
 
 export function topEmployers(jobs: McfJob[], limit = 10): Array<{ employer: string; openings: number }> {
   const groups = new Map<string, { casings: Map<string, number>; count: number }>();
