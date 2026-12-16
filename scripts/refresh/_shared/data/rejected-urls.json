@@ -22,5 +22,11 @@
     "reason": "Already in benchmarking.ts with the same sourceUrl.",
     "decidedAt": "2026-09-05",
     "ref": "#269"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials",
+    "reason": "A news story about Nvidia export controls, not a startup or unicorn. Nvidia is already in ecosystem.ts; the ecosystem run dropped the same URL as already-covered.",
+    "decidedAt": "2026-12-16",
+    "ref": "#451, #448"
   }
 ]
