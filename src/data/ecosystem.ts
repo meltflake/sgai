@@ -758,7 +758,6 @@ But AISG's bottlenecks are real: **talent retention is weak** (apprentices leave
         ],
         updated: '2026-06-10',
       },
-      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
       {
         id: 'granite-asia',
         name: 'Granite Asia',
@@ -772,12 +771,52 @@ But AISG's bottlenecks are real: **talent retention is weak** (apprentices leave
         descriptionJa:
           'Granite Asiaはマルチアセット投資プラットフォームであり、GGV Capitalの米国およびアジア事業から分離して設立されました。Jenny LeeとFoo Jixinが上級管理パートナーを務めています。同社は起業家との協力とネットワーク構築に注力し、地政学的緊張とAIの転換がもたらす課題に対処しています。投資の重点はAIネイティブ企業、AIアプリケーション、AIトランスフォーメーションの3分野に集中しています。シンガポール港湾庁(PSA)との提携による5,000万米ドルのサプライチェーン革新基金の立ち上げ、Integral Groupとのパートナーシップ確立、およびシンガポール取引所(SGX)とのNextGen Tech 30プロジェクトの共同運営を通じて、同社はアジア及びその他地域でのテクノロジー企業の拡大に対してエコシステム支援を提供しています。',
         descriptionKo:
-          'Granite Asia는 GGV Capital의 미주 및 아시아 사업에서 분리되어 출범한 다중자산 투자 플랫폼이며, Jenny Lee와 Foo Jixin이 시니어 매니징 파트너입니다. 회사는 창업가들과의 협력 및 다양한 네트워크 연결을 통해 지정학적 긴장과 인공지능 전환으로 인한 도전에 대응하고 있으며, 투자 초점은 AI 네이티브 기업, AI 애플리케이션, AI 전환의 세 가지 영역에 집중되어 있습니다. PSA(싱가포르항만청)와의 협력을 통해 5천만 싱가포르 달러 규모의 공급망 혁신 펀드를 출범하고, Integral Group과 파트너십을 체결하며, SGX(싱가포르거래소)와 함께 NextGen Tech 30 프로젝트를 공동 운영함으로써, 아시아 및 그 이상의 지역에서 기술 기업의 확장을 위한 생태계 지원을 제공하고 있습니다.',
+          'Granite Asia는 GGV Capital의 미주 및 아시아 사업에서 분리되어 출범한 다중자산 투자 플랫폼이며, Jenny Lee와 Foo Jixin이 시니어 매니징 파트너입니다. 회사는 창업가들과의 협력 및 다양한 네트워크 연결을 통해 지정학적 긴장과 인공지능 전환으로 인한 도전에 대응하고 있으며, 투자 초점은 AI 네이티브 기업, AI 애플리케이션, AI 전환의 세 가지 영역에 집중되어 있습니다. PSA(싱가포르항만청)와의 협력을 통해 5천만 미국 달러 규모의 공급망 혁신 펀드를 출범하고, Integral Group과 파트너십을 체결하며, SGX(싱가포르거래소)와 함께 NextGen Tech 30 프로젝트를 공동 운영함으로써, 아시아 및 그 이상의 지역에서 기술 기업의 확장을 위한 생태계 지원을 제공하고 있습니다.',
+        whatItIs: `Granite Asia 是一个多资产投资平台，前身是 GGV Capital 的亚洲业务。GGV 的美国和亚洲业务分拆后，Jenny Lee 和 Foo Jixin 把亚洲部分改名为 Granite Asia。
+
+- **AI 投资**：重点看三类公司：AI 原生公司（如 AI 药物发现）、AI 应用公司、帮助企业做 AI 转型的公司
+- **与 PSA 的基金**：2026 年 9 月与新加坡港口运营商 PSA 设立 5000 万美元基金，把港口、物流和供应链技术推向大规模应用
+- **与 SGX 的项目**：和新加坡交易所合办 NextGen Tech 30，为有潜力的科技公司对接伙伴、提高曝光
+- **跨境伙伴**：与 Integral Group 合作，借助对方在日本市场的经验`,
+        whatItIsEn: `Granite Asia is a multi-asset investment platform that grew out of GGV Capital's Asia business. After GGV split its US and Asia operations, Jenny Lee and Foo Jixin renamed the Asia side Granite Asia.
+
+- **AI investing**: it focuses on three groups: AI-native companies (such as AI drug discovery), AI applications, and companies that help others with AI transformation
+- **Fund with PSA**: in September 2026 it set up a US$50 million fund with Singapore port operator PSA to bring port, logistics and supply-chain technology into wide use
+- **Programme with SGX**: it runs NextGen Tech 30 with the Singapore Exchange, which gives promising tech companies introductions to partners and more visibility
+- **Cross-border partner**: it works with Integral Group to use that firm's experience in Japan`,
+        whatItIsJa: `Granite Asia は GGV Capital のアジア事業を前身とするマルチアセット投資プラットフォームです。GGV が米国事業とアジア事業を分離した後、Jenny Lee と Foo Jixin がアジア側を Granite Asia に改称しました。
+
+- **AI 投資**：AI ネイティブ企業（AI 創薬など）、AI アプリケーション企業、企業の AI 転換を支援する企業の 3 分野に注力
+- **PSA とのファンド**：2026 年 9 月、シンガポールの港湾運営会社 PSA と 5,000 万米ドルのファンドを設立し、港湾・物流・サプライチェーン技術の大規模導入を後押し
+- **SGX とのプログラム**：シンガポール取引所と NextGen Tech 30 を共同運営し、有望なテック企業にパートナー紹介と露出の機会を提供
+- **国境を越えた提携**：Integral Group と提携し、同社の日本市場での経験を活用`,
+        whatItIsKo: `Granite Asia는 GGV Capital의 아시아 사업에서 출발한 다중자산 투자 플랫폼입니다. GGV가 미국 사업과 아시아 사업을 분리한 뒤, Jenny Lee와 Foo Jixin이 아시아 쪽을 Granite Asia로 이름을 바꿨습니다.
+
+- **AI 투자**: AI 네이티브 기업(AI 신약 개발 등), AI 애플리케이션 기업, 기업의 AI 전환을 돕는 기업 세 분야에 집중
+- **PSA와의 펀드**: 2026년 9월 싱가포르 항만 운영사 PSA와 5천만 미국 달러 규모 펀드를 설립해 항만·물류·공급망 기술의 대규모 도입을 지원
+- **SGX와의 프로그램**: 싱가포르거래소와 NextGen Tech 30을 공동 운영하며 유망 기술 기업에 파트너 소개와 노출 기회를 제공
+- **국경 간 파트너십**: Integral Group과 협력해 일본 시장 경험을 활용`,
+        aiRelevance:
+          'Granite Asia 把 AI 列为主要投资方向，并按 AI 原生、AI 应用、AI 转型三类分配资金。它是亚洲 AI 初创公司的资金来源之一。',
+        aiRelevanceEn:
+          'Granite Asia makes AI a main investment theme and splits its money across AI-native companies, AI applications and AI transformation. It is one source of capital for AI startups in Asia.',
+        aiRelevanceJa:
+          'Granite Asia は AI を主要な投資テーマとし、AI ネイティブ、AI アプリケーション、AI 転換の 3 分野に資金を配分しています。アジアの AI スタートアップにとって資金源の一つです。',
+        aiRelevanceKo:
+          'Granite Asia는 AI를 주요 투자 주제로 삼고 AI 네이티브, AI 애플리케이션, AI 전환 세 분야에 자금을 배분합니다. 아시아 AI 스타트업의 자금원 중 하나입니다.',
+        singaporeRelevance:
+          '它和新加坡的两个关键机构直接合作：与 PSA 设立供应链技术基金，与 SGX 合办 NextGen Tech 30。后者和新加坡想吸引更多科技公司在本地上市的目标相关。',
+        singaporeRelevanceEn:
+          "It works directly with two key Singapore institutions: a supply-chain technology fund with PSA, and NextGen Tech 30 with SGX. The SGX programme ties in with Singapore's aim to get more tech companies to list locally.",
+        singaporeRelevanceJa:
+          'シンガポールの主要機関 2 つと直接協力しています。PSA とはサプライチェーン技術ファンドを、SGX とは NextGen Tech 30 を運営しています。後者は、より多くのテック企業を国内上場に呼び込むというシンガポールの目標と関わります。',
+        singaporeRelevanceKo:
+          '싱가포르의 핵심 기관 두 곳과 직접 협력합니다. PSA와는 공급망 기술 펀드를, SGX와는 NextGen Tech 30을 운영합니다. 후자는 더 많은 기술 기업을 현지 상장으로 끌어들이려는 싱가포르의 목표와 연결됩니다.',
         url: 'https://www.businesstimes.com.sg/startups-tech/technology/focusing-founders-and-networks-key-multi-asset-platform-granite-asia',
         entityType: 'partner',
         status: 'active',
         sources: [
-          // i18n-allow-unpaired — provenance for the pending-review stub above
+          // i18n-allow-unpaired — source label is a publisher name
           {
             label: 'Business Times Tech',
             url: 'https://www.businesstimes.com.sg/startups-tech/technology/focusing-founders-and-networks-key-multi-asset-platform-granite-asia',
@@ -785,7 +824,7 @@ But AISG's bottlenecks are real: **talent retention is weak** (apprentices leave
           },
         ],
         updated: '2026-12-06',
-        _pendingReview: true,
+        addedAt: '2026-12-17',
         discoveryNote:
           'Auto-discovered via Business Times Tech; headline: "Focusing on founders and networks key for multi-asset platform Granite Asia"; confidence=high; entity=high',
       },
@@ -6075,38 +6114,6 @@ Take: Synergos is one of AISG's "frontier bets" — solid technically, slow to l
         ],
         updated: '2026-05-02',
       },
-      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
-      {
-        id: 'aws-quick',
-        name: 'AWS Quick',
-        nameEn: 'AWS Quick',
-        nameJa: 'AWS Quick',
-        nameKo: 'AWS Quick',
-        description:
-          '亚马逊通过AWS Quick套件推出AI文档、电子表格和演示应用，与微软Office竞争。Quick Docs现处测试阶段，Quick Sheets和Quick Slides将于2027年1月推出，价格为每用户每月3至40美元。应用使用AI编程代理开发，设计适应人们的工作方式。此举是AWS利用AI进入新市场、实现差异化的更广泛战略。',
-        descriptionEn:
-          "Amazon is launching AI-powered document, spreadsheet, and presentation applications through Amazon Web Services' Quick suite to compete with Microsoft Office. Quick Docs is currently in testing, while Quick Sheets and Quick Slides will launch in January 2027, priced between $3–$40 per user per month. The applications were built with significant assistance from AI coding agents and designed to adapt to how people work. This represents AWS's broader strategy to leverage AI tools to enter new markets and differentiate from existing workplace productivity software.",
-        descriptionJa:
-          'アマゾンはAWS Quickスイートを通じてAI文書、スプレッドシート、プレゼンテーションアプリケーションを発表し、Microsoft Officeと競争しています。Quick Docsは現在テスト段階にあり、Quick SheetsとQuick Slidesは2027年1月に発表される予定で、価格はユーザーあたり月額3〜40ドルです。これらのアプリケーションはAIプログラミングエージェントを使用して開発されており、人々の働き方に適応するように設計されています。このイニシアティブは、AWSがAIを活用して新しい市場に進出し、差別化を実現するための広範な戦略の一部です。',
-        descriptionKo:
-          '아마존이 AWS Quick 스위트를 통해 AI 문서, 스프레드시트, 프레젠테이션 애플리케이션을 출시하여 마이크로소프트 Office와 경쟁하고 있습니다. Quick Docs는 현재 베타 단계에 있으며, Quick Sheets와 Quick Slides는 2027년 1월에 출시될 예정입니다. 가격은 사용자당 월 3~40달러입니다. 이 애플리케이션들은 AI 코딩 에이전트를 사용하여 개발되었으며, 사람들의 업무 방식에 맞게 설계되었습니다. 이는 AWS가 AI를 활용하여 새로운 시장에 진출하고 차별화를 이루려는 광범위한 전략의 일부입니다.',
-        url: 'https://www.businesstimes.com.sg/startups-tech/technology/amazon-challenges-microsoft-document-spreadsheet-apps',
-        entityType: 'platform',
-        status: 'active',
-        sources: [
-          // i18n-allow-unpaired — provenance for the pending-review stub above
-          {
-            label: 'Business Times Tech',
-            url: 'https://www.businesstimes.com.sg/startups-tech/technology/amazon-challenges-microsoft-document-spreadsheet-apps',
-            date: '2026-11-30',
-          },
-        ],
-        updated: '2026-12-06',
-        _pendingReview: true,
-        discoveryNote:
-          'Auto-discovered via Business Times Tech; headline: "Amazon challenges Microsoft with document, spreadsheet apps"; confidence=high; entity=medium; entity note: The article announces new productivity products (Quick Docs, Quick Sheets, Quick Slides) added to AWS Quick, Amazon\'s platform to compete with Microsoft Office.',
-      },
-      // i18n-allow-unpaired — auto-discovered stub; complete required fields on promotion
       {
         id: 'antiscam-pango',
         name: 'AntiScam Pango',
@@ -6121,12 +6128,52 @@ Take: Synergos is one of AISG's "frontier bets" — solid technically, slow to l
           'AntiScam Pangoはシンガポール政府技術庁とGoogle DeepMindの協力によって開発されたAndroidアプリケーションです。このアプリケーションはローカルのAIモデルを使用して受け取った情報を分析し、詐欺的な特性を持つ会話を検出してユーザーにアラートを発信します。同時にデバイスのローカルで分析を実行してプライバシーを保護します。このアプリケーションはWhatsApp、Telegram、短信など複数のプラットフォームをサポートしており、シンガポール固有の詐欺パターンに基づいてトレーニングされたAIモデルは、ローカルユーザーを対象とした一般的な詐欺手段を識別することができます。',
         descriptionKo:
           'AntiScam Pango는 싱가포르 정부 기술청과 구글 DeepMind가 협력하여 출시한 Android 애플리케이션입니다. 이 애플리케이션은 로컬 AI 모델을 사용하여 수신한 정보를 분석하고, 사기 특성이 있는 대화를 감지하여 사용자에게 경고를 발송합니다. 동시에 기기 내에서 로컬로 분석하여 개인정보를 보호합니다. 애플리케이션은 WhatsApp, Telegram, 단문 메시지 등 여러 플랫폼을 지원하며, AI 모델은 싱가포르 사기 패턴을 기반으로 훈련되어 현지 사용자를 대상으로 하는 일반적인 사기 수법을 식별할 수 있습니다.',
+        whatItIs: `AntiScam Pango 是新加坡政府科技局（GovTech）推出的 Android 反诈应用，2026 年 11 月 4 日在 STACK 大会上发布测试版，可在 Google Play 下载。
+
+- **工作方式**：在后台读取 WhatsApp、Telegram 和短信的消息通知，把同一发送方的消息串成一段对话，识别逐步展开的诈骗
+- **端侧 AI**：模型在手机上运行。用户不主动举报，消息内容就不会发到外部服务器
+- **本地训练**：模型用与新加坡相关的诈骗模式和场景训练，针对本地常见的诈骗手法
+- **合作方**：AI 能力由 GovTech 和 Google DeepMind 合作开发。测试期内双方继续改进模型`,
+        whatItIsEn: `AntiScam Pango is an Android anti-scam app from GovTech Singapore. Its beta launched at the STACK Conference on 4 November 2026 and is on Google Play.
+
+- **How it works**: it reads incoming message notifications from WhatsApp, Telegram and SMS in the background, and chains messages from the same sender into one conversation to catch scams that unfold over time
+- **On-device AI**: the model runs on the phone. Message content does not go to external servers unless the user chooses to report it
+- **Local training**: the model is trained on scam patterns and scenarios relevant to Singapore, to catch tactics that target local users
+- **Partner**: GovTech built the AI with Google DeepMind, and the two continue to improve it during the beta`,
+        whatItIsJa: `AntiScam Pango はシンガポール政府技術庁（GovTech）が提供する Android 向け詐欺対策アプリです。2026 年 11 月 4 日に STACK カンファレンスでベータ版が公開され、Google Play で入手できます。
+
+- **仕組み**：WhatsApp、Telegram、SMS の通知をバックグラウンドで読み取り、同じ送信者のメッセージを一つの会話としてつなげ、時間をかけて進む詐欺を検知
+- **端末上の AI**：モデルはスマートフォン上で動作。ユーザーが通報しない限り、メッセージ内容は外部サーバーに送られない
+- **ローカル学習**：シンガポールに関連する詐欺パターンとシナリオで学習し、国内でよく使われる手口を検知
+- **提携先**：AI 機能は GovTech と Google DeepMind が共同開発し、ベータ期間中も改良を続ける`,
+        whatItIsKo: `AntiScam Pango는 싱가포르 정부기술청(GovTech)이 내놓은 Android 사기 방지 앱입니다. 2026년 11월 4일 STACK 콘퍼런스에서 베타 버전이 공개됐으며 Google Play에서 받을 수 있습니다.
+
+- **작동 방식**: WhatsApp, Telegram, SMS 알림을 백그라운드에서 읽고, 같은 발신자의 메시지를 하나의 대화로 묶어 시간에 걸쳐 진행되는 사기를 탐지
+- **기기 내 AI**: 모델이 휴대폰에서 실행됨. 사용자가 신고하지 않으면 메시지 내용은 외부 서버로 전송되지 않음
+- **현지 학습**: 싱가포르 관련 사기 패턴과 시나리오로 학습해 현지에서 흔한 수법을 탐지
+- **협력사**: AI 기능은 GovTech와 Google DeepMind가 공동 개발했으며, 베타 기간에도 계속 개선`,
+        aiRelevance:
+          '它展示了小模型在手机端做实时风险识别的用法：不上传消息，也能判断诈骗。GovTech 称这次合作在探索小型 AI 模型能做到什么程度。',
+        aiRelevanceEn:
+          'It shows a small model doing real-time risk detection on the phone: it judges scams without uploading messages. GovTech says the work with Google DeepMind tests how far small AI models can go.',
+        aiRelevanceJa:
+          '小型モデルがスマートフォン上でリアルタイムにリスクを判定する事例です。メッセージをアップロードせずに詐欺を判断します。GovTech は、この協力で小型 AI モデルの可能性を広げていると述べています。',
+        aiRelevanceKo:
+          '소형 모델이 휴대폰에서 실시간으로 위험을 판별하는 사례입니다. 메시지를 업로드하지 않고도 사기를 판단합니다. GovTech는 이번 협력이 소형 AI 모델의 가능성을 넓히고 있다고 밝혔습니다.',
+        singaporeRelevance:
+          '诈骗是新加坡的重点治理问题。这款应用由政府机构开发，用本地诈骗案例训练模型，是政府把 AI 直接用于公共安全的例子。',
+        singaporeRelevanceEn:
+          'Scams are a priority problem in Singapore. A government agency built this app and trained its model on local scam patterns, so it is a case of the government using AI directly for public safety.',
+        singaporeRelevanceJa:
+          '詐欺はシンガポールの重点課題です。このアプリは政府機関が開発し、国内の詐欺パターンでモデルを学習させました。政府が AI を公共の安全に直接使う事例です。',
+        singaporeRelevanceKo:
+          '사기는 싱가포르의 중점 과제입니다. 이 앱은 정부 기관이 개발했고 현지 사기 패턴으로 모델을 학습시켰습니다. 정부가 AI를 공공 안전에 직접 활용하는 사례입니다.',
         url: 'https://www.tech.gov.sg/media/govtech-launches-antiscam-pango-beta-to-help-users-spot-suspicious-scam-messages-/',
         entityType: 'product',
         status: 'active',
         founded: '2026',
         sources: [
-          // i18n-allow-unpaired — provenance for the pending-review stub above
+          // i18n-allow-unpaired — source label is a publisher name
           {
             label: 'GovTech Singapore',
             url: 'https://www.tech.gov.sg/media/govtech-launches-antiscam-pango-beta-to-help-users-spot-suspicious-scam-messages-/',
@@ -6134,7 +6181,7 @@ Take: Synergos is one of AISG's "frontier bets" — solid technically, slow to l
           },
         ],
         updated: '2026-12-06',
-        _pendingReview: true,
+        addedAt: '2026-12-17',
         discoveryNote:
           'Auto-discovered via GovTech Singapore; headline: "GovTech Launches AntiScam Pango Beta to Help Users Spot Suspicious Scam Messages"; confidence=high; entity=high',
       },

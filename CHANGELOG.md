@@ -4,6 +4,20 @@
 
 ---
 
+## 0.29.17 — 2026-12-17
+
+### 调整：AI 招聘指数的主要雇主表
+
+- 招聘中介不再进入“主要雇主”表。名单写在 `scripts/refresh/jobs-index/compute.ts` 的 `AGENCY_DENYLIST`，共 8 家：PERSOL（两家）、Randstad、The Supreme HR Advisory、Recruitpedia、ScienTec Consulting、Flintex Consulting、RN Care。后三家有 MOM 职业介绍所执照号（11C5781、17C8724、17C8900）。
+- 原因：中介替不具名的客户招聘，读者看不到真正的雇主。PERSOL 在已发布的每个月都排第一，12 月占全部职位的 23%。
+- 职位总数、薪资和岗位分类仍包含中介职位。已发布的月份不重算，从下个月的快照起生效。
+- Hyperscal Solutions 和 ITCAN 暂不加入：查不到职业介绍所执照。
+
+### 审核：生态版图自动发现条目
+
+- 上线 Granite Asia 和 AntiScam Pango，去掉待审标记。韩文描述把 PSA 基金写成新元，改为美元（5000 万美元）。
+- 删除 AWS Quick：亚马逊的全球办公套件，与新加坡无关。链接写入生态版块的拒绝名单，以后不再提出。
+
 ## 2026-12-14
 
 ### 修复：视频资料
