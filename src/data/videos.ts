@@ -165,13 +165,13 @@ export const videos: VideoItem[] = [
       'シンガポール総理大臣ローレンス・ウォンはG20サミットで、各国がAI技術の採用を加速させて生活を改善し、同時にリスク防護を強化するよう呼びかけた。',
     summaryKo:
       '싱가포르 총리 Lawrence Wong은 G20 정상회담에서 각국이 AI 기술 채택을 가속화하여 삶을 개선하고, 동시에 위험 대응을 강화하도록 촉구했습니다.',
-    whyItMatters: '黄循财在 G20 为新加坡 AI 政策模式背书，推动加速采纳与强化防护的双轨思路进入全球议程',
+    whyItMatters: '黄循财在 G20 说，AI 采用太慢与超级智能失控同样值得担心，显示新加坡既重视安全护栏，也重视应用落地',
     whyItMattersEn:
-      "Lawrence Wong endorses Singapore's AI policy model at G20, driving the dual-track approach of accelerated adoption and strengthened safeguards into the global agenda",
+      'At the G20, Lawrence Wong said slow AI adoption should worry countries as much as superintelligence getting out of control, showing that Singapore cares about putting AI to use as well as about guardrails',
     whyItMattersJa:
-      'ローレンス・ウォンはG20でシンガポールのAI政策モデルを背書し、加速採用と防護強化の二重軌道アプローチをグローバルアジェンダへ導くことを推進した',
+      'ローレンス・ウォン首相はG20で、AI活用の遅れは超知能の制御喪失と同じくらい懸念すべきだと述べた。シンガポールが安全対策だけでなく、AIの実用化も重視していることを示している',
     whyItMattersKo:
-      'Lawrence Wong이 G20에서 싱가포르 인공지능 정책 모델을 지지하고, 채택 가속화와 보호 강화라는 양축 접근법을 글로벌 의제로 추진합니다.',
+      'Lawrence Wong 총리는 G20에서 AI 도입이 느린 것도 초지능이 통제를 벗어나는 위험만큼 우려해야 한다고 말했다. 싱가포르가 안전장치뿐 아니라 AI 활용도 중시한다는 점을 보여준다',
     topic: 'AI 战略与愿景',
     topicEn: 'AI Strategy & Vision',
     topicJa: 'AI 戦略とビジョン',
@@ -194,21 +194,22 @@ export const videos: VideoItem[] = [
     speakerType: 'government',
     date: '2026-12-16',
     duration: '02:13',
-    summary: "特朗普在二十国集团能源与AI全体会议上向新加坡总理黄循财表示，新加坡'不犯错'，回应新加坡的AI立场。",
+    summary:
+      '黄循财在 G20 能源与 AI 全体会议上说，推进 AI 的过程中难免犯错，这些教训也值得分享。特朗普回应说：「你不会犯错。」',
     summaryEn:
-      "US President Trump praised Singapore's AI position at the G20 plenary on energy and AI, telling PM Lawrence Wong that Singapore 'does not make mistakes.'",
+      'At the G20 plenary on energy and AI, PM Lawrence Wong said mistakes are likely along the way with AI and the lessons are worth sharing. US President Trump replied: "You do not make mistakes."',
     summaryJa:
-      'トランプはG20エネルギーおよびAI全体会議でシンガポール総理大臣ローレンス・ウォンに対して、「シンガポールは誤りを犯さない」と述べ、シンガポールのAI立場に応答した。',
+      'G20のエネルギー・AI全体会議で、ローレンス・ウォン首相は、AIを進める過程で間違いは起こり得るもので、その教訓も共有する価値があると述べた。トランプ大統領は「あなたは間違いを犯さない」と応じた。',
     summaryKo:
-      '트럼프는 20개국 에너지·AI 전체 회의에서 싱가포르 총리 Lawrence Wong에게 싱가포르가 「실수하지 않는다」고 표현하여 싱가포르의 AI 입장에 대응했습니다.',
+      'G20 에너지·AI 전체 회의에서 Lawrence Wong 총리는 AI를 추진하는 과정에서 실수가 있을 수 있으며 그 교훈도 공유할 가치가 있다고 말했다. 트럼프 대통령은 “당신은 실수하지 않는다”고 답했다.',
     whyItMatters:
-      '特朗普在 G20 AI 全体会议上的公开点名，将新加坡的 AI 治理路线抬到大国背书的高度，也让其后续决策容错空间更小',
+      '黄循财在 G20 会上说，新加坡不到一半的企业在用 AI，其中多数用得很浅，像聊天机器人，下一步是用 AI 改造运营',
     whyItMattersEn:
-      "Trump's public mention of Singapore at the G20 AI plenary elevates Singapore's AI governance approach to the level of major-power backing, narrowing the room for error in its subsequent policy decisions",
+      'Lawrence Wong told the G20 that fewer than half of Singapore businesses use AI, and most of those use it superficially, like a chatbot; the next step is to transform operations with it',
     whyItMattersJa:
-      'トランプがG20のAI全体会議での公開言及により、シンガポールのAI治理路線を大国による背書という高さまで引き上げ、その後続する決定における容誤空間をさらに狭くした',
+      'ローレンス・ウォン首相はG20で、AIを使うシンガポール企業は半数未満で、その多くはチャットボットのような表面的な利用にとどまると述べた。次の課題はAIによる業務の変革だ',
     whyItMattersKo:
-      'Trump의 G20 인공지능 전체 회의에서의 공개 언급이 싱가포르 인공지능 거버넌스 경로를 대국 지지의 높이로 격상시키는 동시에, 이후 의사결정의 오류 허용 범위를 더욱 축소합니다.',
+      'Lawrence Wong 총리는 G20에서 AI를 쓰는 싱가포르 기업이 절반에 못 미치며, 그중 대다수는 챗봇처럼 피상적으로 쓴다고 말했다. 다음 과제는 AI로 운영 방식을 바꾸는 것이다',
     topic: '国际合作与对标',
     topicEn: 'International Cooperation & Benchmarking',
     topicJa: '国際協力とベンチマーク',
