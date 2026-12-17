@@ -46,5 +46,11 @@
     "reason": "covered-elsewhere",
     "decidedAt": "2026-10-21",
     "ref": "#368 — Anthropic entity sourced from the EDB release instead; US share-fund story has no Singapore angle"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/amazon-challenges-microsoft-document-spreadsheet-apps",
+    "reason": "off-domain",
+    "decidedAt": "2026-12-17",
+    "ref": "#448 — AWS Quick is a global Amazon office suite with no Singapore angle; removed on review"
   }
 ]

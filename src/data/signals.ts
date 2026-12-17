@@ -46,6 +46,67 @@ export interface Signal {
 
 export const signals: Signal[] = [
   {
+    id: 'sig-20261214-aws-edb-data-centre-mou',
+    date: '2026-12-14',
+    title: 'AWS 与新加坡经发局签署百兆瓦数据中心备忘录',
+    titleEn: 'AWS, Singapore Economic Development Board sign 100-megawatt data centre MOU',
+    titleJa: 'AWSとシンガポール経済開発庁、100メガワット・データセンターの覚書に調印',
+    titleKo: 'AWS·EDB 100메가와트 데이터센터 양해각서 체결',
+    whyItMatters:
+      '100 MW 增量配额尚未敲定条款，却已绑定 National AI Missions，显示 EDB 把基础设施扩张当作兑现国家 AI 任务的筹码',
+    whyItMattersEn:
+      "The 100 MW incremental allocation's terms remain unfinalised, yet it is already bound to National AI Missions, showing that EDB treats infrastructure expansion as leverage to fulfil national AI missions.",
+    whyItMattersJa:
+      '100MW増量配額の条項はまだ確定していないのに、既にNational AI Missionsと結びつけられており、EDBがインフラ拡張を国家AIミッション実現のための切り札として扱っていることが分かります。',
+    whyItMattersKo:
+      '100 메가와트 증분 할당량은 조항이 아직 확정되지 않았음에도 이미 National AI Missions와 연동되어 있으며, 이는 EDB가 기초 인프라 확장을 국가 AI 임무 이행의 담보물로 활용하고 있음을 보여줍니다.',
+    sourceUrl:
+      'https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore',
+    sourceName: 'EDB',
+    topicIds: ['infrastructure-research', 'national-strategy', 'economy-industry'],
+    addedAt: '2026-12-16',
+  },
+  {
+    id: 'sig-20261211-sea-jurong-island-ai-data-center',
+    date: '2026-12-11',
+    title: 'Sea 获批在裕廊岛建 40 兆瓦 AI 数据中心',
+    titleEn: 'Sea approved for 40-megawatt AI data centre on Jurong Island',
+    titleJa: 'Sea、ジュロン島での40メガワットAIデータセンター建設を承認',
+    titleKo: 'Sea 주롱섬 40메가와트 AI 데이터센터 건설 승인',
+    whyItMatters: '12 亿新元、2029 年投产，Sea 首次自建数据中心，让新加坡主权级 AI 算力多了本土选项',
+    whyItMattersEn:
+      "S$1.2 billion and set to go live in 2029, Sea builds its first in-house data centre, giving Singapore's sovereign-grade AI computing power a new local option.",
+    whyItMattersJa:
+      '12億シンガポールドル、2029年投産で、Seaが初めて自社でデータセンターを建設し、シンガポールのソブリン級AI計算能力に国内選択肢をもたらします。',
+    whyItMattersKo:
+      '12억 싱가포르 달러, 2029년 가동 개시 — Sea의 첫 자체 건설 데이터센터가 싱가포르의 주권급 AI 연산 능력에 국내 선택지를 더해줍니다.',
+    sourceUrl:
+      'https://www.edb.gov.sg/en/news-and-insights/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore',
+    sourceName: 'EDB',
+    topicIds: ['infrastructure-research', 'economy-industry', 'national-strategy'],
+    addedAt: '2026-12-16',
+  },
+  {
+    id: 'sig-20261126-nvidia-halts-sea-chip-shipments',
+    date: '2026-11-26',
+    title: '英伟达暂停向新加坡等东南亚四国发货芯片',
+    titleEn: 'Nvidia suspends chip shipments to Singapore and other Southeast Asian countries',
+    titleJa: 'NVIDIA、シンガポール等東南アジア四ヶ国へのチップ出荷を一時停止',
+    titleKo: 'NVIDIA, 싱가포르 등 동남아 4개국으로 칩 발송 중단',
+    whyItMatters:
+      '英伟达经 Dell、Supermicro 切断对新加坡等四国芯片供货，暴露其 AI 枢纽定位仍受美国出口管制摆布而非自主可控',
+    whyItMattersEn:
+      'Nvidia severed chip supplies to Singapore and three other countries via Dell and Supermicro, exposing that its AI hub positioning remains under U.S. export control rather than being autonomous.',
+    whyItMattersJa:
+      'NVIDIAがDellおよびSupermicroを通じてシンガポール等4ヶ国へのチップ供給を遮断したことは、シンガポールのAIハブとしての地位が依然として米国の輸出管制に操られており、自主的に統制可能でないことを露呈しています',
+    whyItMattersKo:
+      '엔비디아가 델(Dell), 슈퍼마이크로(Supermicro)를 거쳐 싱가포르 등 4개국에 반도체 공급을 차단했으며, 이는 싱가포르의 AI 허브 위상이 여전히 미국 수출 규제에 종속되어 자주적 통제를 갖지 못함을 드러냈습니다',
+    sourceUrl: 'https://www.channelnewsasia.com/asia/nvidia-halts-chip-shipments-southeast-asia-6584351',
+    sourceName: 'CNA',
+    topicIds: ['infrastructure-research', 'national-security', 'international'],
+    addedAt: '2026-12-03',
+  },
+  {
     id: 'sig-20261124-malaysia-megaspeed-entity-list-advisory',
     date: '2026-11-24',
     title: '大马令数据中心断供美国黑名单企业',

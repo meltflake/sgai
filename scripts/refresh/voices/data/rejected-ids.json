@@ -90,6 +90,11 @@
     "date": "2021-04-05",
     "decidedAt": "2026-11-21"
   },
+  "cos-2022-speech": {
+    "reason": "pre-floor",
+    "date": "2022-03-08",
+    "decidedAt": "2026-12-16"
+  },
   "mas--building-trusted-foundations-for-digital-finance": {
     "reason": "non-ai",
     "decidedAt": "2026-11-11",
@@ -174,6 +179,11 @@
     "reason": "non-ai",
     "decidedAt": "2026-11-25",
     "note": "Speech centers on global economic resilience to an energy supply shock and Singapore's financial centre positioning; AI "
+  },
+  "mas--opening-speech-by-mr-gan-kim-yong-at-the-appmc-on-15-june-2026": {
+    "reason": "non-ai",
+    "decidedAt": "2026-12-16",
+    "note": "Speech concerns precious metals market infrastructure, gold trading, clearing systems and vaulting in Singapore; tokenis"
   },
   "moh--addenda-to-president-s-address-caring-society": {
     "reason": "pre-floor",
@@ -7869,6 +7879,11 @@
     "reason": "non-ai",
     "decidedAt": "2026-11-24",
     "note": "The speech reports Singapore-China bilateral cooperation on trade services, finance linkages, and public health; 'scienc"
+  },
+  "pmo--dpm-gan-kim-yong-dialogue-at-the-sph-asia-future-summit-2026": {
+    "reason": "non-ai",
+    "decidedAt": "2026-12-16",
+    "note": "AI chips and compute access are discussed substantively in the final section as a policy matter (Singapore's AI mission,"
   },
   "pmo--dpm-gan-kim-yong-opening-remarks-at-the-20th-jcbc": {
     "reason": "pre-floor",

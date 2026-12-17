@@ -634,5 +634,95 @@
     "reason": "non-sg",
     "decidedAt": "2026-12-09",
     "ref": "score 4: A new national-level Ministry of Education framework on AI literacy in China's schools, useful as an international benchmark but not Singapore news itself."
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/from-classroom-to-cutting-edge-ai-how-microsoft-is-nurturing-singapores-next-generation-of-talent",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is an EDB/Microsoft PR feature marking MSRA Singapore's first anniversary and highlighting existing talent programmes (internships, joint PhDs, summer school), not a new policy or fundin"
+  },
+  {
+    "url": "https://www.edb.gov.sg/en/news-and-insights/hakuhodo-network-in-singapore-launches-a-multi-million-ai-rd-hub-to-get-deeper-into-the-heart-of-human-behaviour",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: This is a company-issued PR piece about an EDB-supported AI marketing hub from an ad network, a routine corporate launch rather than policy or a major (>=S$100m) funding event."
+  },
+  {
+    "url": "https://www.a-star.edu.sg/cfar/news/features/proposalforge-team-wins-top-prize-at-cfar-agentic-ai-hackathon",
+    "reason": "low-signal",
+    "decidedAt": "2026-12-16",
+    "ref": "score 3: A routine feature on an internal A*STAR hackathon winner, not a policy, funding or deployment milestone."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/amid-fears-ai-driven-job-losses-young-professionals-may-have-edge-says-linqalpha-co-founder",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: It is an opinion piece by a US-based startup co-founder on AI and career advantage, with no Singapore-specific policy, deal, or institution involved."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: This is a South Korea commentary on AI-assisted exam cheating with no substantial Singapore connection."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 2: The piece recaps AI math milestones from May through November as a global trend/career-anxiety feature with no Singapore angle, not a fresh single event."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-16",
+    "ref": "score 1: This is a global OpenAI hardware/supply-chain story about a China entity, with no Singapore connection and no AI policy, model, or adoption content."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/asia/malaysia-asks-us-names-firms-import-nvidia-chips-6595596",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: Malaysia's request for US chip-customer data is a national enforcement move on export controls, but it is mainly about Malaysia, with Singapore appearing only via a linked firm under probe."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/beyond-our-control-anthropic-openai-ceos-call-reining-advanced-ai-systems",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: Anthropic and OpenAI's CEOs made concrete safety moves (a model pretraining delay, a call for government halt powers) that will shape global frontier-AI governance debates Singapore follows, "
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: The story is about Nvidia chip export-control evasion tracked to Taiwan and Malaysia, with no substantial Singapore angle."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: This is fresh news on a major US congressional probe into Nvidia chip export controls and China smuggling, significant for global AI chip policy but with no Singapore connection in the text."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/east-asia/japans-data-centre-boom-urban-revolt-6584226",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 3: Reports on resident backlash against Japan's AI-driven data centre boom and a resulting government regulatory review, useful as international comparison but not a concrete Singapore policy ac"
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/companies-markets/spacex-wins-government-approval-launch-space-data-centres",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 4: This is a US FCC regulatory approval letting SpaceX launch orbital AI data centres, a first-of-its-kind global infrastructure milestone but with no Singapore connection."
+  },
+  {
+    "url": "https://www.businesstimes.com.sg/international/global/alice-huang-linked-firms-listed-us270-million-ai-servers-china-records-show",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 2: The report is an investigation into China-based financing of AI servers, with the Singapore-registered Megaspeed named only as background on Alice Huang."
+  },
+  {
+    "url": "https://www.channelnewsasia.com/business/tech-stocks-jensen-huang-nvidia-rally-reverses-6580451",
+    "reason": "non-sg",
+    "decidedAt": "2026-12-02",
+    "ref": "score 1: This is a regional stock-market report about Asian tech shares after Jensen Huang's return to Nvidia, with no Singapore angle and no AI policy or ecosystem content."
   }
 ]
