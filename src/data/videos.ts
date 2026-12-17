@@ -145,6 +145,80 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v181',
+    title: 'G20峰会：各国利用AI改善生活步伐不够快',
+    titleEn: 'G20: Countries must speed up AI adoption to improve lives',
+    titleJa: 'G20サミット：各国がAIを利用して生活を改善するペースが十分ではない',
+    titleKo: 'G20 정상회담: 각국이 AI로 삶을 개선하는 속도가 미흡합니다',
+    speaker: 'Lawrence Wong',
+    speakerTitle: '新加坡总理',
+    speakerTitleEn: 'Prime Minister of Singapore',
+    speakerTitleJa: 'シンガポール首相',
+    speakerTitleKo: '싱가포르 총리',
+    speakerType: 'government',
+    date: '2026-12-16',
+    duration: '04:18',
+    summary: '新加坡总理黄循财在G20峰会上呼吁各国加快采纳AI技术改善生活，同时加强风险防护。',
+    summaryEn:
+      "Singapore PM Lawrence Wong called on G20 leaders to adopt AI faster to improve people's lives while strengthening safeguards.",
+    summaryJa:
+      'シンガポール総理大臣ローレンス・ウォンはG20サミットで、各国がAI技術の採用を加速させて生活を改善し、同時にリスク防護を強化するよう呼びかけた。',
+    summaryKo:
+      '싱가포르 총리 Lawrence Wong은 G20 정상회담에서 각국이 AI 기술 채택을 가속화하여 삶을 개선하고, 동시에 위험 대응을 강화하도록 촉구했습니다.',
+    whyItMatters: '黄循财在 G20 说，AI 采用太慢与超级智能失控同样值得担心，显示新加坡既重视安全护栏，也重视应用落地',
+    whyItMattersEn:
+      'At the G20, Lawrence Wong said slow AI adoption should worry countries as much as superintelligence getting out of control, showing that Singapore cares about putting AI to use as well as about guardrails',
+    whyItMattersJa:
+      'ローレンス・ウォン首相はG20で、AI活用の遅れは超知能の制御喪失と同じくらい懸念すべきだと述べた。シンガポールが安全対策だけでなく、AIの実用化も重視していることを示している',
+    whyItMattersKo:
+      'Lawrence Wong 총리는 G20에서 AI 도입이 느린 것도 초지능이 통제를 벗어나는 위험만큼 우려해야 한다고 말했다. 싱가포르가 안전장치뿐 아니라 AI 활용도 중시한다는 점을 보여준다',
+    topic: 'AI 战略与愿景',
+    topicEn: 'AI Strategy & Vision',
+    topicJa: 'AI 戦略とビジョン',
+    topicKo: 'AI 전략 및 비전',
+    youtubeUrl: 'https://www.youtube.com/watch?v=wj5i8GWg8_c',
+    channel: 'CNA',
+    addedAt: '2026-12-17',
+  },
+  {
+    id: 'v182',
+    title: '特朗普在G20 AI会议上赞新加坡',
+    titleEn: "'You do not make mistakes', says Trump to PM Wong at G20 AI plenary",
+    titleJa: 'トランプはG20 AI会議でシンガポールを称賛した',
+    titleKo: '트럼프는 G20 AI 회의에서 싱가포르를 칭찬했습니다',
+    speaker: 'Donald Trump',
+    speakerTitle: '美国总统',
+    speakerTitleEn: 'President of the United States',
+    speakerTitleJa: 'アメリカ大統領',
+    speakerTitleKo: '미국 대통령',
+    speakerType: 'government',
+    date: '2026-12-16',
+    duration: '02:13',
+    summary:
+      '黄循财在 G20 能源与 AI 全体会议上说，推进 AI 的过程中难免犯错，这些教训也值得分享。特朗普回应说：「你不会犯错。」',
+    summaryEn:
+      'At the G20 plenary on energy and AI, PM Lawrence Wong said mistakes are likely along the way with AI and the lessons are worth sharing. US President Trump replied: "You do not make mistakes."',
+    summaryJa:
+      'G20のエネルギー・AI全体会議で、ローレンス・ウォン首相は、AIを進める過程で間違いは起こり得るもので、その教訓も共有する価値があると述べた。トランプ大統領は「あなたは間違いを犯さない」と応じた。',
+    summaryKo:
+      'G20 에너지·AI 전체 회의에서 Lawrence Wong 총리는 AI를 추진하는 과정에서 실수가 있을 수 있으며 그 교훈도 공유할 가치가 있다고 말했다. 트럼프 대통령은 “당신은 실수하지 않는다”고 답했다.',
+    whyItMatters:
+      '黄循财在 G20 会上说，新加坡不到一半的企业在用 AI，其中多数用得很浅，像聊天机器人，下一步是用 AI 改造运营',
+    whyItMattersEn:
+      'Lawrence Wong told the G20 that fewer than half of Singapore businesses use AI, and most of those use it superficially, like a chatbot; the next step is to transform operations with it',
+    whyItMattersJa:
+      'ローレンス・ウォン首相はG20で、AIを使うシンガポール企業は半数未満で、その多くはチャットボットのような表面的な利用にとどまると述べた。次の課題はAIによる業務の変革だ',
+    whyItMattersKo:
+      'Lawrence Wong 총리는 G20에서 AI를 쓰는 싱가포르 기업이 절반에 못 미치며, 그중 대다수는 챗봇처럼 피상적으로 쓴다고 말했다. 다음 과제는 AI로 운영 방식을 바꾸는 것이다',
+    topic: '国际合作与对标',
+    topicEn: 'International Cooperation & Benchmarking',
+    topicJa: '国際協力とベンチマーク',
+    topicKo: '국제 협력과 벤치마크',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Vu6Vh_fSlMs',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-17',
+  },
+  {
     id: 'v179',
     title: 'Josephine Teo 谈 AI 与网络防护',
     titleEn: 'Josephine Teo on AI and Cybersecurity',
