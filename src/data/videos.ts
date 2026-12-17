@@ -145,6 +145,79 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v181',
+    title: 'G20峰会：各国利用AI改善生活步伐不够快',
+    titleEn: 'G20: Countries must speed up AI adoption to improve lives',
+    titleJa: 'G20サミット：各国がAIを利用して生活を改善するペースが十分ではない',
+    titleKo: 'G20 정상회담: 각국이 AI로 삶을 개선하는 속도가 미흡합니다',
+    speaker: 'Lawrence Wong',
+    speakerTitle: '新加坡总理',
+    speakerTitleEn: 'Prime Minister of Singapore',
+    speakerTitleJa: 'シンガポール首相',
+    speakerTitleKo: '싱가포르 총리',
+    speakerType: 'government',
+    date: '2026-12-16',
+    duration: '04:18',
+    summary: '新加坡总理黄循财在G20峰会上呼吁各国加快采纳AI技术改善生活，同时加强风险防护。',
+    summaryEn:
+      "Singapore PM Lawrence Wong called on G20 leaders to adopt AI faster to improve people's lives while strengthening safeguards.",
+    summaryJa:
+      'シンガポール総理大臣ローレンス・ウォンはG20サミットで、各国がAI技術の採用を加速させて生活を改善し、同時にリスク防護を強化するよう呼びかけた。',
+    summaryKo:
+      '싱가포르 총리 Lawrence Wong은 G20 정상회담에서 각국이 AI 기술 채택을 가속화하여 삶을 개선하고, 동시에 위험 대응을 강화하도록 촉구했습니다.',
+    whyItMatters: '黄循财在 G20 为新加坡 AI 政策模式背书，推动加速采纳与强化防护的双轨思路进入全球议程',
+    whyItMattersEn:
+      "Lawrence Wong endorses Singapore's AI policy model at G20, driving the dual-track approach of accelerated adoption and strengthened safeguards into the global agenda",
+    whyItMattersJa:
+      'ローレンス・ウォンはG20でシンガポールのAI政策モデルを背書し、加速採用と防護強化の二重軌道アプローチをグローバルアジェンダへ導くことを推進した',
+    whyItMattersKo:
+      'Lawrence Wong이 G20에서 싱가포르 인공지능 정책 모델을 지지하고, 채택 가속화와 보호 강화라는 양축 접근법을 글로벌 의제로 추진합니다.',
+    topic: 'AI 战略与愿景',
+    topicEn: 'AI Strategy & Vision',
+    topicJa: 'AI 戦略とビジョン',
+    topicKo: 'AI 전략 및 비전',
+    youtubeUrl: 'https://www.youtube.com/watch?v=wj5i8GWg8_c',
+    channel: 'CNA',
+    addedAt: '2026-12-17',
+  },
+  {
+    id: 'v182',
+    title: '特朗普在G20 AI会议上赞新加坡',
+    titleEn: "'You do not make mistakes', says Trump to PM Wong at G20 AI plenary",
+    titleJa: 'トランプはG20 AI会議でシンガポールを称賛した',
+    titleKo: '트럼프는 G20 AI 회의에서 싱가포르를 칭찬했습니다',
+    speaker: 'Donald Trump',
+    speakerTitle: '美国总统',
+    speakerTitleEn: 'President of the United States',
+    speakerTitleJa: 'アメリカ大統領',
+    speakerTitleKo: '미국 대통령',
+    speakerType: 'government',
+    date: '2026-12-16',
+    duration: '02:13',
+    summary: "特朗普在二十国集团能源与AI全体会议上向新加坡总理黄循财表示，新加坡'不犯错'，回应新加坡的AI立场。",
+    summaryEn:
+      "US President Trump praised Singapore's AI position at the G20 plenary on energy and AI, telling PM Lawrence Wong that Singapore 'does not make mistakes.'",
+    summaryJa:
+      'トランプはG20エネルギーおよびAI全体会議でシンガポール総理大臣ローレンス・ウォンに対して、「シンガポールは誤りを犯さない」と述べ、シンガポールのAI立場に応答した。',
+    summaryKo:
+      '트럼프는 20개국 에너지·AI 전체 회의에서 싱가포르 총리 Lawrence Wong에게 싱가포르가 「실수하지 않는다」고 표현하여 싱가포르의 AI 입장에 대응했습니다.',
+    whyItMatters:
+      '特朗普在 G20 AI 全体会议上的公开点名，将新加坡的 AI 治理路线抬到大国背书的高度，也让其后续决策容错空间更小',
+    whyItMattersEn:
+      "Trump's public mention of Singapore at the G20 AI plenary elevates Singapore's AI governance approach to the level of major-power backing, narrowing the room for error in its subsequent policy decisions",
+    whyItMattersJa:
+      'トランプがG20のAI全体会議での公開言及により、シンガポールのAI治理路線を大国による背書という高さまで引き上げ、その後続する決定における容誤空間をさらに狭くした',
+    whyItMattersKo:
+      'Trump의 G20 인공지능 전체 회의에서의 공개 언급이 싱가포르 인공지능 거버넌스 경로를 대국 지지의 높이로 격상시키는 동시에, 이후 의사결정의 오류 허용 범위를 더욱 축소합니다.',
+    topic: '国际合作与对标',
+    topicEn: 'International Cooperation & Benchmarking',
+    topicJa: '国際協力とベンチマーク',
+    topicKo: '국제 협력과 벤치마크',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Vu6Vh_fSlMs',
+    channel: 'The Straits Times',
+    addedAt: '2026-12-17',
+  },
+  {
     id: 'v158',
     title: 'AI会让医生变懒吗?',
     titleEn: 'Will AI make doctors lazy?',
