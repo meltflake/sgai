@@ -44,7 +44,10 @@ export type Lang = 'zh' | 'en' | 'ja' | 'zh-tw' | 'ko';
 // largest audience), then 繁中 next to 简中, then ja, then ko. Reordering is
 // safe: NON_DEFAULT_ROUTE_LOCALES / FALLBACK_CHAINS / DICTIONARIES key by
 // Lang code, not array position.
-export const LOCALES: Lang[] = ['en', 'zh', 'zh-tw', 'ja', 'ko'];
+// 2026-12: ja and ko routes are retired (301 to en in public/_redirects).
+// The Lang union and the ja/ko dictionaries stay so existing data fields and
+// call sites still type-check; they are no longer rendered.
+export const LOCALES: Lang[] = ['en', 'zh', 'zh-tw'];
 
 /** Routing default: this locale's URLs live at the bare root (no prefix). */
 export const ROUTE_DEFAULT_LOCALE: Lang = 'en';
