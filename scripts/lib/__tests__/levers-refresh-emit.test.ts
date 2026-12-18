@@ -94,7 +94,8 @@ test('levers emit appends to the localized pending group instead of creating a d
   assert.equal(count(second, "id: 'second-programme'"), 1);
 });
 
-test('levers validator catches the legacy English-base group without titleKo', () => {
+// Ko siblings are not required since the ja and ko editions retired (2026-12).
+test('levers validator catches the legacy English-base group', () => {
   const legacy = injectIntoAutoDiscoveredGroup(LEVERS_FIXTURE.split('\n'), formatLeverItem(ITEM))
     .join('\n')
     .replace("title: '自动发现（待审核）'", "title: 'Auto-discovered (pending review)'")
@@ -104,7 +105,6 @@ test('levers validator catches the legacy English-base group without titleKo', (
     const issues = findLeverI18nIssues(path);
     assert.equal(issues.alignment.length, 1);
     assert.equal(issues.alignment[0].reason, 'en-only-base');
-    assert.equal(issues.completeness.length, 1);
-    assert.deepEqual(issues.completeness[0].missingFields, ['titleKo']);
+    assert.deepEqual(issues.completeness, []);
   });
 });

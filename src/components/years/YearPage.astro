@@ -1,0 +1,123 @@
+---
+// /years/[year]/ body. One year of the record, in four layers.
+import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+import RecordRows from '~/components/record/RecordRows.astro';
+import {
+  LAYERS,
+  LAYER_LABEL_KEY,
+  LAYER_DESC_KEY,
+  ANNUAL_REVIEW_SLUG,
+  FIRST_REVIEW_YEAR,
+  entriesByYear,
+  eventsByYear,
+  yearSummaries,
+  toRow,
+} from '~/utils/record';
+
+interface Props {
+  lang: Lang;
+  year: number;
+}
+const { lang, year } = Astro.props;
+
+const entries = entriesByYear(year);
+const events = eventsByYear(year);
+const years = yearSummaries().map((s) => s.year);
+const idx = years.indexOf(year);
+const newer = idx > 0 ? years[idx - 1] : undefined;
+const older = idx < years.length - 1 ? years[idx + 1] : undefined;
+
+const layers = LAYERS.map((layer) => ({
+  layer,
+  rows: entries.filter((e) => e.layer === layer).map((e) => toRow(e, lang)),
+}));
+
+const reviewSlug = ANNUAL_REVIEW_SLUG[year];
+const reviewEntry = reviewSlug ? entries.find((e) => e.key === `essay:${reviewSlug}`) : undefined;
+const showReviewSlot = year >= FIRST_REVIEW_YEAR;
+---
+
+<section class="obs-container pb-8 pt-12 md:pt-16">
+  <p class="obs-eyebrow mb-3">
+    <a class="hover:text-primary" href={localizedHref('/years/', lang)}>{t(lang, 'yearsPageTitle')}</a>
+  </p>
+  <h1 class="t-h1">{t(lang, 'yearPageTitle').replace('{year}', String(year))}</h1>
+  <nav class="mt-6 flex gap-6 text-sm" aria-label={t(lang, 'yearsPageTitle')}>
+    {
+      older && (
+        <a class="obs-link" href={localizedHref(`/years/${older}/`, lang)}>
+          ← {older}
+        </a>
+      )
+    }
+    {
+      newer && (
+        <a class="obs-link" href={localizedHref(`/years/${newer}/`, lang)}>
+          {newer} →
+        </a>
+      )
+    }
+  </nav>
+  <ul class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+    {
+      layers.map(({ layer, rows }) => (
+        <li>
+          <a class="group" href={`#${layer}`}>
+            <span class="font-serif text-xl font-semibold group-hover:text-primary">
+              {t(lang, LAYER_LABEL_KEY[layer])}
+            </span>
+            <span class="ml-1 text-sm tabular-nums text-muted">{rows.length}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+{
+  events.length > 0 && (
+    <section class="obs-container obs-section">
+      <h2 class="t-h3 mb-6">{t(lang, 'yearKeyEvents')}</h2>
+      <div class="max-w-3xl border-t border-subtle">
+        {events.map((ev) => (
+          <details class="group border-b border-subtle">
+            <summary class="cursor-pointer list-none py-3 leading-snug hover:text-primary group-open:font-medium">
+              {pickLocalized(ev, 'title', lang)}
+            </summary>
+            <p class="pb-4 leading-relaxed text-muted">{pickLocalized(ev, 'description', lang)}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+{
+  layers.map(({ layer, rows }) => (
+    <section class="obs-container obs-section" id={layer}>
+      <div class="mb-6 flex items-baseline gap-3">
+        <h2 class="t-h3">{t(lang, LAYER_LABEL_KEY[layer])}</h2>
+        <span class="text-sm text-muted">
+          {t(lang, LAYER_DESC_KEY[layer])} · {rows.length}
+        </span>
+      </div>
+      {layer === 'judgment' && showReviewSlot && (
+        <p class="mb-6 max-w-3xl">
+          <span class="obs-eyebrow mr-3">{t(lang, 'yearAnnualReview')}</span>
+          {reviewEntry ? (
+            <a class="obs-link text-base" href={localizedHref(reviewEntry.href, lang)}>
+              {pickLocalized(reviewEntry, 'title', lang)}
+            </a>
+          ) : (
+            <span class="text-muted">{t(lang, 'yearAnnualReviewPending')}</span>
+          )}
+        </p>
+      )}
+      {rows.length > 0 ? (
+        <RecordRows rows={rows} lang={lang} limit={15} />
+      ) : (
+        <p class="text-muted">{t(lang, 'yearNoRecords')}</p>
+      )}
+    </section>
+  ))
+}

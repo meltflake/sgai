@@ -1,12 +1,8 @@
 ---
+// Site footer (2026-12 redesign): four link columns, then one meta line.
 import { Icon } from 'astro-icon/components';
-import { getHomePermalink } from '~/utils/permalinks';
 import ToggleTheme from '~/components/common/ToggleTheme.astro';
 import NewsletterSignup from '~/components/common/NewsletterSignup.astro';
-import { getLangFromPath, t, localizedHref } from '~/i18n';
-
-const lang = getLangFromPath(new URL(Astro.url).pathname);
-const siteName = t(lang, 'siteName');
 
 interface Link {
   text?: string;
@@ -22,111 +18,56 @@ interface Links {
 
 export interface Props {
   links: Array<Links>;
-  secondaryLinks: Array<Link>;
   socialLinks: Array<Link>;
   footNote?: string;
-  theme?: string;
 }
 
-const { socialLinks = [], secondaryLinks = [], links = [], footNote = '', theme = 'light' } = Astro.props;
+const { socialLinks = [], links = [], footNote = '' } = Astro.props;
 ---
 
-<footer class:list={[{ dark: theme === 'dark' }, 'relative border-t border-subtle not-prose']}>
-  <div class="dark:bg-dark absolute inset-0 pointer-events-none" aria-hidden="true"></div>
-  <div
-    class="relative max-w-7xl mx-auto px-4 sm:px-6 dark:text-slate-300 intersect-once intersect-quarter intersect-no-queue motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
-  >
-    <div class="lg:flex lg:gap-8 py-8 md:py-12">
-      <div class="mb-8 lg:mb-0 lg:w-1/4 lg:shrink-0">
-        <div class="mb-2">
-          <a class="inline-block font-bold text-xl" href={getHomePermalink()}>{siteName}</a>
-        </div>
-        <div class="text-sm text-muted flex gap-1">
-          {
-            secondaryLinks.map(({ text, href }, index) => (
-              <>
-                {index !== 0 ? ' · ' : ''}
-                <a
-                  class="text-muted hover:text-gray-700 dark:text-gray-400 hover:underline transition duration-150 ease-in-out"
-                  href={href}
-                  set:html={text}
-                />
-              </>
-            ))
-          }
-        </div>
-        {/* Renders nothing until BUTTONDOWN_FORM_ID is filled in — no-op today. */}
-        <NewsletterSignup idSuffix="-footer" />
-      </div>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 gap-y-8 sm:gap-8 lg:flex-1">
-        {
-          links.map(({ title, links }) => (
-            <div>
-              <div class="dark:text-gray-300 font-medium mb-2">{title}</div>
-              {links && Array.isArray(links) && links.length > 0 && (
-                <ul class="text-sm">
-                  {links.map(({ text, href, ariaLabel }) => (
-                    <li class="mb-2">
-                      <a
-                        class="text-muted hover:text-gray-700 hover:underline dark:text-gray-400 transition duration-150 ease-in-out"
-                        href={href}
-                        aria-label={ariaLabel}
-                      >
-                        <Fragment set:html={text} />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          ))
-        }
-      </div>
-    </div>
-    <div class="md:flex md:items-center md:justify-between gap-4 py-6 md:py-8">
-      <div class="flex flex-wrap items-center gap-2 mb-4 md:mb-0 -ml-2 md:order-1">
-        {
-          socialLinks?.length ? (
-            <ul class="flex items-center gap-1">
-              {socialLinks.map(({ ariaLabel, href, text, icon }) => (
+<footer class="not-prose mt-16 border-t border-subtle">
+  <div class="obs-container">
+    <div class="grid grid-cols-2 gap-x-6 gap-y-10 py-12 md:grid-cols-4">
+      {
+        links.map(({ title, links }) => (
+          <div>
+            <div class="obs-eyebrow mb-4">{title}</div>
+            <ul class="space-y-2.5 text-sm">
+              {links.map(({ text, href }) => (
                 <li>
-                  <a
-                    class="text-muted dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 inline-flex items-center"
-                    aria-label={ariaLabel}
-                    href={href}
-                  >
-                    {icon && <Icon name={icon} class="w-5 h-5" />}
-                    <Fragment set:html={text} />
+                  <a class="text-default hover:text-primary transition-colors" href={href}>
+                    {text}
                   </a>
                 </li>
               ))}
             </ul>
-          ) : (
-            ''
-          )
-        }
-        <ToggleTheme iconClass="w-5 h-5" />
-        <a
-          href={localizedHref('/about/', lang)}
-          class="text-muted dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 text-sm px-3 py-2 inline-flex items-center underline-offset-4 hover:underline"
-        >
-          {t(lang, 'navAboutSite')}
-        </a>
-      </div>
-
-      <div class="text-sm mr-4 dark:text-muted">
-        <Fragment set:html={footNote} />
+          </div>
+        ))
+      }
+    </div>
+    {/* Renders nothing until BUTTONDOWN_FORM_ID is filled in. */}
+    <NewsletterSignup idSuffix="-footer" />
+    <div
+      class="flex flex-col gap-3 border-t border-subtle py-6 text-sm text-muted md:flex-row md:items-center md:justify-between"
+    >
+      <div>
+        {footNote}
         <span>
           · Powered by{' '}
-          <a
-            href="https://tealseed.com"
-            target="_blank"
-            rel="noopener"
-            class="hover:text-gray-700 dark:hover:text-gray-200 hover:underline underline-offset-4"
-          >
+          <a href="https://tealseed.com" target="_blank" rel="noopener" class="underline-offset-4 hover:underline">
             TealSeed
           </a>
         </span>
+      </div>
+      <div class="-ml-2 flex items-center gap-1">
+        {
+          socialLinks.map(({ ariaLabel, href, icon }) => (
+            <a class="inline-flex items-center p-2 hover:text-primary" aria-label={ariaLabel} href={href}>
+              {icon && <Icon name={icon} class="h-5 w-5" />}
+            </a>
+          ))
+        }
+        <ToggleTheme iconClass="w-5 h-5" />
       </div>
     </div>
   </div>

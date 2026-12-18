@@ -1,0 +1,60 @@
+---
+// One plain list of dated rows: date, kind label, title. Used by the home
+// page, the year pages and the topic pages. Rows after `limit` sit inside a
+// <details> element, so a long year stays readable and still ships every
+// link in the HTML.
+import { t, type Lang } from '~/i18n';
+
+export interface Row {
+  date?: string;
+  kind?: string;
+  title: string;
+  href: string;
+}
+
+interface Props {
+  rows: Row[];
+  lang: Lang;
+  limit?: number;
+}
+
+const { rows, lang, limit } = Astro.props;
+const head = limit ? rows.slice(0, limit) : rows;
+const rest = limit ? rows.slice(limit) : [];
+const hasKind = rows.some((r) => r.kind);
+const rowClass = hasKind ? 'obs-row' : 'obs-row obs-row-plain';
+---
+
+<ol>
+  {
+    head.map((r) => (
+      <li class={rowClass}>
+        <span class="obs-date">{r.date}</span>
+        {hasKind && <span class="obs-kind">{r.kind}</span>}
+        <a class:list={['leading-snug hover:text-primary', hasKind && 'col-span-2 sm:col-span-1']} href={r.href}>
+          {r.title}
+        </a>
+      </li>
+    ))
+  }
+</ol>
+{
+  rest.length > 0 && (
+    <details class="group">
+      <summary class="obs-link cursor-pointer list-none py-3 group-open:hidden">
+        {t(lang, 'yearShowAll').replace('{n}', String(rows.length))}
+      </summary>
+      <ol>
+        {rest.map((r) => (
+          <li class={rowClass}>
+            <span class="obs-date">{r.date}</span>
+            {hasKind && <span class="obs-kind">{r.kind}</span>}
+            <a class:list={['leading-snug hover:text-primary', hasKind && 'col-span-2 sm:col-span-1']} href={r.href}>
+              {r.title}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </details>
+  )
+}

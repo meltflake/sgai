@@ -1,0 +1,16 @@
+---
+// /data/ (en) — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import DataPage from '~/components/data/DataPage.astro';
+import { t } from '~/i18n';
+
+const lang = 'en' as const;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'dataPageTitle'), description: t(lang, 'dataPageDesc') }}
+  breadcrumbs={[{ label: t(lang, 'dataPageTitle') }]}
+  lang={lang}
+>
+  <DataPage lang={lang} />
+</Layout>

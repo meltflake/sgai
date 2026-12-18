@@ -14,19 +14,15 @@
 
 import { debates } from '~/data/debates';
 import { categories as policyCategories } from '~/data/policies';
-import { videos } from '~/data/videos';
 import { levers } from '~/data/levers';
 import { timelineEvents } from '~/data/timeline';
 import { dimensions } from '~/data/tracker';
 import { programmes as talentProgrammes } from '~/data/talent';
 import { people } from '~/data/people';
 import { unicorns, verticals, exits, investors } from '~/data/startups';
-import { benchmarkCases } from '~/data/benchmarking';
 import { topics, topicIdSet, type Topic } from '~/data/topics';
-import { signals } from '~/data/signals';
 import {
   debateTopicIds,
-  videoTopicIds,
   policyTopicIds,
   trackerTopicIds,
   leverTopicIds,
@@ -34,16 +30,9 @@ import {
   ecosystemTopicIds,
   startupTopicIds,
   startupEntityTopicIds,
-  benchmarkTopicIds,
   explicitTopicIds,
 } from '~/data/topic-mappings';
-import {
-  leverSlug,
-  legalItemPages,
-  benchmarkCaseSlug,
-  startupEntitySlug,
-  ecosystemEntityPages,
-} from '~/utils/entity-pages';
+import { leverSlug, legalItemPages, startupEntitySlug, ecosystemEntityPages } from '~/utils/entity-pages';
 
 export type TopicEntryKind =
   | 'debate'
@@ -90,20 +79,30 @@ function push(
   out.push({ kind, key: `${kind}:${id}`, topicIds, ...titles, href, date });
 }
 
+// A year page exists once the year starts; later milestones link to the index.
+const THIS_YEAR = new Date().getFullYear();
+
+/**
+ * The layer of each kind on a topic page. Videos, signals and country
+ * comparisons are archived sections (2026-12) and are not indexed.
+ */
+export type TopicLayer = 'said' | 'done' | 'result' | 'reference';
+
+export const TOPIC_KIND_LAYER: Partial<Record<TopicEntryKind, TopicLayer>> = {
+  debate: 'said',
+  policy: 'done',
+  legal: 'done',
+  lever: 'done',
+  talent: 'done',
+  tracker: 'result',
+  timeline: 'reference',
+  ecosystem: 'reference',
+  startup: 'reference',
+  person: 'reference',
+};
+
 function buildEntries(): TopicEntry[] {
   const out: TopicEntry[] = [];
-
-  for (const sg of signals) {
-    push(
-      out,
-      'signal',
-      sg.id,
-      sg.topicIds,
-      { title: sg.title, titleEn: sg.titleEn, titleJa: sg.titleJa, titleKo: sg.titleKo },
-      `/signals/#${sg.id}`,
-      sg.date
-    );
-  }
 
   for (const d of debates) {
     push(
@@ -132,18 +131,6 @@ function buildEntries(): TopicEntry[] {
     }
   }
 
-  for (const v of videos) {
-    push(
-      out,
-      'video',
-      v.id,
-      videoTopicIds(v),
-      { title: v.title, titleEn: v.titleEn, titleJa: v.titleJa, titleKo: v.titleKo },
-      `/videos/${v.id}/`,
-      v.date
-    );
-  }
-
   for (const lv of levers) {
     push(
       out,
@@ -162,7 +149,7 @@ function buildEntries(): TopicEntry[] {
       e.id ?? `${e.year}-${e.title.slice(0, 12)}`,
       explicitTopicIds(e),
       { title: e.title, titleEn: e.titleEn, titleJa: e.titleJa, titleKo: e.titleKo },
-      '/timeline/',
+      e.year <= THIS_YEAR ? `/years/${e.year}/` : '/years/',
       e.date ?? String(e.year)
     );
   }
@@ -202,17 +189,6 @@ function buildEntries(): TopicEntry[] {
         titleKo: page.item.titleKo,
       },
       `/legal-ai/${page.slug}/`
-    );
-  }
-
-  for (const bc of benchmarkCases) {
-    push(
-      out,
-      'benchmark',
-      bc.id,
-      benchmarkTopicIds(bc),
-      { title: bc.name, titleEn: bc.nameEn, titleJa: bc.nameJa, titleKo: bc.nameKo },
-      `/benchmarking/${benchmarkCaseSlug(bc)}/`
     );
   }
 

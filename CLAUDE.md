@@ -6,6 +6,20 @@
 仓库于 2026-05 从 `aisg` 重命名为 `sgai`（避开 AI Singapore 缩写撞名）。同时从 meltflake-site 子站"毕业"，作为独立站点部署，线上地址 `https://sgai.md/`（DNS/Cloudflare 配置另行处理）。
 基于 Astro 5.0 + Tailwind CSS 的静态站点，部署于 Cloudflare Pages。
 
+## 2026-12 重构后的定位（先读这一节）
+
+目的、范围和不做的事见 [`docs/intent.md`](docs/intent.md)，行为和验收见 [`docs/spec.md`](docs/spec.md)。要点：
+
+- **定位**：一份长期记录。记录新加坡政府在 AI 上说了什么、做了什么、结果怎样。国会是时间主轴。
+- **四层**：说（国会辩论、部长演讲）、做（政策、法案、征询）、果（固定指标）、判断（文章、年度观察）。分层逻辑在 [src/utils/record.ts](src/utils/record.ts)，首页、年份页和议题页都从这里取数。
+- **语言**：`en`、`zh`、`zh-tw` 三种。英文是默认路由，简体中文是数据基础字段，繁体由 OpenCC 派生。**日文和韩文版已下线**（`/ja/*`、`/ko/*` 在 `public/_redirects` 301 到英文页）。数据文件里已有的 `*Ja` / `*Ko` 字段保留但不再渲染，新记录不用写。
+- **导航**：页头只有六项：年份、议题、国会、政策、数据、文章。其余栏目在页脚。
+- **存档栏目**：videos、signals、benchmarking、opensource、community-opensource、fieldnotes、challenges、evolution、references。页面和网址保留，不再更新，页面顶部有存档提示（[PageLayout.astro](src/layouts/PageLayout.astro) 的 `ARCHIVED`）。视频页另加 noindex。不要给存档栏目加新记录。
+- **定时任务**：只保留 hansard、voices、policies、ai-jobs-index、reg-lookahead 和两条 evals。其余管线已从 [`scripts/refresh/registry.json`](scripts/refresh/registry.json) 移除，对应数据文件登记在 `editorial[]`。
+- **设计**：纸白底、墨色字、一个朱红强调色；标题用衬线体，正文用系统无衬线体；不用卡片阴影和表情符号。新页面用 `tailwind.css` 里的 `obs-*` 类和 `t-*` 字号类。旧模板里的 `blue-*` / `purple-*` 类由 `tailwind.config.js` 映射到新色板。
+
+下文凡是写“五语”“四语”“ja / ko 强制”的旧规则，都按上面的三语规则执行。
+
 ## 技术栈
 
 - **框架**: Astro 5.0 (静态站点生成)
@@ -123,32 +137,32 @@ npx prettier --write src/
 
 ### 5. i18n 双字段约定（关键 — 最高优先级）
 
-> **🔴 顶层硬规则：sgai 是 zh + en + ja + zh-tw + ko 五语站点。en / ja / ko 三个书写语言全部强制，zh-tw 从 zh 派生。**
+> **🔴 顶层硬规则：sgai 是 en + zh + zh-tw 三语站点。zh 是数据基础字段，en 强制，zh-tw 从 zh 派生。**
 >
-> 2026-07 起「ko 可选」已废除——`en`、`ja`、`ko` 三语数据字段全部强制（`check:i18n-completeness --locales=en,ja,ko` 是 CI 硬门）。四类内容的强制形态：
+> 2026-12 起日文和韩文版下线，`*Ja` / `*Ko` 字段不再要求（`check:i18n-completeness --locales=en` 是 CI 硬门）。三类内容的强制形态：
 >
-> - **标量 CJK 字段**（`title` / `summary` / `description` / `label` / `ministry` ...）：`*En` + `*Ja` + `*Ko` 三个兄弟字段全部必填，同一次 commit。gate = `check:i18n-completeness`。
-> - **Transcript 正文数组**（debate / speech / video 的 `paragraphs*`）：`paragraphs`(zh) + `paragraphsEn` + `paragraphsJa` + `paragraphsKo` 四条全部非空且**段数配平**。gate = `check:debate-transcripts` / `check:speech-transcripts` / `eval:video-transcript`（全是 CI 硬门，见 rule #8/#11）。
-> - **长文 post**（`src/data/post/*.md`）：每篇 zh 原文必须有 `en/ja/ko/zh-tw` 四个同名实体文件。gate = `check:post-i18n`（CI 硬门）。**注意 post 是唯一 zh-tw 也要实体文件的内容类型**（blog.ts 按物理文件加载，无运行时派生）——zh-tw 用 [scripts/hansard/derive-zh-tw-posts.ts](scripts/hansard/derive-zh-tw-posts.ts) 确定性 OpenCC 转换生成，ja/ko 用 [scripts/refresh/post-translations/translate-post.ts](scripts/refresh/post-translations/translate-post.ts) 真翻译。
+> - **标量 CJK 字段**（`title` / `summary` / `description` / `label` / `ministry` ...）：`*En` 兄弟字段必填，同一次 commit。gate = `check:i18n-completeness`。
+> - **Transcript 正文数组**（debate / speech 的 `paragraphs*`）：`paragraphs`(zh) + `paragraphsEn` 都非空。gate = `check:debate-transcripts` / `check:speech-transcripts`（CI 硬门，见 rule #11）。
+> - **长文 post**（`src/data/post/*.md`）：每篇 zh 原文必须有 `en` 和 `zh-tw` 两个同名实体文件。gate = `check:post-i18n`（CI 硬门）。**注意 post 是唯一 zh-tw 也要实体文件的内容类型**（blog.ts 按物理文件加载，无运行时派生）——zh-tw 用 [scripts/hansard/derive-zh-tw-posts.ts](scripts/hansard/derive-zh-tw-posts.ts) 确定性 OpenCC 转换生成。
 > - **`zh-tw`（繁體中文，`/zh-tw/...`）**：除 post 外**不写数据字段**。运行时跑 OpenCC s2twp 从 zh 自动转换（[src/i18n/opencc.ts](src/i18n/opencc.ts)）。手动 override 用 `zhTwDict` 字典或可选 `*ZhTw` 字段。
 >
-> 任何 `src/data/*.ts` 的数据更新——agent 自动 PR、手动编辑、批量 codemod、回填、粘贴翻译——必须 zh / en / ja / ko 四语同步写入。zh-tw 自动派生不用管（post 除外）。
+> 任何 `src/data/*.ts` 的数据更新——agent 自动 PR、手动编辑、批量 codemod、回填、粘贴翻译——必须 zh / en 同步写入。zh-tw 自动派生不用管（post 除外）。
 >
-> - ✅ 加新条目：`title` / `titleEn` / `titleJa` / `titleKo` 必须同时给值，同一次 commit。
-> - ✅ 改老条目：改了 `title` 必须连带改 `titleEn` / `titleJa` / `titleKo`，反之亦然。同一次 commit。
-> - ❌ 禁止「先 commit 中文版，下一个 PR 补英文/日文/韩文」这种分步操作。EN/JA/KO 页面会立刻渲染断裂或被 CI 挡下。
-> - 不会写英文/日文/韩文？用 [scripts/lib/translate.ts](scripts/lib/translate.ts) 的 `translateRecords(records, ['title','description'], { direction: 'zh→en' })` / `'zh→ja'` / `'zh→ko'` 一行调出来。Claude haiku，零 API key，已带 sha256 缓存。
+> - ✅ 加新条目：`title` / `titleEn` 必须同时给值，同一次 commit。
+> - ✅ 改老条目：改了 `title` 必须连带改 `titleEn`，反之亦然。同一次 commit。
+> - ❌ 禁止「先 commit 中文版，下一个 PR 补英文」这种分步操作。英文页面会立刻渲染断裂或被 CI 挡下。
+> - 不会写英文？用 [scripts/lib/translate.ts](scripts/lib/translate.ts) 的 `translateRecords(records, ['title','description'], { direction: 'zh→en' })` 一行调出来。Claude haiku，零 API key，已带 sha256 缓存。
 > - 真要「这个字段我现在没法翻译」时，**必须**在该字段所在行上面注释 `// i18n-allow-unpaired` 显式豁免，否则 [scripts/lib/i18n-pair.ts](scripts/lib/i18n-pair.ts) 会 fail。
 
 完整规范见 [`docs/i18n.md`](docs/i18n.md)。其他常踩点：
 
-- 数据接口：用户可见的中文字段都要加 `*En` 和 `*Ja` 兄弟字段（`title` / `titleEn` / `titleJa`、`description` / `descriptionEn` / `descriptionJa` ...）。`*Ko` 可选但鼓励。`*ZhTw` 一般不写（OpenCC 自动）。含 CJK 的 `label` / `ministry` / `scale` 等同样规则。
+- 数据接口：用户可见的中文字段都要加 `*En` 兄弟字段（`title` / `titleEn`、`description` / `descriptionEn` ...）。`*ZhTw` 一般不写（OpenCC 自动）。含 CJK 的 `label` / `ministry` / `scale` 等同样规则。
 - 渲染：**永远不要**直接 `{record.title}`。用 `pickLocalized(record, 'title', lang)` 自动按 lang 选 sibling（含 zh-tw 的 OpenCC 转换）。
-- 内部链接：用 `localizedHref(path, lang)`，不要硬编码 `/en/` 或 `/ja/` 前缀也不要直接给裸路径。Lang code 本身就是 URL 段（`zh-tw` → `/zh-tw/`）。
+- 内部链接：用 `localizedHref(path, lang)`，不要硬编码 `/zh/` 前缀也不要直接给裸路径。Lang code 本身就是 URL 段（`zh-tw` → `/zh-tw/`）。
 - 共享组件（所有 lang 都用的）：组件顶部 `getLangFromPath(new URL(Astro.url).pathname)` 推断 lang，所有展示文案、链接、字段都按 lang 走。
 - SocialChannel：含 CJK 的 `label` 必须配对 `labelEn`。
-- 提交前必跑：`npx tsx scripts/lib/i18n-pair.ts --locales=en,ja <动过的文件>`（emit 时已自动跑，但手工编辑也要跑）+ `npm run build && npm run check:dist`。前者扫源码，后者扫 `dist/` 中文残留 + JSON-LD 合规。
-- 单独验证某 locale 渲染：`node scripts/i18n-check.mjs --lang zh-tw` 或 `--lang ko` 扫 `dist/<lang>/**.html` 的残留。
+- 提交前必跑：`npx tsx scripts/lib/i18n-pair.ts --locales=en <动过的文件>`（emit 时已自动跑，但手工编辑也要跑）+ `npm run build && npm run check:dist`。前者扫源码，后者扫 `dist/` 中文残留 + JSON-LD 合规。
+- 单独验证某 locale 渲染：`node scripts/i18n-check.mjs --lang zh-tw` 扫 `dist/<lang>/**.html` 的残留。
 - `whyItMatters`（首页"最近更新"那一行判断）：videos / policies 两条 emit 管线**自动产出四语**（`whyItMatters` + `En` / `Ja` / `Ko`），起草器是 [scripts/lib/why-it-matters.ts](scripts/lib/why-it-matters.ts)，批量封装在 [scripts/lib/why-it-matters-batch.ts](scripts/lib/why-it-matters-batch.ts)——起草或翻译失败就四条全不写（绝不只写 zh，`check:i18n-completeness` 会拒），只打一行 WARN，不中断 PR。**debates 走的是 Python hansard 管线，不自动产出**：新辩论落地后手动跑一次 `npx tsx scripts/backfill-why-it-matters.ts --only=debates`。
 - 自动管线已强制：`scripts/lib/auto-discovered-emit.ts` 和各 `emit.ts` 在 emit 后跑 `findUnpairedFields` baseline-vs-after diff，新引入 unpaired 自动 rollback；不会"偷偷"放出单语种数据。11 条 refresh 管线当前自动产出 `*En` + `*Ja`；让它们也产出 `*Ko`，每个 `emit.ts` 找到 `zh→ja` 那行旁边加一行 `zh→ko, targetSuffix: 'Ko'` 即可。
 
@@ -191,7 +205,7 @@ npx prettier --write src/
 
 历史踩点：[a608bc0](https://github.com/meltflake/sgai/commit/a608bc0)（2026-05-09 videos 手动 fix）补 v059/v060 但漏掉 `updates.ts`，首页"最近更新"看不到当天新增视频。当时 ledger 是手工双源真相，靠纪律维护——失败一次就漏了。本规则把"最近更新"改成**派生模式**，从根上消除 drift bug 类。手动 ledger 那条规则（CLAUDE.md 之前的版本写的）已废弃。
 
-### 8. video-transcripts 四语对齐（关键 — 最高优先级）
+### 8. video-transcripts 对齐（视频栏目已存档，2026-12 起不再采集）
 
 > **🔴 顶层硬规则：`src/data/video-transcripts.ts` 里任何一条 record 只要有 `paragraphsEn`，就必须同时有 `paragraphs`（zh）、`paragraphsJa`、`paragraphsKo`，四条段数配平。`digest` / `digestEn` / `digestJa` / `digestKo` 同样四语共存共缺。同时 `src/data/videos.ts` 里的每个 video 必须在 `videoTranscripts` 里有 record（带内容，或显式 `source: 'unavailable'` 占位），否则 `/ja/videos/<id>/` 会渲染开发者文案 "Run npm run fetch:video-transcripts to refresh"。**
 >
@@ -259,6 +273,8 @@ npx prettier --write src/
 
 ### 11. debate-transcripts 同步（关键 — 最高优先级）
 
+> 2026-12 更新：门只要求 `paragraphs`（zh）和 `paragraphsEn` 非空。下文关于 `paragraphsJa` / `paragraphsKo` 和段数配平的要求已取消；补 Ja / Ko 的脚本不再使用。
+
 > **🔴 顶层硬规则：`src/data/debates.ts` 里每一条 debate 必须在 `src/data/debate-transcripts.ts` 的 `debateTranscripts` map 里有对应 record，且该 record 的 `paragraphs`（zh，含 CJK）、`paragraphsEn`（原始 Hansard）、`paragraphsJa`、`paragraphsKo` **四条全部非空且段数配平**（Ja/Ko 段数 == zh 段数）。缺 record 或任一为空/段数不齐，`npm run check` 里的 `check:debate-transcripts`（CI 硬门）当场 exit 1；同时详情页 `/<lang>/debates/<id>/` 会丢掉全文区或回落英文。**
 >
 > 2026-07 起 debate transcript 与 rule #8（video）看齐，四语全强制（Ja/Ko 不再可选）。zh-tw 不入库——`[id].astro` + 数据文件尾部 helper 的 `toTraditional()` 运行时派生（见 rule #10）。
@@ -307,7 +323,7 @@ npx prettier --write src/
 
 ### 13. 多语言渲染禁止二元 lang 逻辑（关键 — 最高优先级）
 
-> **🔴 顶层硬规则：任何 `src/components/` / `src/pages/` / `src/layouts/` 里的组件/页面，禁止把"非 zh 就当英文"的二元逻辑当作多语言渲染路径。sgai 是五语站（zh / en / ja / zh-tw / ko），任何 `lang !== 'zh'` 形态的判断都会把 en / ja / zh-tw / ko 四种语言塌缩成一个"另一种"分支，导致 zh-tw / ko 静默落英文。** Layer E（`npm run eval:source-i18n`，CI 硬门）+ dist 层 `check:i18n --all`（zh-tw marker=error 硬门）双层拦截。
+> **🔴 顶层硬规则：任何 `src/components/` / `src/pages/` / `src/layouts/` 里的组件/页面，禁止把"非 zh 就当英文"的二元逻辑当作多语言渲染路径。sgai 是三语站（en / zh / zh-tw），`lang !== 'zh'` 形态的判断会把 zh-tw 塌缩进英文分支，导致 zh-tw 静默落英文。新文案优先用 `t(lang, key)`，只在字典的 `zh` 和 `en` 里加键。** Layer E（`npm run eval:source-i18n`，CI 硬门）+ dist 层 `check:i18n --all`（zh-tw marker=error 硬门）双层拦截。
 >
 > 二元逻辑长这样，全部禁止：
 >
@@ -392,7 +408,7 @@ author: '新加坡 AI 观察'
 ### 更新导航
 
 - 头部/底部导航：`src/navigation.ts`
-- 首页头条：`src/data/frontpage.ts`（FEATURED 指针；null = 回落最新博文）；域名目录卡片与"最近更新"均从各数据文件 addedAt 派生，无需手动维护
+- 首页：`src/components/home/HomePage.astro`，内容全部从数据派生（[src/utils/record.ts](src/utils/record.ts)），无需手动维护。年度观察在 `record.ts` 的 `ANNUAL_REVIEW_SLUG` 里按年份登记文章 slug
 
 ## 国会辩论数据更新（Hansard Pipeline）
 
@@ -571,6 +587,8 @@ npx tsx scripts/voices/prospect-stubs.mjs sync-from-people [<id>...] [--dry-run]
 | **Tracker**                     | `npx tsx scripts/refresh/tracker/run.ts --limit=3`                                                                       | 半年       | **auto-PR**（入 `autoDiscovered[]`）                                                                 |
 | **Benchmarking**                | `npx tsx scripts/refresh/benchmarking/run.ts --limit=3`                                                                  | 半年       | **auto-PR**（仅追踪新报告，数字仍需手工提取）                                                        |
 | **Signals 信号**                | `npx tsx scripts/refresh/signals/run.ts --limit=8`                                                                       | 周         | **auto-PR**（新闻与政府发布 → Claude 评分 ≥4 → 四语起草，见 docs/signals/spec.md）                   |
+
+> 2026-12 更新：上表中只有 Hansard、部委演讲、Policies 仍在定时运行，另加 `ai-jobs-index`（月）和 `reg-lookahead`（周）。其余管线已从 registry 移除，脚本保留，可以手动运行。
 
 详见 [docs/refresh-playbook.md](docs/refresh-playbook.md) per-page 命令清单。
 

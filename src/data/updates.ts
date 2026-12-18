@@ -96,6 +96,23 @@ const MANUAL_TYPES = new Set<UpdateType>(['site', 'fix', 'longform']);
 // sort regardless. Add new entries at the top.
 export const MANUAL_UPDATES: Update[] = [
   {
+    date: '2026-12-18',
+    type: 'site',
+    title: '网站重构：改为一份新加坡 AI 的长期记录',
+    titleEn: 'Site restructure: a long-term record of how Singapore responds to AI',
+    summary:
+      '首页和导航按“说、做、果、判断”四层重排，新增年份页和数据页。语言保留英文、简体中文和繁体中文。视频、信号等栏目转为存档，不再更新。',
+    summaryEn:
+      'The home page and the navigation now follow four layers: said, done, results and judgment. Year pages and a data page are new. The site keeps English, Simplified Chinese and Traditional Chinese. Videos, signals and some other sections are archived.',
+    links: [
+      {
+        href: '/years/',
+        label: '按年份查看',
+        labelEn: 'Browse by year',
+      },
+    ],
+  },
+  {
     date: '2026-08-14',
     type: 'site',
     title: '上线 AI 问答：就新加坡 AI 随便提问，基于全站数据回答',

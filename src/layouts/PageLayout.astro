@@ -6,7 +6,7 @@ import Announcement from '~/components/widgets/Announcement.astro';
 import LangBanner from '~/components/common/LangBanner.astro';
 
 import { getHeaderData, getFooterData } from '~/navigation';
-import { getLangFromPath, t, type Lang } from '~/i18n';
+import { getLangFromPath, localizedHref, t, type Lang } from '~/i18n';
 
 import Breadcrumb from '~/components/common/Breadcrumb.astro';
 import type { BreadcrumbItem } from '~/components/common/Breadcrumb.astro';
@@ -40,6 +40,9 @@ const SECTION_KEY: Record<string, Parameters<typeof t>[1]> = {
   levers: 'navLevers',
   'legal-ai': 'navLegalAi',
   timeline: 'navTimeline',
+  years: 'navYears',
+  topics: 'navTopicsShort',
+  data: 'navDataShort',
   ecosystem: 'navEcosystem',
   evolution: 'navEvolution',
   debates: 'navParliament',
@@ -62,17 +65,34 @@ const SECTION_KEY: Record<string, Parameters<typeof t>[1]> = {
   blog: 'navAnalysis',
 };
 
-const pathSansLang = new URL(Astro.url).pathname.replace(/^\/(zh-tw|zh|ja|ko)(?=\/|$)/, '');
+const pathSansLang = new URL(Astro.url).pathname.replace(/^\/(zh-tw|zh)(?=\/|$)/, '');
 const firstSeg = pathSansLang.split('/').filter(Boolean)[0] ?? '';
 // Unknown first segments are root-level blog posts → Analysis.
 const sectionLabel = t(lang, SECTION_KEY[firstSeg] ?? 'navAnalysis');
+
+// Archived sections (2026-12): the pages stay online and keep their URLs,
+// but they are not updated. Each page shows one notice. Video pages also
+// leave the search index: about 900 URLs brought 46 clicks in six months.
+const ARCHIVED = new Set([
+  'videos',
+  'signals',
+  'benchmarking',
+  'opensource',
+  'community-opensource',
+  'fieldnotes',
+  'challenges',
+  'evolution',
+  'references',
+]);
+const isArchived = ARCHIVED.has(firstSeg);
+const pageMetadata = firstSeg === 'videos' ? { ...metadata, robots: { index: false, follow: true } } : metadata;
 
 const mainAttrs = searchIndex
   ? { 'data-pagefind-body': true, 'data-pagefind-filter': 'section[data-section]', 'data-section': sectionLabel }
   : {};
 ---
 
-<Layout metadata={metadata} lang={lang}>
+<Layout metadata={pageMetadata} lang={lang}>
   <slot name="announcement">
     <Announcement />
   </slot>
@@ -81,6 +101,18 @@ const mainAttrs = searchIndex
   </slot>
   <LangBanner currentLang={lang} />
   <main {...mainAttrs}>
+    {
+      isArchived && (
+        <div class="border-b border-subtle bg-surface" data-pagefind-ignore>
+          <p class="obs-container py-3 text-sm text-muted">
+            {t(lang, 'archiveBanner')}{' '}
+            <a class="obs-link" href={localizedHref('/', lang)}>
+              {t(lang, 'archiveBannerLink')}
+            </a>
+          </p>
+        </div>
+      )
+    }
     {
       breadcrumbs && breadcrumbs.length > 0 && (
         <div data-pagefind-ignore>

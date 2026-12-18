@@ -1,148 +1,197 @@
 ---
-// Lang-aware homepage body. Single source of structure for both
-// `src/pages/index.astro` (en) and `src/pages/[lang]/index.astro`. Page
-// files are thin wrappers that supply metadata + JSON-LD; all section
-// ordering, layout, and copy lookups live here.
+// Homepage body (2026-12 redesign). Shared by `src/pages/index.astro` (en)
+// and `src/pages/[lang]/index.astro`; the page files supply metadata and
+// JSON-LD only.
 //
-// News-front-page layout (v0.21):
-//   S0  Masthead        — latest-developments strip: data scale + updated date
-//   S1  Front page      — 2-col: focus headline + updates feed + latest
-//                         debates | sidebar (ask-AI entry / tracker mini /
-//                         browse / hot)
-//   S2  Domain directory— one card per dataset with count + latest addition
-//   S3  Start here      — compressed thesis + task entries + lever map
-//   S4  Closing thesis
-//
-// The old hero-thesis-first layout buried "what's new" below the fold;
-// this order leads with freshness and keeps the editorial argument as the
-// second act for first-time readers.
+// Order: what the site is → the latest records → the four layers → topics
+// → years → data → essays. Each block is one plain list. No cards, no
+// sidebar.
 
-import { Icon } from 'astro-icon/components';
-import { t, localizedHref, type Lang } from '~/i18n';
-import Masthead from '~/components/home/Masthead.astro';
-import FocusHeadline from '~/components/home/FocusHeadline.astro';
-import LatestUpdatesFeed from '~/components/home/LatestUpdatesFeed.astro';
-import SignalsBlock from '~/components/home/SignalsBlock.astro';
-import LatestDebates from '~/components/home/LatestDebates.astro';
-import HomeSidebar from '~/components/home/HomeSidebar.astro';
-import DomainDirectory from '~/components/home/DomainDirectory.astro';
-import MissionsRail from '~/components/home/MissionsRail.astro';
-import LeverMap from '~/components/home/LeverMap.astro';
-import TaskEntries from '~/components/home/TaskEntries.astro';
+import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+import RecordRows from '~/components/record/RecordRows.astro';
+import { debates } from '~/data/debates';
+import { mddiSpeeches } from '~/data/voices';
+import { categories as policyCategories } from '~/data/policies';
+import { topics } from '~/data/topics';
+import { latestJobsSnapshot } from '~/data/ai-jobs-index';
+import { SITE_UPDATED } from '~/version';
+import { entriesByTopic, TOPIC_KIND_LAYER } from '~/utils/topic-graph';
+import { formatMonth } from '~/utils/date-format';
+import { LAYERS, LAYER_LABEL_KEY, LAYER_DESC_KEY, recordEntries, yearSummaries, toRow } from '~/utils/record';
+import type { RecordLayer } from '~/utils/record';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 
-// The compressed-thesis headline is two dict strings joined inline. English
-// needs a joining space between the two sentence fragments; every other
-// locale's dict strings already carry their own closing punctuation, so no
-// separator is needed. This is a layout/spacing decision, not a content
-// pick — kept as an `if` rather than an inline ternary per the project's
-// i18n lint (non-copy lang branches must not use ternary form).
-let heroHeadlineJoiner = '';
-if (lang === 'en') heroHeadlineJoiner = ' ';
+const today = new Date().toISOString().slice(0, 10);
+const all = recordEntries();
+// A record dated in the future (a scheduled milestone) is not "latest".
+const latest = all
+  .filter((e) => e.date <= today)
+  .slice(0, 10)
+  .map((e) => toRow(e, lang));
+const essays = all
+  .filter((e) => e.kind === 'essay')
+  .slice(0, 4)
+  .map((e) => toRow(e, lang));
+
+const policyCount = policyCategories.reduce((n, c) => n + c.policies.length, 0);
+const firstYear = (dates: string[]) => dates.reduce((min, d) => (d < min ? d : min), '9999').slice(0, 4);
+const stats = [
+  { n: debates.length, label: t(lang, 'obsStatDebates'), since: firstYear(debates.map((d) => d.date)) },
+  {
+    n: policyCount,
+    label: t(lang, 'obsStatPolicies'),
+    since: firstYear(policyCategories.flatMap((c) => c.policies.map((p) => p.date))),
+  },
+  { n: mddiSpeeches.length, label: t(lang, 'obsStatSpeeches'), since: firstYear(mddiSpeeches.map((s) => s.date)) },
+];
+
+const LAYER_HREF: Record<RecordLayer, string> = {
+  said: '/debates/',
+  done: '/policies/',
+  result: '/data/',
+  judgment: '/blog/',
+};
+const layerCount = (layer: RecordLayer) => all.filter((e) => e.layer === layer).length;
+
+const topicRows = topics
+  .map((tp) => ({
+    topic: tp,
+    count: entriesByTopic(tp.id).filter((e) => TOPIC_KIND_LAYER[e.kind]).length,
+  }))
+  .sort((a, b) => b.count - a.count);
+
+const years = yearSummaries();
+const jobs = latestJobsSnapshot();
 ---
 
-{/* S0 · Masthead — freshness signal above everything. */}
-<Masthead lang={lang} />
-
-{
-  /* S1 · Front page — newspaper two-column: main column stacks focus
-    headline → latest updates → latest debates; sticky sidebar carries the
-    tracker mini-dashboard, browse entry points, and hot sections. On
-    mobile the DOM order (main first, sidebar second) is the reading
-    order — no reordering hacks. */
-}
-<section class="pt-10 md:pt-14 pb-12 md:pb-16">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="grid grid-cols-1 gap-12 md:grid-cols-[2fr_1fr] md:gap-10 lg:gap-14">
-      <div class="min-w-0 space-y-12">
-        {/* Site h1 — the page had none (GSC 2026-09). Name + one-line intro + the annual overview. */}
-        <header class="border-b border-subtle pb-6">
-          <h1 class="t-h2 text-gray-900 dark:text-white mb-2">{t(lang, 'siteName')}</h1>
-          <p class="text-sm text-gray-600 dark:text-gray-400 max-w-prose">
-            {t(lang, 'homeIntroTagline')}{' '}
-            <a
-              href={localizedHref('/state-of-singapore-ai-2026/', lang)}
-              class="text-primary hover:text-secondary font-medium underline-offset-4 hover:underline whitespace-nowrap"
-            >
-              {t(lang, 'homeOverviewLink')}
-            </a>
-          </p>
-        </header>
-        <FocusHeadline lang={lang} />
-        <SignalsBlock lang={lang} />
-        <LatestUpdatesFeed lang={lang} />
-        <LatestDebates lang={lang} limit={6} />
-      </div>
-      <div class="min-w-0 md:sticky md:top-20 md:self-start">
-        <HomeSidebar lang={lang} />
-      </div>
+<section class="obs-container pb-14 pt-14 md:pb-20 md:pt-24">
+  <p class="obs-eyebrow mb-5">{t(lang, 'siteName')}</p>
+  <h1 class="t-display max-w-3xl">{t(lang, 'obsHeadline')}</h1>
+  <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{t(lang, 'obsLead')}</p>
+  <dl class="mt-12 grid grid-cols-2 gap-x-8 gap-y-8 md:grid-cols-4">
+    {
+      stats.map((s) => (
+        <div>
+          <dd class="t-stat">{s.n}</dd>
+          <dt class="mt-1 text-sm text-muted">
+            {s.label} · {t(lang, 'obsSince')} {s.since}
+          </dt>
+        </div>
+      ))
+    }
+    <div>
+      <dd class="t-stat">{SITE_UPDATED}</dd>
+      <dt class="mt-1 text-sm text-muted">{t(lang, 'obsStatUpdated')}</dt>
     </div>
+  </dl>
+</section>
+
+<section class="obs-container obs-section">
+  <div class="mb-6 flex items-baseline justify-between gap-4">
+    <h2 class="t-h3">{t(lang, 'obsLatest')}</h2>
+    <a class="obs-link whitespace-nowrap" href={localizedHref('/updates/', lang)}>{t(lang, 'obsAllUpdates')} →</a>
+  </div>
+  <RecordRows rows={latest} lang={lang} />
+</section>
+
+<section class="obs-container obs-section">
+  <div class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+    {
+      LAYERS.map((layer) => (
+        <a class="group block" href={localizedHref(LAYER_HREF[layer], lang)}>
+          <div class="flex items-baseline gap-3">
+            <h2 class="t-h3 group-hover:text-primary">{t(lang, LAYER_LABEL_KEY[layer])}</h2>
+            <span class="text-sm tabular-nums text-muted">{layerCount(layer)}</span>
+          </div>
+          <p class="mt-2 text-muted">{t(lang, LAYER_DESC_KEY[layer])}</p>
+        </a>
+      ))
+    }
   </div>
 </section>
 
-{/* S2 · Domain directory — every dataset, one card, latest addition. */}
-<DomainDirectory lang={lang} />
-
-{/* S2.5 · National AI Missions rail — four mission topic hubs. */}
-<MissionsRail />
-
-{
-  /* S3 · Start here — the editorial argument, now the second act.
-    Compressed thesis (was the hero), task entry cards, lever map. */
-}
-<section class="pt-12 md:pt-16 border-t border-subtle">
-  <div class="max-w-5xl mx-auto px-4 sm:px-6">
-    <p class="text-xs uppercase tracking-[0.18em] text-primary font-semibold mb-4">
-      {t(lang, 'fpStartHereSection')}
-    </p>
-    <h2 class="t-h2 text-gray-900 dark:text-white mb-4 max-w-3xl">
-      {t(lang, 'heroHeadline')}{heroHeadlineJoiner}{t(lang, 'heroHeadline2')}
-    </h2>
-    <p class="t-lead text-gray-700 dark:text-gray-300 mb-6 max-w-prose">
-      {t(lang, 'heroSubtitle')}
-    </p>
-    <div class="flex flex-wrap gap-4 items-center">
-      <a
-        href={localizedHref('/singapore-ai-strategy-the-real-moat/', lang)}
-        class="inline-flex items-center gap-2 bg-primary hover:bg-secondary text-white font-semibold px-5 py-3 rounded-md transition-colors text-sm"
-      >
-        {t(lang, 'ctaReadCore')}
-        <Icon name="tabler:arrow-right" class="w-4 h-4" />
-      </a>
-      <a
-        href={localizedHref('/blog/', lang)}
-        class="inline-flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary transition-colors underline-offset-4 hover:underline"
-      >
-        {t(lang, 'ctaBrowseAll')}
-      </a>
-    </div>
+<section class="obs-container obs-section">
+  <div class="mb-2 flex items-baseline justify-between gap-4">
+    <h2 class="t-h3">{t(lang, 'obsTopicsTitle')}</h2>
+    <a class="obs-link whitespace-nowrap" href={localizedHref('/topics/', lang)}>{t(lang, 'obsAllTopics')} →</a>
   </div>
+  <p class="mb-6 text-muted">{t(lang, 'obsTopicsDesc')}</p>
+  <ul class="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+    {
+      topicRows.map(({ topic, count }) => (
+        <li class="border-b border-subtle">
+          <a
+            class="flex items-baseline justify-between gap-3 py-3 hover:text-primary"
+            href={localizedHref(`/topics/${topic.id}/`, lang)}
+          >
+            <span>{pickLocalized(topic, 'name', lang)}</span>
+            <span class="text-sm tabular-nums text-muted">{count}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
 </section>
 
-<TaskEntries lang={lang} />
-
-<LeverMap lang={lang} />
+<section class="obs-container obs-section">
+  <div class="mb-2 flex items-baseline justify-between gap-4">
+    <h2 class="t-h3">{t(lang, 'obsYearsTitle')}</h2>
+    <a class="obs-link whitespace-nowrap" href={localizedHref('/years/', lang)}>{t(lang, 'navYears')} →</a>
+  </div>
+  <p class="mb-6 text-muted">{t(lang, 'obsYearsDesc')}</p>
+  <ul class="flex flex-wrap gap-x-6 gap-y-3">
+    {
+      years.map((y) => (
+        <li>
+          <a
+            class="font-serif text-xl font-semibold hover:text-primary"
+            href={localizedHref(`/years/${y.year}/`, lang)}
+          >
+            {y.year}
+          </a>
+          <span class="ml-1 text-sm tabular-nums text-muted">{y.total}</span>
+        </li>
+      ))
+    }
+  </ul>
+</section>
 
 {
-  /* S4 · Closing thesis tile — the solution. The compressed thesis opens
-  with the problem (algorithm isn't the moat), closing answers with the
-  proposal (AI-native country = architecture, not scale). */
+  jobs && (
+    <section class="obs-container obs-section">
+      <div class="mb-2 flex items-baseline justify-between gap-4">
+        <h2 class="t-h3">{t(lang, 'obsDataTitle')}</h2>
+        <a class="obs-link whitespace-nowrap" href={localizedHref('/data/', lang)}>
+          {t(lang, 'obsAllData')} →
+        </a>
+      </div>
+      <p class="mb-8 text-muted">{t(lang, 'obsDataDesc')}</p>
+      <dl class="grid grid-cols-2 gap-x-8 gap-y-8 md:grid-cols-4">
+        <div>
+          <dd class="t-stat">{jobs.totalOpenings.toLocaleString('en-SG')}</dd>
+          <dt class="mt-1 text-sm text-muted">
+            {t(lang, 'dataJobsTitle')} · {t(lang, 'dataJobsOpenings')} · {formatMonth(jobs.month, lang)}
+          </dt>
+        </div>
+        {jobs.salaryMidpointMedian && (
+          <div>
+            <dd class="t-stat">S${jobs.salaryMidpointMedian.toLocaleString('en-SG')}</dd>
+            <dt class="mt-1 text-sm text-muted">{t(lang, 'dataJobsMedian')}</dt>
+          </div>
+        )}
+      </dl>
+    </section>
+  )
 }
-<section class="py-12 md:py-20 border-t border-subtle">
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
-    <p class="font-serif text-xl md:text-2xl text-gray-700 dark:text-gray-300 leading-[1.7] mb-6 italic">
-      "{t(lang, 'closingThesis')}"
-    </p>
-    <a
-      href={localizedHref('/singapore-ai-native-companies-vs-nations/', lang)}
-      class="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-secondary transition-colors underline underline-offset-4"
-    >
-      {t(lang, 'closingCta')}
-      <Icon name="tabler:arrow-right" class="w-4 h-4" />
-    </a>
+
+<section class="obs-container obs-section">
+  <div class="mb-6 flex items-baseline justify-between gap-4">
+    <h2 class="t-h3">{t(lang, 'obsEssaysTitle')}</h2>
+    <a class="obs-link whitespace-nowrap" href={localizedHref('/blog/', lang)}>{t(lang, 'obsAllEssays')} →</a>
   </div>
+  <RecordRows rows={essays} lang={lang} />
 </section>

@@ -20,14 +20,12 @@ import {
 
 const ORIGIN = 'https://sgai.md';
 
-/** The five-locale map recordLinks() builds for a bare (en) path. */
+/** The three-locale map recordLinks() builds for a bare (en) path. */
 function sgaiMap(path: string): Record<string, string> {
   return {
     en: `${ORIGIN}${path}`,
     zh: `${ORIGIN}/zh${path}`,
     'zh-tw': `${ORIGIN}/zh-tw${path}`,
-    ja: `${ORIGIN}/ja${path}`,
-    ko: `${ORIGIN}/ko${path}`,
   };
 }
 
@@ -84,10 +82,10 @@ test('count mismatch is rejected', () => {
 
 test('a missing locale key in links.sgai is rejected', () => {
   const sgai = sgaiMap('/debates/oral-answer-4088/');
-  delete sgai.ko;
+  delete sgai['zh-tw'];
   const v = checkFile('debates.json', goodEnvelope('debates', [{ ...goodRecord, links: { sgai } }]));
   assert.equal(v.length, 1);
-  assert.match(v[0].reason, /missing locale "ko"/);
+  assert.match(v[0].reason, /missing locale "zh-tw"/);
 });
 
 test('dataset must match the filename', () => {
@@ -111,19 +109,19 @@ test('a license pointing somewhere other than DATA-LICENSE.md is rejected', () =
 });
 
 test('a relative sgai link is rejected', () => {
-  const sgai = { ...sgaiMap('/x/'), ja: '/ja/x/' };
+  const sgai = { ...sgaiMap('/x/'), zh: '/zh/x/' };
   const v = checkItems('debates.json', [{ ...goodRecord, links: { sgai } }]);
   assert.equal(v.length, 1);
   assert.match(v[0].reason, /not an absolute/);
 });
 
 test('a locale URL under the wrong prefix is rejected', () => {
-  // The classic hand-built-URL bug: the ko key holding the ja page.
+  // The classic hand-built-URL bug: the zh-tw key holding the zh page.
   const sgai = sgaiMap('/videos/v001/');
-  sgai.ko = `${ORIGIN}/ja/videos/v001/`;
+  sgai['zh-tw'] = `${ORIGIN}/zh/videos/v001/`;
   const v = checkItems('videos.json', [{ ...goodRecord, links: { sgai } }]);
   assert.equal(v.length, 1);
-  assert.match(v[0].reason, /does not sit under "\/ko"/);
+  assert.match(v[0].reason, /does not sit under "\/zh-tw"/);
 });
 
 test('the en key must NOT be prefixed', () => {
@@ -143,8 +141,8 @@ test('records.json rows need a non-empty English title', () => {
   assert.deepEqual(checkItems('debates.json', [bad]), []);
 });
 
-test('all five locales are covered by the check', () => {
-  assert.deepEqual([...LOCALE_KEYS].sort(), ['en', 'ja', 'ko', 'zh', 'zh-tw']);
+test('all three locales are covered by the check', () => {
+  assert.deepEqual([...LOCALE_KEYS].sort(), ['en', 'zh', 'zh-tw']);
 });
 
 // ── The six exports must all be there ───────────────────────────────────
