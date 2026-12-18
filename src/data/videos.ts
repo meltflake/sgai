@@ -145,6 +145,39 @@ export function pickSpeakerTypeLabels(lang: string): Record<string, string> {
 
 export const videos: VideoItem[] = [
   {
+    id: 'v183',
+    title: '明白 AI？数字政府与 Zaki Hussain 第 5 集',
+    titleEn: 'Do AI Geddit? — Institute of Digital Government x Zaki Hussain Ep 5',
+    titleJa: 'AI を理解する？デジタル政府と Zaki Hussain 第 5 話',
+    titleKo: 'AI 알아보기? 디지털 정부와 자키 후사인 제5부',
+    speaker: 'Zaki Hussain',
+    speakerTitle: '数字政府学院官员',
+    speakerTitleEn: 'Digital Government Institute Official',
+    speakerTitleJa: 'デジタル政府学院の職員',
+    speakerTitleKo: '디지털 정부 아카데미 관계자',
+    speakerType: 'government',
+    date: '2026-12-17',
+    duration: '02:50',
+    summary: '系列最后一集，总结对 AI 的理解。',
+    summaryEn: 'The final episode of the series, summarizing understanding of AI.',
+    summaryJa: 'シリーズの最終話で、AI についての理解をまとめています。',
+    summaryKo: '이 시리즈의 마지막 편으로, AI에 대한 이해를 정리합니다.',
+    whyItMatters: '数字政府学院联合 Smart Nation Singapore 以 5 集系列收官，显示新加坡把公务员 AI 素养列为战略前置功课',
+    whyItMattersEn:
+      'The Digital Government Academy partnered with Smart Nation Singapore to conclude a 5-part series, showing that Singapore treats AI literacy for civil servants as a strategic priority.',
+    whyItMattersJa:
+      'デジタル政府学院が Smart Nation Singapore と協力し、5 集シリーズで完結しました。これはシンガポール政府が公務員の AI 素養を戦略的前置課題として位置付けていることを示しています。',
+    whyItMattersKo:
+      '디지털 정부 아카데미가 Smart Nation Singapore와 협력하여 5부작 시리즈로 완결되었으며, 이는 싱가포르가 공무원의 AI 소양을 전략적 선행 과제로 여기고 있음을 나타냅니다.',
+    topic: 'AI 战略与愿景',
+    topicEn: 'AI Strategy & Vision',
+    topicJa: 'AI 戦略とビジョン',
+    topicKo: 'AI 전략 및 비전',
+    youtubeUrl: 'https://www.youtube.com/watch?v=D0gdoFMS2IU',
+    channel: 'Smart Nation Singapore',
+    addedAt: '2026-12-18',
+  },
+  {
     id: 'v181',
     title: 'G20峰会：各国利用AI改善生活步伐不够快',
     titleEn: 'G20: Countries must speed up AI adoption to improve lives',
