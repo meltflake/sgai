@@ -41,8 +41,6 @@ export const LOCALE_PREFIX: Record<string, string> = {
   en: '',
   zh: '/zh',
   'zh-tw': '/zh-tw',
-  ja: '/ja',
-  ko: '/ko',
 };
 
 export const LOCALE_KEYS = Object.keys(LOCALE_PREFIX);

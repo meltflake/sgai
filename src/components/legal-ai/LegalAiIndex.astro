@@ -63,8 +63,8 @@ function billStageLabel(stage: string): string {
 // (t('en', 'legalAiPageTitle') = 'AI Legal Framework', t('en', 'navPolicies')
 // = 'Policy Library'); preserved verbatim so the shared component renders
 // the en page unchanged.
-let headlineTitle = `⚖️ ${t(lang, 'legalAiPageTitle')}`;
-if (lang === 'en') headlineTitle = '⚖️ Singapore AI Legal Framework';
+let headlineTitle = `${t(lang, 'legalAiPageTitle')}`;
+if (lang === 'en') headlineTitle = 'Singapore AI Legal Framework';
 let policiesLinkLabel = t(lang, 'navPolicies');
 if (lang === 'en') policiesLinkLabel = 'Full policy library';
 

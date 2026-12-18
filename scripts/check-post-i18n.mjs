@@ -17,7 +17,7 @@ import { readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const POST_ROOT = resolve('src/data/post');
-const REQUIRED_LANGS = ['en', 'ja', 'ko', 'zh-tw'];
+const REQUIRED_LANGS = ['en', 'zh-tw'];
 
 function slugsIn(dir) {
   try {
@@ -47,4 +47,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`[check-post-i18n] OK — ${zhSlugs.size} posts have en/ja/ko/zh-tw parity.`);
+console.log(`[check-post-i18n] OK — ${zhSlugs.size} posts have en/zh-tw parity.`);

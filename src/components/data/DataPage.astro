@@ -1,0 +1,140 @@
+---
+// /data/ body. The fixed indicators of the record: the monthly jobs index,
+// the six dashboard dimensions, and the downloads.
+import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+import { jobsIndexSnapshots } from '~/data/ai-jobs-index';
+import { dimensions, dataDate } from '~/data/tracker';
+import { formatMonth } from '~/utils/date-format';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+// Every month from the first capture to the latest. A month with no
+// snapshot stays in the table as a visible gap: the series cannot be
+// collected later.
+const byMonth = new Map(jobsIndexSnapshots.map((s) => [s.month, s]));
+const sorted = [...byMonth.keys()].sort();
+const months: string[] = [];
+if (sorted.length > 0) {
+  let [y, m] = sorted[0].split('-').map(Number);
+  const last = sorted[sorted.length - 1];
+  for (;;) {
+    const key = `${y}-${String(m).padStart(2, '0')}`;
+    months.push(key);
+    if (key >= last) break;
+    m += 1;
+    if (m > 12) {
+      m = 1;
+      y += 1;
+    }
+  }
+}
+months.reverse();
+
+const sgd = (n: number | null) => (n === null ? '–' : `S$${n.toLocaleString('en-SG')}`);
+const latestSource = sorted.length > 0 ? byMonth.get(sorted[sorted.length - 1])?.sourceUrl : undefined;
+
+const DOWNLOADS = ['debates.json', 'debates.csv', 'policies.json', 'tracker.json', 'records.json', 'index.json'];
+---
+
+<section class="obs-container pb-12 pt-12 md:pt-16">
+  <h1 class="t-h1">{t(lang, 'dataPageTitle')}</h1>
+  <p class="mt-4 max-w-2xl text-lg text-muted">{t(lang, 'dataPageDesc')}</p>
+</section>
+
+<section class="obs-container obs-section" id="jobs">
+  <h2 class="t-h3">{t(lang, 'dataJobsTitle')}</h2>
+  <p class="mb-8 mt-2 max-w-2xl text-muted">{t(lang, 'dataJobsDesc')}</p>
+  <table class="w-full max-w-2xl text-left">
+    <thead>
+      <tr class="border-b border-subtle text-sm text-muted">
+        <th class="py-3 font-normal" scope="col">{t(lang, 'dataJobsMonth')}</th>
+        <th class="py-3 text-right font-normal" scope="col">{t(lang, 'dataJobsOpenings')}</th>
+        <th class="py-3 text-right font-normal" scope="col">{t(lang, 'dataJobsMedian')}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        months.map((month) => {
+          const s = byMonth.get(month);
+          return (
+            <tr class="border-b border-subtle">
+              <th class="py-3 font-normal" scope="row">
+                {formatMonth(month, lang)}
+              </th>
+              {s ? (
+                <>
+                  <td class="py-3 text-right tabular-nums">{s.totalOpenings.toLocaleString('en-SG')}</td>
+                  <td class="py-3 text-right tabular-nums">{sgd(s.salaryMidpointMedian)}</td>
+                </>
+              ) : (
+                <td class="py-3 text-right text-muted" colspan="2">
+                  {t(lang, 'dataJobsMissing')}
+                </td>
+              )}
+            </tr>
+          );
+        })
+      }
+    </tbody>
+  </table>
+  <p class="mt-6 max-w-2xl text-sm text-muted">
+    {t(lang, 'dataJobsMethod')}
+    {
+      latestSource && (
+        <a class="obs-link ml-1" href={latestSource} rel="noopener" target="_blank">
+          MyCareersFuture
+        </a>
+      )
+    }
+  </p>
+</section>
+
+<section class="obs-container obs-section" id="dimensions">
+  <h2 class="t-h3">{t(lang, 'dataDimensionsTitle')}</h2>
+  <p class="mb-6 mt-2 max-w-2xl text-muted">
+    {t(lang, 'dataDimensionsDesc')}
+    {t(lang, 'dataAsOf')}
+    {dataDate}
+  </p>
+  <ul>
+    {
+      dimensions.map((dim) => (
+        <li class="border-b border-subtle">
+          <a
+            class="grid gap-x-6 gap-y-1 py-4 hover:text-primary sm:grid-cols-[12rem_1fr_auto] sm:items-baseline"
+            href={localizedHref(`/tracker/${dim.id}/`, lang)}
+          >
+            <span class="font-medium">{pickLocalized(dim, 'title', lang)}</span>
+            <span class="text-muted">{pickLocalized(dim, 'oneLiner', lang)}</span>
+            <span class="font-serif text-lg font-semibold tabular-nums">
+              {dim.kind === 'quantified' ? pickLocalized(dim, 'headline', lang) : pickLocalized(dim, 'badge', lang)}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-6">
+    <a class="obs-link" href={localizedHref('/tracker/', lang)}>{t(lang, 'trackerPageTitle')} →</a>
+  </p>
+</section>
+
+<section class="obs-container obs-section" id="downloads">
+  <h2 class="t-h3">{t(lang, 'dataDownloadsTitle')}</h2>
+  <p class="mb-6 mt-2 max-w-2xl text-muted">{t(lang, 'dataDownloadsDesc')}</p>
+  <ul class="flex flex-wrap gap-x-8 gap-y-3 font-mono text-sm">
+    {
+      DOWNLOADS.map((file) => (
+        <li>
+          <a class="obs-link" href={`/data/${file}`}>
+            {file}
+          </a>
+        </li>
+      ))
+    }
+    <li><a class="obs-link" href="/openapi.json">openapi.json</a></li>
+  </ul>
+</section>

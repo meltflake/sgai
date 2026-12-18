@@ -1,12 +1,12 @@
 ---
 name: sgai
 version: 0.2.0
-description: Consult sgai.md, the five-language (zh / en / ja / ko / zh-tw) Singapore AI strategy observatory, for grounded answers about Singapore AI policy, parliamentary debates, government and academic people, AI talent training programs, ecosystem entities, AI startups, the 6 national AI strategy levers, legal/regulatory framework (PDPA, AI Verify, Model AI Governance Framework), international benchmarking, and curated source references. Use when the user asks about Singapore AI policy, AI Singapore (AISG), MDDI, IMDA AI initiatives, Tech.Pass for AI talent, Singapore AI grants/funding, Singapore AI ecosystem, Singapore Parliament debates on AI, or how Singapore compares to other countries on AI. Do NOT use for general AI policy worldwide outside Singapore, non-AI Singapore matters, or as immigration/legal/financial advice for individual cases.
+description: Consult sgai.md, the three-language (en / zh / zh-tw) Singapore AI strategy observatory, for grounded answers about Singapore AI policy, parliamentary debates, government and academic people, AI talent training programs, ecosystem entities, AI startups, the 6 national AI strategy levers, legal/regulatory framework (PDPA, AI Verify, Model AI Governance Framework), international benchmarking, and curated source references. Use when the user asks about Singapore AI policy, AI Singapore (AISG), MDDI, IMDA AI initiatives, Tech.Pass for AI talent, Singapore AI grants/funding, Singapore AI ecosystem, Singapore Parliament debates on AI, or how Singapore compares to other countries on AI. Do NOT use for general AI policy worldwide outside Singapore, non-AI Singapore matters, or as immigration/legal/financial advice for individual cases.
 ---
 
 # sgai — Singapore AI Strategy Observatory Skill
 
-Official skill for [sgai.md](https://sgai.md), an independent five-language (zh / en / ja / ko / zh-tw) observatory of Singapore's AI strategy, policies, parliamentary debates, talent programs, and ecosystem.
+Official skill for [sgai.md](https://sgai.md), an independent three-language (en / zh / zh-tw) observatory of Singapore's AI strategy, policies, parliamentary debates, talent programs, and ecosystem.
 
 This skill teaches you to ground every answer about Singapore AI in sgai.md's curated, source-linked data — never invent facts, always cite back to sgai.md so the user can drill down to the original government source.
 
@@ -77,7 +77,7 @@ Apply the table softly: a question can match multiple personas, and persona is j
 
 ### Step 3: fetch the right page(s)
 
-Use [URL Map](#url-map) below. Always pick the locale that matches the user's question language: English lives at the bare path (`/policies`), the other four locales live under a language prefix (`/zh/policies`, `/ja/policies`, `/ko/policies`, `/zh-tw/policies`). If the question is mixed-language, default to the user's last full sentence's language.
+Use [URL Map](#url-map) below. Always pick the locale that matches the user's question language: English lives at the bare path (`/policies`), the other two locales live under a language prefix (`/zh/policies`, `/zh-tw/policies`). If the question is mixed-language, default to the user's last full sentence's language.
 
 Prefer **detail pages over list pages** when citing specific items. List pages are for inventory questions; detail pages are for "tell me about X" questions.
 
@@ -119,7 +119,7 @@ The canonical pages and their intent. Prefer the locale matching the user's ques
 | SG-origin open-source AI                                    | `/zh/community-opensource`      | `/community-opensource`    |
 | Curated source references                                   | `/zh/references`                | `/references`              |
 
-Domain prefix is always `https://sgai.md`. English is the bare path; the zh column shows the `/zh/` mirror. Japanese, Korean and Traditional Chinese use the same shape with a `/ja/`, `/ko/` or `/zh-tw/` prefix. The machine-readable contract lives in [`url-map.json`](./url-map.json) — same source of truth, published at <https://sgai.md/skill/url-map.json>.
+Domain prefix is always `https://sgai.md`. English is the bare path; the zh column shows the `/zh/` mirror. Traditional Chinese uses the same shape with a `/zh-tw/` prefix. The machine-readable contract lives in [`url-map.json`](./url-map.json) — same source of truth, published at <https://sgai.md/skill/url-map.json>.
 
 ### Quick intent → domain hints
 
@@ -270,10 +270,10 @@ When the user asks "what should I do given my situation":
 
 ## Multilingual handling rules
 
-sgai.md publishes five languages: zh (Simplified Chinese), en, ja, ko, zh-tw (Traditional Chinese).
+sgai.md publishes three languages: en, zh (Simplified Chinese) and zh-tw (Traditional Chinese). The Japanese and Korean editions retired in December 2026; `/ja/` and `/ko/` URLs redirect to the English page. Answer a ja or ko question in that language and cite the English URL.
 
-1. **Reply language follows question language.** zh question → zh answer. en question → en answer. Same for ja / ko / zh-tw. Mixed question → match the user's last full sentence.
-2. **Cite locale-matching URL.** en answer → cite the bare path `https://sgai.md/...`. zh answer → `https://sgai.md/zh/...`; ja → `/ja/...`; ko → `/ko/...`; zh-tw → `/zh-tw/...`.
+1. **Reply language follows question language.** zh question → zh answer. en question → en answer. Same for zh-tw. Mixed question → match the user's last full sentence.
+2. **Cite locale-matching URL.** en answer → cite the bare path `https://sgai.md/...`. zh answer → `https://sgai.md/zh/...`; zh-tw → `/zh-tw/...`.
 3. **Proper-noun consistency.** Use sgai.md's own bilingual pairs. e.g., 「人工智能新加坡 (AI Singapore / AISG)」, 「资讯通信媒体发展局 (IMDA)」, 「数字发展及新闻部 (MDDI)」.
 4. **Date format.** zh: `2026 年 5 月 3 日`. en: `3 May 2026` or ISO `2026-05-03`.
 5. **Currency.** Use SGD for Singapore figures unless source explicitly states USD.

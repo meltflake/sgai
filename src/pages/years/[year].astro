@@ -1,0 +1,23 @@
+---
+// /years/<year>/ (en) — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import YearPage from '~/components/years/YearPage.astro';
+import { yearMeta } from '~/components/years/yearMeta';
+import { yearSummaries } from '~/utils/record';
+import { t, localizedHref } from '~/i18n';
+
+export function getStaticPaths() {
+  return yearSummaries().map((y) => ({ params: { year: String(y.year) } }));
+}
+
+const lang = 'en' as const;
+const year = Number(Astro.params.year);
+---
+
+<Layout
+  metadata={yearMeta(year, lang)}
+  breadcrumbs={[{ label: t(lang, 'yearsPageTitle'), href: localizedHref('/years/', lang) }, { label: String(year) }]}
+  lang={lang}
+>
+  <YearPage lang={lang} year={year} />
+</Layout>

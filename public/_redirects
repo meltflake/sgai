@@ -1,3 +1,10 @@
+# 2026-12: Japanese and Korean editions retired. Send every old URL to the
+# English page at the same path.
+/ja      /         301
+/ja/*    /:splat   301
+/ko      /         301
+/ko/*    /:splat   301
+
 # Legacy /people/<id> profiles consolidated into /voices/<id>.
 /people/:id       /voices/:id          301
 /people           /voices              301

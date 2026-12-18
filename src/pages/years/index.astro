@@ -1,0 +1,16 @@
+---
+// /years/ (en) — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import YearsIndex from '~/components/years/YearsIndex.astro';
+import { t } from '~/i18n';
+
+const lang = 'en' as const;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'yearsPageTitle'), description: t(lang, 'yearsPageDesc') }}
+  breadcrumbs={[{ label: t(lang, 'yearsPageTitle') }]}
+  lang={lang}
+>
+  <YearsIndex lang={lang} />
+</Layout>

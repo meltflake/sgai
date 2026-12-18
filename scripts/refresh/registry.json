@@ -1,5 +1,5 @@
 {
-  "comment": "Pipeline registry consumed by scripts/auto_update.py. Each entry describes one refresh pipeline: how to invoke it, on what schedule, and what to do with its output. Schedules are evaluated by the cron entry that runs auto_update.py with --schedule=<level>. type=python entries are imported in-process; type=tsx entries are subprocessed via npx tsx. The `targets` array on each pipeline (and the top-level `editorial` list) is the SINGLE SOURCE OF TRUTH for which src/data/*.ts files are accounted for — scripts/evals/coverage-audit/check.ts fails CI if any data file is neither a pipeline target nor an editorial entry, or if a target/editorial path no longer exists. Keep targets in sync with each pipeline's emit.ts.",
+  "comment": "Pipeline registry consumed by scripts/auto_update.py. Each entry describes one refresh pipeline: how to invoke it, on what schedule, and what to do with its output. Schedules are evaluated by the cron entry that runs auto_update.py with --schedule=<level>. type=python entries are imported in-process; type=tsx entries are subprocessed via npx tsx. The `targets` array on each pipeline (and the top-level `editorial` list) is the SINGLE SOURCE OF TRUTH for which src/data/*.ts files are accounted for — scripts/evals/coverage-audit/check.ts fails CI if any data file is neither a pipeline target nor an editorial entry, or if a target/editorial path no longer exists. Keep targets in sync with each pipeline's emit.ts. 2026-12-18: the schedule keeps only hansard, voices, policies, reg-lookahead, ai-jobs-index and the evals. The stopped pipelines' scripts stay in scripts/refresh/ for manual runs; their data files moved to `editorial`.",
   "schedules": {
     "daily": "Every day 8:00 (cron: 0 8 * * *)",
     "weekly": "Every Monday 8:00 (cron: 0 8 * * 1)",
@@ -21,20 +21,6 @@
       ]
     },
     {
-      "id": "videos",
-      "type": "tsx",
-      "schedule": "daily",
-      "label": "YouTube AI videos",
-      "description": "Daily auto-PR: python scan (RSS+HTML, merge-writes candidates.json) → emit.ts (LLM bilingual fields + 4-language transcript chain + i18n gate) → commit → PR. Daily because CNA/ST publish 30+ vids/day and the scrape window covers <24h. Was scan-only-email + manual emit until 2026-07-28 (audit P1: lost videos twice).",
-      "script": "scripts/refresh/videos/run.ts",
-      "args": [],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/videos.ts",
-        "src/data/video-transcripts.ts"
-      ]
-    },
-    {
       "id": "voices",
       "type": "tsx",
       "schedule": "weekly",
@@ -51,22 +37,6 @@
       ]
     },
     {
-      "id": "github-stars",
-      "type": "tsx",
-      "schedule": "monthly",
-      "label": "GitHub stars refresh",
-      "description": "Pull live stargazer counts and bump dataDate. Rewrites stars on existing GitHub blocks only (no new-repo discovery).",
-      "script": "scripts/refresh/github-stars.ts",
-      "args": [
-        "--bump-version"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/opensource.ts",
-        "src/data/community-opensource.ts"
-      ]
-    },
-    {
       "id": "policies",
       "type": "tsx",
       "schedule": "monthly",
@@ -79,111 +49,6 @@
       "mode": "auto-pr",
       "targets": [
         "src/data/policies.ts"
-      ]
-    },
-    {
-      "id": "ecosystem",
-      "type": "tsx",
-      "schedule": "monthly",
-      "label": "Ecosystem entities",
-      "description": "Scan e27/tech.gov.sg for new SG AI startups & government products. Auto-added entries marked _pendingReview.",
-      "script": "scripts/refresh/ecosystem/run.ts",
-      "args": [
-        "--limit=5"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/ecosystem.ts"
-      ]
-    },
-    {
-      "id": "levers",
-      "type": "tsx",
-      "schedule": "quarterly",
-      "label": "AI levers",
-      "description": "Scan IMDA/tech.gov.sg/EDB for new programmes / funds / data centre deals.",
-      "script": "scripts/refresh/levers/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/levers.ts"
-      ]
-    },
-    {
-      "id": "startups",
-      "type": "tsx",
-      "schedule": "quarterly",
-      "label": "AI startups",
-      "description": "Business Times tech RSS + AISG + EDB; surface funding rounds, exits, new SG AI companies.",
-      "script": "scripts/refresh/startups/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/startups.ts"
-      ]
-    },
-    {
-      "id": "legal-ai",
-      "type": "tsx",
-      "schedule": "half-yearly",
-      "label": "Legal framework",
-      "description": "Monitor sso.agc.gov.sg / MAS / PDPC for new AI-related legislation & regulatory guidance.",
-      "script": "scripts/refresh/legal-ai/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/legal-ai.ts"
-      ]
-    },
-    {
-      "id": "talent",
-      "type": "tsx",
-      "schedule": "half-yearly",
-      "label": "AI talent programmes",
-      "description": "AISG / IMDA / GovTech for new training, scholarship, apprentice, K-12 AI education programmes.",
-      "script": "scripts/refresh/talent/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/talent.ts"
-      ]
-    },
-    {
-      "id": "tracker",
-      "type": "tsx",
-      "schedule": "half-yearly",
-      "label": "National AI tracker (6 dimensions)",
-      "description": "Surface new investment / talent / compute / adoption / research / governance data points.",
-      "script": "scripts/refresh/tracker/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/tracker.ts"
-      ]
-    },
-    {
-      "id": "benchmarking",
-      "type": "tsx",
-      "schedule": "half-yearly",
-      "label": "International benchmarking",
-      "description": "Stanford AI Index + IMD WCY for new annual reports; flag for manual data extraction.",
-      "script": "scripts/refresh/benchmarking/run.ts",
-      "args": [
-        "--limit=3"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/benchmarking.ts"
       ]
     },
     {
@@ -212,34 +77,6 @@
       "mode": "auto-pr",
       "targets": [
         "src/data/reg-lookahead.ts"
-      ]
-    },
-    {
-      "id": "signals-collect",
-      "type": "tsx",
-      "schedule": "daily",
-      "label": "Signals candidate collection (no LLM)",
-      "description": "Daily scan of the Signals sources into scripts/refresh/signals/data/candidates.json. RSS feeds keep only their newest items (Business Times ~16, CNA ~20), so the weekly signals run alone saw a few days of news. No LLM, no writes to src/data; the weekly signals pipeline judges the backlog.",
-      "script": "scripts/refresh/signals/run.ts",
-      "args": [
-        "--collect-only"
-      ],
-      "mode": "scan-only",
-      "targets": []
-    },
-    {
-      "id": "signals",
-      "type": "tsx",
-      "schedule": "weekly",
-      "label": "Signals (weekly noteworthy SG AI news)",
-      "description": "Weekly scan of SG news and gov newsroom feeds (Business Times, AI Singapore, CNA RSS; MDDI, IMDA, MAS, EDB, A*STAR sitemaps). Claude judges Singapore + AI relevance and scores significance 1-5; score >= 4 items are drafted in zh/en/ja/ko with a one-line judgment and topic tags, URL-checked and opened as a PR. Rejected candidates go to the domain rejected-urls ledger. Renders on /signals/, the homepage block, topic hubs and /updates/. Spec: docs/signals/spec.md.",
-      "script": "scripts/refresh/signals/run.ts",
-      "args": [
-        "--limit=8"
-      ],
-      "mode": "auto-pr",
-      "targets": [
-        "src/data/signals.ts"
       ]
     },
     {
@@ -317,6 +154,66 @@
     {
       "file": "src/data/ai-capital.ts",
       "reason": "资本与基础设施台账（P1-1）：从 benchmarking 散文与生态实体迁移的带日期/金额/来源记录，事件级手工追加；渲染于 /ecosystem 资本节与 tracker 投资维派生行",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/videos.ts",
+      "reason": "videos 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/videos/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/video-transcripts.ts",
+      "reason": "videos 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/videos/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/opensource.ts",
+      "reason": "github-stars 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/github-stars.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/community-opensource.ts",
+      "reason": "github-stars 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/github-stars.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/ecosystem.ts",
+      "reason": "ecosystem 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/ecosystem/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/levers.ts",
+      "reason": "levers 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/levers/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/startups.ts",
+      "reason": "startups 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/startups/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/legal-ai.ts",
+      "reason": "legal-ai 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/legal-ai/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/talent.ts",
+      "reason": "talent 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/talent/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/tracker.ts",
+      "reason": "tracker 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/tracker/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/benchmarking.ts",
+      "reason": "benchmarking 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/benchmarking/run.ts",
+      "owner": "editorial"
+    },
+    {
+      "file": "src/data/signals.ts",
+      "reason": "signals 定时任务 2026-12-18 停用（网站改为长期观察记录，见 docs/intent.md）；需要时手动运行 scripts/refresh/signals/run.ts",
       "owner": "editorial"
     }
   ]

@@ -605,7 +605,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
 ---
 
 <Layout metadata={meta} breadcrumbs={[{ label: L.crumb }]} lang={lang}>
-  <div class="max-w-7xl mx-auto px-4 py-8 md:py-10 overflow-x-hidden">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 md:py-10 overflow-x-hidden">
     <div
       class="mb-6 flex flex-col gap-2 rounded-lg bg-blue-50 dark:bg-slate-800 border border-blue-200 dark:border-slate-600 px-4 py-3 md:flex-row md:items-center md:justify-between md:px-5"
     >
@@ -627,7 +627,6 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
 
     <header class="mb-6 md:mb-8">
       <div class="flex items-center gap-3 mb-3 min-w-0">
-        <span class="text-3xl md:text-4xl shrink-0">🏛️</span>
         <h1 class="t-h1 text-gray-900 dark:text-white min-w-0">{L.title}</h1>
       </div>
       <p class="text-gray-600 dark:text-gray-400 text-base md:text-lg max-w-3xl leading-relaxed">{L.intro}</p>
@@ -1040,7 +1039,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </div>
 
       <section>
-        <h3 class="t-h3 mb-5 text-gray-800 dark:text-white">💡 {L.insights}</h3>
+        <h3 class="t-h3 mb-5 text-gray-800 dark:text-white">{L.insights}</h3>
         <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {
             KEY_INSIGHTS.map((insight) => (
@@ -1068,7 +1067,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </section>
 
       <section>
-        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">📈 {L.evolution}</h3>
+        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">{L.evolution}</h3>
         <p class="mb-5 text-sm text-gray-400">{L.clickPeriod}</p>
         <div class="relative">
           <div
@@ -1129,7 +1128,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </section>
 
       <section>
-        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">⚡ {L.controversies}</h3>
+        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">{L.controversies}</h3>
         <p class="mb-5 text-sm text-gray-400">{L.clickControversy}</p>
         <div class="grid gap-4 md:grid-cols-2">
           {
@@ -1177,7 +1176,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </section>
 
       <section>
-        <h3 class="t-h3 mb-5 text-gray-800 dark:text-white">⚖️ {L.tensions}</h3>
+        <h3 class="t-h3 mb-5 text-gray-800 dark:text-white">{L.tensions}</h3>
         <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {
             TENSION_MAP.map((tension) => (
@@ -1205,7 +1204,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </section>
 
       <section>
-        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">🎙️ {L.mps}</h3>
+        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">{L.mps}</h3>
         <p class="mb-5 text-sm text-gray-400">{L.clickMp}</p>
         <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {
@@ -1252,7 +1251,7 @@ const typeMixLabel = Object.entries(DEBATE_STATS.byType)
       </section>
 
       <section>
-        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">📡 {L.signals}</h3>
+        <h3 class="t-h3 mb-2 text-gray-800 dark:text-white">{L.signals}</h3>
         <p class="mb-5 text-sm text-gray-400">{L.clickSignal}</p>
         <div class="grid gap-3 md:grid-cols-2">
           {

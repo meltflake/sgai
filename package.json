@@ -26,7 +26,7 @@
     "check:debate-transcripts": "tsx scripts/hansard/check-debate-transcript-i18n.ts",
     "check:speech-transcripts": "tsx scripts/hansard/check-speech-transcript-i18n.ts",
     "check:post-i18n": "node scripts/check-post-i18n.mjs",
-    "check:i18n-completeness": "tsx scripts/lib/i18n-pair.ts --data-dir=src/data --mode=both --en-only-base --locales=en,ja,ko",
+    "check:i18n-completeness": "tsx scripts/lib/i18n-pair.ts --data-dir=src/data --mode=both --en-only-base --locales=en",
     "check:i18n": "node scripts/i18n-check.mjs --all",
     "check:i18n:en-only": "node scripts/i18n-check.mjs",
     "check:zh-tw-renderers": "node scripts/check-zh-tw-renderers.mjs",

@@ -44,7 +44,7 @@
   /* Typography scale — single source of truth for headline sizing.
      Color and margin stay on the call site so layouts can opt in. */
   .t-display {
-    @apply font-serif text-3xl md:text-5xl leading-tight font-semibold tracking-tight;
+    @apply font-serif text-4xl md:text-5xl leading-[1.15] font-semibold tracking-tight;
   }
   .t-h1 {
     @apply font-serif text-3xl md:text-4xl leading-tight font-semibold tracking-tight;
@@ -62,8 +62,34 @@
     @apply text-lg md:text-xl leading-[1.7];
   }
 
+  /* Observatory primitives (2026-12 redesign). */
+  .obs-container {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .obs-eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.14em] text-muted;
+  }
+  .obs-section {
+    @apply border-t border-subtle py-12 md:py-16;
+  }
+  .obs-link {
+    @apply text-sm text-primary underline-offset-4 hover:underline;
+  }
+  .obs-row {
+    @apply grid grid-cols-[6.5rem_1fr] items-baseline gap-x-4 gap-y-1 border-b border-subtle py-3 sm:grid-cols-[6.5rem_6.5rem_1fr];
+  }
+  .obs-row-plain {
+    @apply grid-cols-[6.5rem_1fr] sm:grid-cols-[6.5rem_1fr];
+  }
+  .obs-date {
+    @apply text-sm tabular-nums text-muted;
+  }
+  .obs-kind {
+    @apply text-sm text-muted;
+  }
+
   .btn {
-    @apply inline-flex items-center justify-center rounded-full border bg-transparent font-medium text-center text-base text-default leading-snug transition py-3.5 px-6 md:px-8 ease-in duration-200 focus:ring-2 focus:ring-offset-2 cursor-pointer;
+    @apply inline-flex items-center justify-center rounded-md border bg-transparent font-medium text-center text-base text-default leading-snug transition py-3.5 px-6 md:px-8 ease-in duration-200 focus:ring-2 focus:ring-offset-2 cursor-pointer;
     border-color: var(--aw-color-border-subtle);
   }
   .btn:hover {
@@ -87,44 +113,14 @@
   }
 }
 
-/* Sticky header must always have an opaque backdrop: its background used to
-   appear only after scrollY > 60 (.scroll), so in the 0-60px window content
-   scrolled underneath and showed through the transparent header (most visible
-   on mobile, where the ticker text overlapped the logo). The base color equals
-   the page background, so nothing changes visually at rest. */
-#header[data-aw-sticky-header] > div:first-child {
+/* Sticky header: always opaque, so content never shows through it. */
+#header[data-aw-sticky-header] {
   background-color: var(--aw-color-bg-page);
 }
-#header.scroll > div:first-child {
-  @apply md:backdrop-blur-md;
-  box-shadow: 0 0.375rem 1.5rem 0 rgb(140 152 164 / 13%);
-}
-.dark #header.scroll > div:first-child,
-#header.scroll.dark > div:first-child {
-  @apply md:backdrop-blur-md border-b;
-  border-color: var(--aw-color-border-subtle);
-  box-shadow: none;
-}
-/* Frosted-glass look only where backdrop-blur actually runs (md+); on mobile
-   a translucent background without blur just lets text bleed through. */
-@media (min-width: 768px) {
-  #header.scroll > div:first-child,
-  .dark #header.scroll > div:first-child,
-  #header.scroll.dark > div:first-child {
-    background-color: color-mix(in srgb, var(--aw-color-bg-page) 92%, transparent);
-  }
-}
-/* #header.scroll > div:last-child {
-  @apply py-3;
-} */
 
-#header.expanded nav {
-  position: fixed;
-  top: 70px;
-  left: 0;
-  right: 0;
-  bottom: 70px !important;
-  padding: 0 5px;
+/* Mobile menu: the open header fills the screen and scrolls. */
+#header.expanded {
+  overflow-y: auto;
 }
 
 .dropdown:focus .dropdown-menu,

@@ -17,8 +17,8 @@ const { lang } = Astro.props;
 // The en route's visible heading predates the dict key and is longer than
 // t('en', 'ecosystemPageTitle') ('Ecosystem Map'); preserved verbatim so the
 // shared component renders the en page unchanged.
-let headlineTitle = `🗺️ ${t(lang, 'ecosystemPageTitle')}`;
-if (lang === 'en') headlineTitle = '🗺️ Singapore AI Ecosystem Map';
+let headlineTitle = `${t(lang, 'ecosystemPageTitle')}`;
+if (lang === 'en') headlineTitle = 'Singapore AI Ecosystem Map';
 ---
 
 <Layout

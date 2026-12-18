@@ -1,31 +1,26 @@
 ---
-// Phase 3 — Visual identity wiring.
+// Visual identity (2026-12 redesign): plain and generous.
 //
-// Fonts: Source Serif 4 (Latin) + Noto Serif SC (CJK, chinese-simplified
-// subset only — full font is ~6 MB, subset is ~250 KB across needed weights).
-// We load 400/600/700 only; rare weights fall back via font-synthesis.
+// Fonts: headings use a serif (Source Serif 4 for Latin, Noto Serif SC for
+// Chinese). Body and interface text use the system sans-serif stack, so no
+// body font is downloaded.
 //
-// Palette: single signature Vermillion (#C8102E), warm paper, ink for body,
-// muted ink for secondary, plus an accent-growth green reserved for
-// data-positive points only (charts / freshness signals).
+// Palette: near-white paper, ink text, one accent (vermillion). The green
+// is reserved for positive data points.
 
 import '@fontsource/source-serif-4/400.css';
 import '@fontsource/source-serif-4/600.css';
-import '@fontsource/source-serif-4/700.css';
 
-import '@fontsource/noto-serif-sc/chinese-simplified-400.css';
 import '@fontsource/noto-serif-sc/chinese-simplified-600.css';
-import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
 ---
 
 <style is:inline>
   :root {
-    /* Stack order: Latin serif first, then CJK serif, then system fallback.
-       Browsers walk the stack per glyph, so Latin renders Source Serif 4
-       and Chinese renders Noto Serif SC without a JS shim. */
-    --aw-font-sans: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
-    --aw-font-serif: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
-    --aw-font-heading: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
+    --aw-font-sans:
+      ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB',
+      'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+    --aw-font-serif: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'Songti SC', serif;
+    --aw-font-heading: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'Songti SC', serif;
 
     /* Signature color: FT-adjacent vermillion. Used for primary CTAs,
        links on hover, and the single accent moment per page. */
@@ -33,17 +28,15 @@ import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
     --aw-color-secondary: rgb(170 14 39);
     --aw-color-accent: rgb(11 110 79);
 
-    /* Ink / paper neutrals — warm-tinted, research-feel. */
-    --aw-color-text-heading: rgb(26 26 26);
-    --aw-color-text-default: rgb(26 26 26);
-    --aw-color-text-muted: rgb(107 107 102);
-    --aw-color-bg-page: rgb(250 247 242);
+    /* Ink and paper neutrals. */
+    --aw-color-text-heading: rgb(20 20 22);
+    --aw-color-text-default: rgb(28 28 30);
+    --aw-color-text-muted: rgb(108 108 112);
+    --aw-color-bg-page: rgb(252 252 250);
 
-    /* Surface = card / chip background, slightly elevated from page bg.
-       Border-subtle = consistent divider used everywhere. Both warm-tinted
-       to keep the FT/Stratechery editorial feel coherent across components. */
-    --aw-color-bg-surface: rgb(255 252 247);
-    --aw-color-border-subtle: rgb(228 222 211);
+    /* Surface is the quiet block background; border-subtle is the one divider tone. */
+    --aw-color-bg-surface: rgb(245 245 242);
+    --aw-color-border-subtle: rgb(228 228 223);
 
     --aw-color-bg-page-dark: rgb(15 15 18);
 
@@ -57,9 +50,11 @@ import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
   }
 
   .dark {
-    --aw-font-sans: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
-    --aw-font-serif: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
-    --aw-font-heading: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'PingFang SC', 'Microsoft YaHei', serif;
+    --aw-font-sans:
+      ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB',
+      'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+    --aw-font-serif: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'Songti SC', serif;
+    --aw-font-heading: 'Source Serif 4', 'Noto Serif SC', ui-serif, Georgia, 'Songti SC', serif;
 
     --aw-color-primary: rgb(244 96 116);
     --aw-color-secondary: rgb(232 64 90);
@@ -68,12 +63,10 @@ import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
     --aw-color-text-heading: rgb(247 245 240);
     --aw-color-text-default: rgb(229 226 220);
     --aw-color-text-muted: rgb(160 158 152);
-    --aw-color-bg-page: rgb(15 15 18);
+    --aw-color-bg-page: rgb(16 16 18);
 
-    /* Dark surface: warm-tinted lift from page bg (#0F0F12 → #16161A).
-       Same hue, just brighter, so cards don't introduce a cool slate-blue. */
-    --aw-color-bg-surface: rgb(22 22 26);
-    --aw-color-border-subtle: rgb(48 47 52);
+    --aw-color-bg-surface: rgb(26 26 29);
+    --aw-color-border-subtle: rgb(46 46 50);
 
     ::selection {
       background-color: rgb(232 64 90 / 28%);
@@ -94,7 +87,7 @@ import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
   }
 
   body {
-    line-height: 1.75;
+    line-height: 1.7;
   }
 
   h1,
@@ -103,6 +96,7 @@ import '@fontsource/noto-serif-sc/chinese-simplified-700.css';
   h4,
   h5,
   h6 {
+    font-family: var(--aw-font-heading);
     line-height: 1.3;
     letter-spacing: -0.005em;
   }

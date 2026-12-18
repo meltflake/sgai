@@ -24,7 +24,7 @@ const totalPolicies = categories.reduce((sum, cat) => sum + cat.policies.length,
   lang={lang}
 >
   <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 max-w-6xl">
-    <Headline title={`📋 ${t(lang, 'policiesPageTitle')}`} subtitle={t(lang, 'policiesPageBlurb')} />
+    <Headline title={`${t(lang, 'policiesPageTitle')}`} subtitle={t(lang, 'policiesPageBlurb')} />
     <LatestAdditions lang={lang} source="policy" class="mt-8 mb-2" />
 
     <div class="grid gap-3 sm:grid-cols-3 mb-12">

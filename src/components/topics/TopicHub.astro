@@ -1,6 +1,6 @@
 ---
-// /topics/[slug] hub body — everything on one topic, grouped by domain,
-// newest first inside each group. Shared by the en and [lang] routes.
+// /topics/[slug] hub body — everything on one topic, grouped by layer
+// (said, done, results, judgment), newest first inside each group. Shared by the en and [lang] routes.
 //
 // Blog posts are layered in here (not in topic-graph) because frontmatter
 // lives in the content collection: zh sources carry topicIds; the display
@@ -9,9 +9,16 @@
 // current lang are dropped rather than leaking zh text onto EN/JA/KO pages.
 
 import { getCollection } from 'astro:content';
-import { Icon } from 'astro-icon/components';
 import type { Topic } from '~/data/topics';
-import { entriesByTopic, relatedTopics, type TopicEntry, type TopicEntryKind } from '~/utils/topic-graph';
+import RecordRows from '~/components/record/RecordRows.astro';
+import {
+  entriesByTopic,
+  relatedTopics,
+  TOPIC_KIND_LAYER,
+  type TopicEntry,
+  type TopicEntryKind,
+  type TopicLayer,
+} from '~/utils/topic-graph';
 import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
 import { toTraditional } from '~/i18n/opencc';
 
@@ -59,225 +66,123 @@ const postRows: PostRow[] = zhSources
   .filter((r): r is PostRow => Boolean(r))
   .sort((a, b) => ((a.date ?? '') < (b.date ?? '') ? 1 : -1));
 
-// ── Domain groups (editorial order) ─────────────────────────────────────
+// ── Layers ──────────────────────────────────────────────────────────────
+// Said → Done → Results → Judgment, then reference entries. Inside a layer
+// the kinds keep a fixed order and each kind lists every entry, newest
+// first: the topic page is the complete index of its topic.
+type LayerId = TopicLayer | 'judgment';
+const LAYER_ORDER: LayerId[] = ['said', 'done', 'result', 'judgment', 'reference'];
+const LAYER_TITLE_KEY: Record<LayerId, Parameters<typeof t>[1]> = {
+  said: 'layerSaid',
+  done: 'layerDone',
+  result: 'layerResult',
+  judgment: 'layerJudgment',
+  reference: 'topicLayerOther',
+};
 const KIND_ORDER: TopicEntryKind[] = [
   'debate',
   'policy',
-  'video',
-  'lever',
-  'timeline',
-  'tracker',
-  'startup',
-  'ecosystem',
-  'talent',
   'legal',
-  'benchmark',
+  'lever',
+  'talent',
+  'tracker',
+  'timeline',
+  'ecosystem',
+  'startup',
   'person',
-  'signal',
 ];
-
-const KIND_LABEL_KEY: Record<TopicEntryKind, Parameters<typeof t>[1]> = {
+const KIND_LABEL_KEY: Partial<Record<TopicEntryKind, Parameters<typeof t>[1]>> = {
   debate: 'updateTypeDebate',
   policy: 'updateTypePolicy',
-  video: 'updateTypeVideo',
   lever: 'updateTypeLever',
   timeline: 'topicKindTimeline',
   tracker: 'updateTypeTracker',
   talent: 'topicKindTalent',
   legal: 'topicKindLegal',
-  benchmark: 'updateTypeBenchmark',
   startup: 'updateTypeStartup',
   ecosystem: 'updateTypeEcosystem',
   person: 'updateTypePeople',
-  signal: 'updateTypeSignal',
 };
 
-// Blog posts are not a TopicEntryKind (they live in the content collection,
-// not the topic graph), but the recent-activity list treats them as one.
-const RECENT_LABEL_KEY: Record<TopicEntryKind | 'longform', Parameters<typeof t>[1]> = {
-  ...KIND_LABEL_KEY,
-  longform: 'updateTypeLongform',
-};
-
-// Hubs render every entry per kind (no preview cap): the topic page is the
-// exhaustive, crawlable authority surface for its topic — that is the SEO
-// point. Rows are compact (title + date), so even ~90-debate topics stay a
-// reasonable single page.
-
-const groups = KIND_ORDER.map((kind) => ({
-  kind,
-  items: entries.filter((e) => e.kind === kind),
-})).filter((g) => g.items.length > 0);
-
-const totalCount = entries.length + postRows.length;
+interface Group {
+  label: string;
+  rows: Array<{ date?: string; title: string; href: string }>;
+}
 
 const entryTitle = (e: TopicEntry) => pickLocalized<string>(e, 'title', lang) || e.title;
+
+const layers = LAYER_ORDER.map((layer) => {
+  const groups: Group[] =
+    layer === 'judgment'
+      ? [{ label: t(lang, 'updateTypeLongform'), rows: postRows }]
+      : KIND_ORDER.filter((kind) => TOPIC_KIND_LAYER[kind] === layer).map((kind) => ({
+          label: t(lang, KIND_LABEL_KEY[kind] ?? 'topicLayerOther'),
+          rows: entries
+            .filter((e) => e.kind === kind)
+            .map((e) => ({ date: e.date, title: entryTitle(e), href: localizedHref(e.href, lang) })),
+        }));
+  return { layer, groups: groups.filter((g) => g.rows.length > 0) };
+}).filter((l) => l.groups.length > 0);
+
+const totalCount = layers.reduce((n, l) => n + l.groups.reduce((m, g) => m + g.rows.length, 0), 0);
 
 // Editorial intro paragraphs (split on blank lines). Computed here so the
 // template avoids a pickLocalized<string>() generic, which the Astro/JSX
 // parser would mis-read as a <string> tag.
 const introParas = (pickLocalized<string>(topic, 'intro', lang) || '').split(/\n{2,}/).filter(Boolean);
-
-// ── Recent activity ─────────────────────────────────────────────────────
-// The kind groups below answer "what exists on this topic"; they don't
-// answer "what happened lately", which is the question a returning reader
-// actually has. One merged, date-sorted strip across every kind (posts
-// included) covers that without disturbing the exhaustive groups.
-interface RecentRow {
-  date: string;
-  kind: TopicEntryKind | 'longform';
-  title: string;
-  href: string;
-}
-const recentRows: RecentRow[] = [
-  ...entries
-    .filter((e) => Boolean(e.date))
-    .map((e) => ({ date: e.date as string, kind: e.kind, title: entryTitle(e), href: localizedHref(e.href, lang) })),
-  ...postRows
-    .filter((r) => Boolean(r.date))
-    .map((r) => ({ date: r.date as string, kind: 'longform' as const, title: r.title, href: r.href })),
-]
-  .sort((a, b) => (a.date < b.date ? 1 : -1))
-  .slice(0, 20);
-// Two or three dated rows is not a timeline, it is noise duplicated from
-// the groups right below — hide the section instead.
-const showRecent = recentRows.length >= 3;
 ---
 
-<section class="px-4 py-12 md:py-16 sm:px-6 mx-auto max-w-6xl">
-  {/* Header */}
-  <div class="mb-10 max-w-3xl">
-    <div class="flex items-center gap-3 mb-3">
-      <Icon name={topic.icon} class="w-8 h-8 text-primary shrink-0" />
-      <h1 class="t-h1 text-gray-900 dark:text-white">{pickLocalized(topic, 'name', lang)}</h1>
-    </div>
-    <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-3">
-      {pickLocalized(topic, 'description', lang)}
-    </p>
-    {
-      introParas.length > 0 && (
-        <div class="mb-4 space-y-3 text-gray-700 dark:text-gray-300 leading-relaxed">
-          {introParas.map((para) => (
-            <p>{para}</p>
-          ))}
-        </div>
-      )
-    }
-    <p class="text-sm text-gray-400 dark:text-gray-500 tabular-nums">
-      {t(lang, 'topicEntriesCount').replace('{count}', String(totalCount))}
-    </p>
-  </div>
-
-  {/* Recent activity — one merged strip across every kind, newest first. */}
+<section class="obs-container pb-8 pt-12 md:pt-16">
+  <p class="obs-eyebrow mb-3">
+    <a class="hover:text-primary" href={localizedHref('/topics/', lang)}>{t(lang, 'obsTopicsTitle')}</a>
+  </p>
+  <h1 class="t-h1">{pickLocalized(topic, 'name', lang)}</h1>
+  <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{pickLocalized(topic, 'description', lang)}</p>
   {
-    showRecent && (
-      <div class="mb-12">
-        <div class="flex items-baseline justify-between gap-3 mb-3 border-b border-subtle pb-2">
-          <h2 class="font-serif text-lg font-semibold text-gray-900 dark:text-white">
-            {t(lang, 'topicRecentHeading')}
-          </h2>
-        </div>
-        <ul class="space-y-2.5">
-          {recentRows.map((row) => (
-            <li>
-              <a href={row.href} class="group flex items-baseline gap-3">
-                <span class="text-xs text-gray-400 dark:text-gray-500 tabular-nums shrink-0 w-20">{row.date}</span>
-                <span class="shrink-0 text-[11px] leading-4 px-1.5 py-0.5 rounded bg-gray-100 text-gray-600 dark:bg-slate-800 dark:text-gray-400">
-                  {t(lang, RECENT_LABEL_KEY[row.kind])}
-                </span>
-                <span class="text-sm text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors leading-snug">
-                  {row.title}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+    introParas.length > 0 && (
+      <div class="mt-6 max-w-2xl space-y-4 leading-relaxed">
+        {introParas.map((para) => (
+          <p>{para}</p>
+        ))}
       </div>
     )
   }
+  <p class="mt-6 text-sm tabular-nums text-muted">
+    {t(lang, 'topicEntriesCount').replace('{count}', String(totalCount))}
+  </p>
+</section>
 
-  <div class="grid gap-x-12 gap-y-10 md:grid-cols-2">
-    {/* Posts group first when present — editorial analysis leads. */}
-    {
-      postRows.length > 0 && (
-        <div>
-          <div class="flex items-baseline justify-between gap-3 mb-3 border-b border-subtle pb-2">
-            <h2 class="font-serif text-lg font-semibold text-gray-900 dark:text-white">
-              {t(lang, 'updateTypeLongform')}
-              <span class="ml-2 text-xs text-gray-400 dark:text-gray-500 tabular-nums">{postRows.length}</span>
-            </h2>
-            <a
-              href={localizedHref('/blog/', lang)}
-              class="text-xs text-gray-500 hover:text-primary dark:text-gray-400 transition-colors whitespace-nowrap"
-            >
-              {t(lang, 'navAllArticles')} →
-            </a>
+{
+  layers.map(({ layer, groups }) => (
+    <section class="obs-container obs-section" id={layer}>
+      <h2 class="t-h3 mb-6">{t(lang, LAYER_TITLE_KEY[layer])}</h2>
+      <div class="space-y-10">
+        {groups.map((g) => (
+          <div>
+            <h3 class="obs-eyebrow mb-1">
+              {g.label} · {g.rows.length}
+            </h3>
+            <RecordRows rows={g.rows} lang={lang} limit={12} />
           </div>
-          <ul class="space-y-2.5">
-            {postRows.map((row) => (
-              <li>
-                <a href={row.href} class="group flex items-baseline gap-3">
-                  {row.date && (
-                    <span class="text-xs text-gray-400 dark:text-gray-500 tabular-nums shrink-0 w-20">{row.date}</span>
-                  )}
-                  <span class="text-sm text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors leading-snug">
-                    {row.title}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )
-    }
+        ))}
+      </div>
+    </section>
+  ))
+}
 
-    {
-      groups.map((g) => (
-        <div>
-          <div class="flex items-baseline justify-between gap-3 mb-3 border-b border-subtle pb-2">
-            <h2 class="font-serif text-lg font-semibold text-gray-900 dark:text-white">
-              {t(lang, KIND_LABEL_KEY[g.kind])}
-              <span class="ml-2 text-xs text-gray-400 dark:text-gray-500 tabular-nums">{g.items.length}</span>
-            </h2>
-          </div>
-          <ul class="space-y-2.5">
-            {g.items.map((e) => (
-              <li>
-                <a href={localizedHref(e.href, lang)} class="group flex items-baseline gap-3">
-                  {e.date && (
-                    <span class="text-xs text-gray-400 dark:text-gray-500 tabular-nums shrink-0 w-20">{e.date}</span>
-                  )}
-                  <span class="text-sm text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors leading-snug">
-                    {entryTitle(e)}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))
-    }
-  </div>
-
-  {/* Related topics */}
-  {
-    related.length > 0 && (
-      <div class="mt-14 pt-8 border-t border-subtle">
-        <h2 class="text-xs uppercase tracking-[0.18em] text-gray-500 dark:text-gray-400 font-semibold mb-4">
-          {t(lang, 'relatedTopicsHeading')}
-        </h2>
-        <div class="flex flex-wrap gap-2.5">
-          {related.map((tp) => (
-            <a
-              href={localizedHref(`/topics/${tp.id}/`, lang)}
-              class="inline-flex items-center gap-1.5 border border-subtle rounded-full px-3.5 py-1.5 text-sm text-gray-700 dark:text-gray-300 hover:border-primary hover:text-primary transition-colors bg-surface"
-            >
-              <Icon name={tp.icon} class="w-4 h-4" />
+{
+  related.length > 0 && (
+    <section class="obs-container obs-section">
+      <h2 class="obs-eyebrow mb-4">{t(lang, 'relatedTopicsHeading')}</h2>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2">
+        {related.map((tp) => (
+          <li>
+            <a class="obs-link text-base" href={localizedHref(`/topics/${tp.id}/`, lang)}>
               {pickLocalized(tp, 'name', lang)}
             </a>
-          ))}
-        </div>
-      </div>
-    )
-  }
-</section>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
