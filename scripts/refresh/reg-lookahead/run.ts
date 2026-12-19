@@ -43,6 +43,8 @@ import {
   type ParsedBill,
 } from './bills.ts';
 import { appendRecord, updateRecordFields, formatConsultation, formatBill, q } from './emit.ts';
+import { cleanPageTitle, extractLongTitle, isHedgedSummary, ssoBillUrl } from './summary-guards.ts';
+import { actTitleFromBill, actsSupplementUrl, findActPath, parseAssent } from './assent.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const JUDGED_CACHE = resolve(__dirname, 'data/judged-non-ai.json');
@@ -182,8 +184,12 @@ async function main(): Promise<void> {
       );
       if (regexDeadline && !meta.deadline) meta.deadline = regexDeadline;
       const dateOk = (d?: string | null) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : undefined);
-      const titleEn = page.title.replace(/\s*\|\s*[^|]+$/, '').trim() || page.title;
-      const summaryEn = (meta.summaryEn || '').trim() || `Public consultation by ${cand.agency}. See the source page for details.`;
+      const titleEn = cleanPageTitle(page.title);
+      const drafted = (meta.summaryEn || '').trim();
+      const summaryEn =
+        drafted && !isHedgedSummary(drafted)
+          ? drafted
+          : `Public consultation by ${cand.agency}. See the source page for details.`;
       const t4 = await toFourLang(titleEn);
       const s4 = await toFourLang(summaryEn);
       // Status: with a deadline, open/closed by date. Without one, never
@@ -244,10 +250,26 @@ async function main(): Promise<void> {
         continue;
       }
       if (judged[id]) continue;
+      // The long title on Singapore Statutes Online is the official
+      // one-sentence statement of what the bill does. Judge and summarise
+      // from it. A title alone is not enough to summarise a bill.
+      const ssoUrl = ssoBillUrl(pb.billNumber);
+      let longTitle: string | undefined;
+      if (ssoUrl) {
+        try {
+          longTitle = extractLongTitle((await govFetch(ssoUrl, { retries: 2, sleepBetweenMs: 800 })).contentText);
+        } catch {
+          longTitle = undefined;
+        }
+      }
       const verdict = await judgeAiRelevance(
-        { title: pb.title, contentText: `${pb.title}. Bill No ${pb.billNumber ?? '?'} before the Parliament of Singapore.`, sourceUrl: BILLS_URL },
         {
-          kind: 'a bill before the Parliament of Singapore (title only)',
+          title: pb.title,
+          contentText: `${pb.title}. Bill No ${pb.billNumber ?? '?'} before the Parliament of Singapore. ${longTitle ?? ''}`,
+          sourceUrl: BILLS_URL,
+        },
+        {
+          kind: 'a bill before the Parliament of Singapore (title and long title)',
           scope:
             'legislation that materially affects AI, data, digital infrastructure, info-communications, or online content regulation in Singapore',
         }
@@ -259,11 +281,18 @@ async function main(): Promise<void> {
         judged[id] = `non-ai bill: ${verdict.reason.slice(0, 80)}`;
         continue;
       }
-      const cls = await callLlmJson<{ summaryEn?: string; aiRelevance?: string }>(
-        `For the Singapore bill titled "${pb.title}" (Bill ${pb.billNumber ?? '?'}), return STRICT JSON {"summaryEn": "<=2 sentences on what it likely regulates and why it matters for the AI/digital ecosystem", "aiRelevance": "core"|"adjacent"}. core = directly regulates AI/data/digital infrastructure; adjacent = materially affects the ecosystem.`,
-        { systemPrompt: 'You are a Singapore tech-policy analyst. Output strict JSON only.', model: 'haiku' }
-      );
-      const summaryEn = (cls.summaryEn || '').trim() || `${pb.title}, before the Parliament of Singapore.`;
+      const plain = `${pb.title}${pb.billNumber ? ` (Bill ${pb.billNumber})` : ''}, before the Parliament of Singapore.`;
+      let summaryEn = longTitle ?? plain;
+      let aiRelevance: 'core' | 'adjacent' = 'adjacent';
+      if (longTitle) {
+        const cls = await callLlmJson<{ summaryEn?: string; aiRelevance?: string }>(
+          `The long title of the Singapore bill "${pb.title}" (Bill ${pb.billNumber ?? '?'}) is:\n\n${longTitle}\n\nReturn STRICT JSON {"summaryEn": "<=2 plain sentences that say what the bill does, using only the long title above", "aiRelevance": "core"|"adjacent"}. Add nothing that the long title does not say. core = directly regulates AI/data/digital infrastructure; adjacent = materially affects the ecosystem.`,
+          { systemPrompt: 'You are a Singapore tech-policy analyst. Output strict JSON only.', model: 'haiku' }
+        );
+        const drafted = (cls.summaryEn || '').trim();
+        if (drafted && !isHedgedSummary(drafted)) summaryEn = drafted;
+        if (cls.aiRelevance === 'core') aiRelevance = 'core';
+      }
       const titleEn = pb.title;
       const t4 = await toFourLang(titleEn);
       const s4 = await toFourLang(summaryEn);
@@ -284,7 +313,7 @@ async function main(): Promise<void> {
           introducedAt: pb.introducedAt,
           secondReadingAt: pb.secondReadingAt,
           passedAt: pb.passedAt,
-          aiRelevance: cls.aiRelevance === 'core' ? 'core' : 'adjacent',
+          aiRelevance,
           observedAt: today,
           sourceUrl: BILLS_URL,
           addedAt: today,
@@ -295,6 +324,39 @@ async function main(): Promise<void> {
     }
   } catch (err) {
     failures.push({ url: BILLS_URL, error: err instanceof Error ? err.message : String(err) });
+  }
+
+  // ── Track 3: assent ─────────────────────────────────────────────────
+  // The bills page stops at "passed". Look for each passed bill in the
+  // Acts Supplement on Singapore Statutes Online.
+  const thisYear = Number(today.slice(0, 4));
+  const actLists = new Map<number, string>();
+  for (const b of existingBills.filter((x) => x.stage === 'passed' && x.passedAt)) {
+    const passedYear = Number(b.passedAt!.slice(0, 4));
+    const actTitle = actTitleFromBill(b.titleEn, b.passedAt!);
+    try {
+      let actUrl: string | undefined;
+      // An Act passed in December can be published in the next year's list.
+      for (const year of [passedYear, passedYear + 1]) {
+        if (year > thisYear || actUrl) break;
+        if (!actLists.has(year)) actLists.set(year, (await fetchText(actsSupplementUrl(year))) ?? '');
+        actUrl = findActPath(actLists.get(year)!, actTitle);
+      }
+      if (!actUrl) continue;
+      const assent = parseAssent(stripHtml((await fetchText(actUrl)) ?? ''));
+      if (!assent) continue;
+      const fields: Record<string, string> = {
+        stage: q('assented'),
+        assentedAt: q(assent.assentedAt),
+        sourceUrl: q(actUrl),
+      };
+      if (assent.commencedAt) fields.commencedAt = q(assent.commencedAt);
+      updateRecordFields(b.id, fields, 'stageHistory', `{ stage: 'assented', observedAt: '${today}' },`);
+      billTransitions += 1;
+      changes.push(`bill ${b.id}: passed → assented (${assent.assentedAt})`);
+    } catch (err) {
+      failures.push({ url: actsSupplementUrl(passedYear), error: err instanceof Error ? err.message : String(err) });
+    }
   }
 
   saveJudgedCache(judged);
@@ -378,8 +440,31 @@ async function fetchBills(): Promise<ParsedBill[]> {
   return parsed;
 }
 
+/** Page HTML, or undefined when the site does not serve the page this
+ *  time. SSO sometimes answers 202 with a browser check; the next weekly
+ *  run tries again, so that is not a failure. */
+async function fetchText(url: string): Promise<string | undefined> {
+  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html' } });
+  if (r.status !== 200) {
+    process.stdout.write(`  skipped ${url}: HTTP ${r.status}\n`);
+    return undefined;
+  }
+  return r.text();
+}
+
+function stripHtml(html: string): string {
+  return html
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/\s+/g, ' ');
+}
+
 function billFieldUpdates(known: BillItem, pb: ParsedBill, observedStage: string): Record<string, string> {
   const updates: Record<string, string> = {};
+  // The bills page never shows assent. Do not move an assented or
+  // withdrawn bill back to "passed".
+  if (known.stage === 'assented' || known.stage === 'withdrawn') return updates;
   if (observedStage !== known.stage) updates.stage = q(observedStage);
   if (pb.secondReadingAt && !known.secondReadingAt) updates.secondReadingAt = q(pb.secondReadingAt);
   if (pb.passedAt && !known.passedAt) updates.passedAt = q(pb.passedAt);

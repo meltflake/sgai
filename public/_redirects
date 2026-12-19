@@ -66,3 +66,8 @@
 /en/people        /voices              301
 /en/*             /:splat              301
 /en               /                    301
+
+# 2026-12-19: the Digital Infrastructure Bill became the Digital
+# Infrastructure Act 2026. The legal item page follows the new title.
+/legal-ai/digital-infrastructure-bill-dib-draft         /legal-ai/digital-infrastructure-act-2026         301
+/:lang/legal-ai/digital-infrastructure-bill-dib-draft   /:lang/legal-ai/digital-infrastructure-act-2026   301
