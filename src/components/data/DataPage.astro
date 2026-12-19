@@ -4,6 +4,7 @@
 import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
 import { jobsIndexSnapshots } from '~/data/ai-jobs-index';
 import { dimensions, dataDate } from '~/data/tracker';
+import { govTargets } from '~/data/targets';
 import { formatMonth } from '~/utils/date-format';
 
 interface Props {
@@ -36,7 +37,20 @@ months.reverse();
 const sgd = (n: number | null) => (n === null ? '–' : `S$${n.toLocaleString('en-SG')}`);
 const latestSource = sorted.length > 0 ? byMonth.get(sorted[sorted.length - 1])?.sourceUrl : undefined;
 
-const DOWNLOADS = ['debates.json', 'debates.csv', 'policies.json', 'tracker.json', 'records.json', 'index.json'];
+// Earliest deadline first. A target with no deadline goes last.
+const targetRows = [...govTargets].sort((x, y) => (x.dueBy ?? '9999').localeCompare(y.dueBy ?? '9999'));
+
+const DOWNLOADS = [
+  'debates.json',
+  'debates.csv',
+  'policies.json',
+  'jobs-index.json',
+  'targets.json',
+  'government-ai.json',
+  'tracker.json',
+  'records.json',
+  'index.json',
+];
 ---
 
 <section class="obs-container pb-12 pt-12 md:pt-16">
@@ -125,6 +139,29 @@ const DOWNLOADS = ['debates.json', 'debates.csv', 'policies.json', 'tracker.json
   </ul>
   <p class="mt-6">
     <a class="obs-link" href={localizedHref('/tracker/', lang)}>{t(lang, 'trackerPageTitle')} →</a>
+  </p>
+</section>
+
+<section class="obs-container obs-section" id="targets">
+  <h2 class="t-h3">{t(lang, 'targetsTitle')}</h2>
+  <p class="mb-6 mt-2 max-w-2xl text-muted">{t(lang, 'targetsDesc')}</p>
+  <ul class="max-w-2xl">
+    {
+      targetRows.map((g) => (
+        <li class="border-b border-subtle">
+          <a
+            class="flex items-baseline justify-between gap-4 py-3 hover:text-primary"
+            href={localizedHref(`/targets/#${g.id}`, lang)}
+          >
+            <span class="leading-snug">{pickLocalized(g, 'title', lang)}</span>
+            <span class="whitespace-nowrap text-sm tabular-nums text-muted">{g.dueBy ?? '–'}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-6">
+    <a class="obs-link" href={localizedHref('/targets/', lang)}>{t(lang, 'targetsTitle')} →</a>
   </p>
 </section>
 

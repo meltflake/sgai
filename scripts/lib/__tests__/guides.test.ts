@@ -63,3 +63,19 @@ test('gov-ai-uses: ids are unique and every record key resolves', async () => {
     assert.equal(u.asOf, entries[entries.length - 1].date, u.id);
   }
 });
+
+test('targets: ids are unique, record keys resolve, and dates are consistent', async () => {
+  const { govTargets } = await import('../../../src/data/targets');
+  const { resolveRecords } = await import('../../../src/utils/guides');
+  assert.equal(new Set(govTargets.map((g) => g.id)).size, govTargets.length);
+  for (const g of govTargets) {
+    assert.ok(g.records.length + (g.sources?.length ?? 0) > 0, `${g.id} has no source`);
+    resolveRecords(g.records, g.id);
+    assert.match(g.statedAt, /^\d{4}-\d{2}(-\d{2})?$/, g.id);
+    // A target with a deadline is open, met or missed. A target without one says so.
+    assert.equal(g.status === 'no-deadline', g.dueBy === undefined, g.id);
+    if (g.dueBy) assert.ok(g.dueBy >= g.statedAt.slice(0, g.dueBy.length), `${g.id}: deadline before statement`);
+    if (g.progressAt) assert.ok(g.progressAt >= g.statedAt, `${g.id}: progress before statement`);
+    for (const src of g.sources ?? []) assert.match(src.url, /^https:\/\//, src.url);
+  }
+});

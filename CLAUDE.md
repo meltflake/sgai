@@ -411,6 +411,7 @@ author: '新加坡 AI 观察'
 - 首页：`src/components/home/HomePage.astro`，内容全部从数据派生（[src/utils/record.ts](src/utils/record.ts)），无需手动维护。年度观察在 `record.ts` 的 `ANNUAL_REVIEW_SLUG` 里按年份登记文章 slug
 - 按问题读：`/guides/` 的数据在 `src/data/guides.ts`（创业者、居民各一页）。回答只写记录里有的内容并标明日期；`records` 填记录 key（`debate:<id>`、`policy:<id>`、`law:<slug>`、`essay:<slug>`），key 不存在时构建失败；`sources` 里的官方链接要核对状态码和页面内容；改完更新 `reviewedAt`。已通过的法律要进年份页，就在 `src/data/legal-ai.ts` 的条目上填 `recordDate`
 - 政府在哪里用 AI：`/government-ai/` 的数据在 `src/data/gov-ai-uses.ts`。每一项只写国会答复里的内容；答复没提人工复核就写“没有提到”；`asOf` 等于最新一条引用答复的日期（测试会检查）
+- 政府的 AI 目标：`/targets/` 的数据在 `src/data/targets.ts`。只收有数字或有日期的目标；`progress` 只写官方公布的数字；`status` 改成 `met` 或 `missed` 必须有官方出处；政府改目标时不改旧行，在 `progress` 里追加并写日期；核对后更新 `targetsReviewedAt`
 
 ## 国会辩论数据更新（Hansard Pipeline）
 

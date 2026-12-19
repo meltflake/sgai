@@ -29,7 +29,8 @@ const { lang } = Astro.props;
       ))
     }
   </ul>
-  <p class="mt-8">
+  <p class="mt-8 flex flex-wrap gap-x-8 gap-y-2">
     <a class="obs-link" href={localizedHref('/government-ai/', lang)}>{t(lang, 'govAiTitle')} →</a>
+    <a class="obs-link" href={localizedHref('/targets/', lang)}>{t(lang, 'targetsTitle')} →</a>
   </p>
 </section>
