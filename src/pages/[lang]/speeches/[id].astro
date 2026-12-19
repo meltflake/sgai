@@ -26,7 +26,6 @@ export const getStaticPaths = (() =>
   )) satisfies GetStaticPaths;
 
 const lang = Astro.params.lang as Lang;
-const isZh = lang === 'zh';
 const isZhLike = lang === 'zh' || lang === 'zh-tw';
 const { speech } = Astro.props as { speech: MddiSpeech };
 const id = speechId(speech);
@@ -172,8 +171,14 @@ const copy = speechCopy[lang];
       {titleDisplay}
     </h1>
     {
-      isZh && (
-        <p class="text-sm md:text-base text-gray-500 dark:text-gray-400 italic mb-6 leading-relaxed">{speech.title}</p>
+      (lang === 'zh' || lang === 'zh-tw') && speech.titleEn && (
+        <p
+          class="text-sm md:text-base text-gray-500 dark:text-gray-400 italic mb-6 leading-relaxed"
+          lang="en"
+          data-i18n-allow-en="speech-verbatim-source"
+        >
+          {speech.titleEn}
+        </p>
       )
     }
 
