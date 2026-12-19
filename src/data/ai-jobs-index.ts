@@ -75,6 +75,9 @@ export interface JobsIndexSnapshot {
   sectors?: Array<{ sector: SectorId; count: number }>;
   /** Human-visitable search URL (url-health checked). */
   sourceUrl: string;
+  /** Set when only part of the sweep survived. The empty arrays and null
+   *  percentiles of such a snapshot mean "not recorded", not "zero". */
+  partial?: string;
 }
 
 export const jobsIndexSnapshots: JobsIndexSnapshot[] = [
@@ -171,6 +174,30 @@ export const jobsIndexSnapshots: JobsIndexSnapshot[] = [
       { sector: 'other', count: 502 },
     ],
     sourceUrl: 'https://www.mycareersfuture.gov.sg/search?search=artificial%20intelligence&sortBy=relevancy',
+  },
+  {
+    // Recovered 2026-12-19. The 2026-10-07 sweep fetched all listings, then
+    // stopped at the role-classification step (Claude CLI not logged in),
+    // so nothing was emitted. The numbers below are the ones the run
+    // printed before it stopped (GitHub issue #337). The listings cannot be
+    // fetched again, so percentiles, employers, roles and sectors stay empty.
+    month: '2026-10',
+    capturedAt: '2026-10-07',
+    addedAt: '2026-12-19',
+    totalOpenings: 2208,
+    queryTotals: {
+      LLM: 510,
+      'AI engineer': 410,
+    },
+    salaryDisclosureRate: 0.986,
+    disclosedCount: 2178,
+    salaryMidpointP25: null,
+    salaryMidpointMedian: 7000,
+    salaryMidpointP75: null,
+    topEmployers: [],
+    roleTypes: [],
+    sourceUrl: 'https://www.mycareersfuture.gov.sg/search?search=artificial%20intelligence&sortBy=relevancy',
+    partial: 'Run stopped after the sweep; only totals and the median were recorded.',
   },
   {
     month: '2026-09',
