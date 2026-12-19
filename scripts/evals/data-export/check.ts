@@ -52,7 +52,17 @@ export const LOCALE_KEYS = Object.keys(LOCALE_PREFIX);
  * stops emitting — a renamed file, a `prerender = false`, a page that threw
  * during build — would otherwise shrink the sample silently and still pass.
  */
-export const EXPECTED_DATASETS = ['debates', 'index', 'policies', 'records', 'tracker', 'videos'];
+export const EXPECTED_DATASETS = [
+  'debates',
+  'government-ai',
+  'index',
+  'jobs-index',
+  'policies',
+  'records',
+  'targets',
+  'tracker',
+  'videos',
+];
 
 export interface Violation {
   file: string;

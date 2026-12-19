@@ -1,0 +1,107 @@
+---
+// /targets/ body. One block per stated target: the commitment, the
+// deadline, the newest official progress figure and the records.
+import { t, pickLocalized, type Lang } from '~/i18n';
+import RecordRows from '~/components/record/RecordRows.astro';
+import { govTargets, targetsReviewedAt, type TargetStatus } from '~/data/targets';
+import { resolveRecords } from '~/utils/guides';
+import { toRow } from '~/utils/record';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+type DictKey = Parameters<typeof t>[1];
+const STATUS_KEY: Record<TargetStatus, DictKey> = {
+  open: 'targetStatusOpen',
+  met: 'targetStatusMet',
+  missed: 'targetStatusMissed',
+  'no-deadline': 'targetStatusNoDeadline',
+};
+
+const text = <T extends object>(record: T, field: string) => pickLocalized<string>(record, field, lang) ?? '';
+// Earliest deadline first. A target with no deadline goes last.
+const targets = [...govTargets].sort((a, b) => (a.dueBy ?? '9999').localeCompare(b.dueBy ?? '9999'));
+---
+
+<section class="obs-container pb-10 pt-12 md:pt-16">
+  <h1 class="t-h1">{t(lang, 'targetsTitle')}</h1>
+  <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{t(lang, 'targetsLead')}</p>
+  <p class="mt-4 max-w-2xl text-sm text-muted">
+    {t(lang, 'guideReviewed')}
+    {targetsReviewedAt} · {t(lang, 'targetsLimits')}
+  </p>
+
+  <ul class="mt-10 border-t border-subtle">
+    {
+      targets.map((g) => (
+        <li class="border-b border-subtle">
+          <a
+            class="grid gap-x-6 gap-y-1 py-3 hover:text-primary md:grid-cols-[1fr_6rem_11rem] md:items-baseline"
+            href={`#${g.id}`}
+          >
+            <span class="leading-snug">{text(g, 'title')}</span>
+            <span class="text-sm tabular-nums text-muted md:text-base">
+              {g.dueBy && <span class="md:hidden">{t(lang, 'targetsColDue')} </span>}
+              {g.dueBy ?? <span class="hidden md:inline">–</span>}
+              <span class="md:hidden">
+                {g.dueBy && ' · '}
+                {t(lang, STATUS_KEY[g.status])}
+              </span>
+            </span>
+            <span class:list={['hidden md:block', g.status === 'met' ? 'text-primary' : 'text-muted']}>
+              {t(lang, STATUS_KEY[g.status])}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<section class="obs-container obs-section">
+  {
+    targets.map((g) => (
+      <article class="mb-14 scroll-mt-24" id={g.id}>
+        <h2 class="t-h3">{text(g, 'title')}</h2>
+        <p class="mt-2 text-sm text-muted">
+          {text(g, 'owner')} · {t(lang, 'targetsStated')}
+          {g.statedAt} · {t(lang, STATUS_KEY[g.status])}
+        </p>
+        <p class="mt-4 max-w-2xl leading-relaxed">{text(g, 'commitment')}</p>
+        <dl class="mt-4 max-w-2xl">
+          <dt class="text-sm text-muted">{t(lang, 'targetsColDue')}</dt>
+          <dd class="mt-1 leading-relaxed">
+            {g.dueBy && <span class="tabular-nums">{g.dueBy} · </span>}
+            {text(g, 'dueNote')}
+          </dd>
+          <dt class="mt-4 text-sm text-muted">
+            {t(lang, 'targetsProgress')}
+            {g.progressAt && <span class="tabular-nums"> · {g.progressAt}</span>}
+          </dt>
+          <dd class="mt-1 leading-relaxed">{text(g, 'progress')}</dd>
+        </dl>
+        <div class="mt-6">
+          <h3 class="text-sm text-muted">{t(lang, 'guideRecords')}</h3>
+          <RecordRows rows={resolveRecords(g.records, `targets/${g.id}`).map((e) => toRow(e, lang))} lang={lang} />
+        </div>
+        {g.sources && g.sources.length > 0 && (
+          <div class="mt-6">
+            <h3 class="text-sm text-muted">{t(lang, 'guideOfficialSources')}</h3>
+            <ul class="mt-1">
+              {g.sources.map((src) => (
+                <li class="py-1">
+                  <a class="obs-link" href={src.url} rel="noopener">
+                    {text(src, 'label')} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </article>
+    ))
+  }
+  <p class="max-w-2xl text-sm text-muted">{t(lang, 'guideCorrection')}</p>
+</section>

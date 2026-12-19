@@ -3,13 +3,16 @@
 // One entry per machine-readable export, with its live row count and a
 // one-line English description. Start here: an agent that fetches this
 // first knows every endpoint, how big it is, and what is in it, without
-// downloading megabytes to find out. The formal contract for the same six
-// paths is /openapi.json.
+// downloading megabytes to find out. /openapi.json holds the formal contract
+// for the first six paths.
 
 import { debates } from '~/data/debates';
 import { categories as policyCategories } from '~/data/policies';
 import { dimensions } from '~/data/tracker';
 import { videos } from '~/data/videos';
+import { jobsIndexSnapshots } from '~/data/ai-jobs-index';
+import { govTargets } from '~/data/targets';
+import { govAiUses } from '~/data/gov-ai-uses';
 import { harvestAll } from '~/utils/derived-updates';
 import { datasetUrl, envelope } from '~/utils/data-export';
 
@@ -60,6 +63,27 @@ export const GET = () => {
       count: harvestAll().length,
       description:
         'One row per dated record across every domain, newest first — the machine twin of the site updates feed. Poll this to see what is new.',
+    },
+    {
+      dataset: 'jobs-index',
+      url: datasetUrl('jobs-index.json'),
+      count: jobsIndexSnapshots.length,
+      description:
+        'The AI Jobs Index: one row per monthly snapshot of open AI positions in Singapore, with salary percentiles, top employers, role types and sectors. A missed month has no row.',
+    },
+    {
+      dataset: 'targets',
+      url: datasetUrl('targets.json'),
+      count: govTargets.length,
+      description:
+        'AI targets that the Singapore Government stated in public: the commitment, the deadline, the newest official progress figure, the status and the sources.',
+    },
+    {
+      dataset: 'government-ai',
+      url: datasetUrl('government-ai.json'),
+      count: govAiUses.length,
+      description:
+        'Government AI uses that Ministers described in Parliament: what the system does, what was said about human review, what was not disclosed. Not an official register.',
     },
     {
       dataset: 'debates-csv',

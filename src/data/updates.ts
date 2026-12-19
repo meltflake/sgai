@@ -98,6 +98,23 @@ export const MANUAL_UPDATES: Update[] = [
   {
     date: '2026-12-19',
     type: 'site',
+    title: '新增“政府的 AI 目标”：10 个目标的期限和最新进度',
+    titleEn: 'New page: Government AI targets, with deadlines and the newest progress',
+    summary:
+      '政府公开说过的数字和日期，例如 15,000 名 AI 从业者、10,000 家企业、20 万人免费使用 AI 工具。每一条写明原话、期限和最新的官方进度，供以后每年核对。招聘指数、目标和政府 AI 用途都可以下载。',
+    summaryEn:
+      'Numbers and dates that the Government stated in public, such as 15,000 AI practitioners, 10,000 enterprises and free AI tools for 200,000 people. Each row keeps the words, the deadline and the newest official progress figure, for a check each year. The jobs index, the targets and the government AI uses are now available as downloads.',
+    links: [
+      {
+        href: '/targets/',
+        label: '政府的 AI 目标',
+        labelEn: 'Government AI targets',
+      },
+    ],
+  },
+  {
+    date: '2026-12-19',
+    type: 'site',
     title: '新增“政府在哪里用 AI”：15 项用途，全部出自国会答复',
     titleEn: 'New page: where the Government uses AI, 15 uses from parliamentary answers',
     summary:

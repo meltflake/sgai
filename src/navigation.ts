@@ -42,6 +42,7 @@ export function getFooterData(lang: Lang) {
         links: [
           { text: t(lang, 'guidesTitle'), href: lh('/guides/', lang) },
           { text: t(lang, 'govAiTitle'), href: lh('/government-ai/', lang) },
+          { text: t(lang, 'targetsTitle'), href: lh('/targets/', lang) },
           { text: t(lang, 'navPeople'), href: lh('/voices/', lang) },
           { text: t(lang, 'navLaw'), href: lh('/legal-ai/', lang) },
           { text: t(lang, 'navProgrammes'), href: lh('/levers/', lang) },

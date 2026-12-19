@@ -519,11 +519,16 @@ const residents: Guide = {
           question: '怎样分辨真的政府来电和深度伪造的诈骗？',
           questionEn: 'How do I tell a real government call from a deepfake scam?',
           answer:
-            '内政部长在 2026 年 8 月 5 日说：政府人员不会在电话里要你转账、要你的银行登录资料，也不会要你从非官方应用商店安装应用。有疑问可以拨 ScamShield 热线 1799。政府将给所有打给公众的电话使用同一个号码前缀，警方先试行。银行对高风险交易延迟 12 小时或更久。2026 年上半年，冒充类诈骗的损失下降 30%，案件下降 10%。',
+            '内政部长在 2026 年 8 月 5 日说：政府人员不会在电话里要你转账、要你的银行登录资料，也不会要你从非官方应用商店安装应用。有疑问可以拨 ScamShield 热线 1799。2026 年 11 月 2 日起，警方打出的电话统一显示 6000 0999，其他政府机构会陆续跟进。银行对高风险交易延迟 12 小时或更久。2026 年上半年，冒充类诈骗的损失下降 30%，案件下降 10%。',
           answerEn:
-            'The Home Affairs Minister said on 5 August 2026 that officials never ask you by phone to transfer money, to give bank login details, or to install an app from an unofficial store. In doubt, call the ScamShield Helpline at 1799. The Government will use one number prefix for all its calls to the public, and the Police run the pilot. Banks delay higher-risk transactions by 12 hours or more. In the first half of 2026, losses from impersonation scams fell 30% and cases fell 10%.',
+            'The Home Affairs Minister said on 5 August 2026 that officials never ask you by phone to transfer money, to give bank login details, or to install an app from an unofficial store. In doubt, call the ScamShield Helpline at 1799. From 2 November 2026, outgoing Police calls show the caller ID 6000 0999; other agencies follow later. Banks delay higher-risk transactions by 12 hours or more. In the first half of 2026, losses from impersonation scams fell 30% and cases fell 10%.',
           records: ['debate:written-answer-na-24281', 'debate:oral-answer-4194', 'law:online-criminal-harms-act-ocha'],
           sources: [
+            {
+              label: 'ScamShield：警方统一来电号码 6000 0999',
+              labelEn: 'ScamShield: the Police single caller ID 6000 0999',
+              url: 'https://www.scamshield.gov.sg/scid/',
+            },
             {
               label: 'ScamShield：查证与举报',
               labelEn: 'ScamShield: check and report',

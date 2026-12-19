@@ -1,0 +1,16 @@
+---
+// /targets/ (en) — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import TargetsPage from '~/components/targets/TargetsPage.astro';
+import { t } from '~/i18n';
+
+const lang = 'en' as const;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'targetsTitle'), description: t(lang, 'targetsDesc') }}
+  breadcrumbs={[{ label: t(lang, 'targetsTitle') }]}
+  lang={lang}
+>
+  <TargetsPage lang={lang} />
+</Layout>
