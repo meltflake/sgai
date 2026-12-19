@@ -179,13 +179,16 @@ export const jobsIndexSnapshots: JobsIndexSnapshot[] = [
     // Recovered 2026-12-19. The 2026-10-07 sweep fetched all listings, then
     // stopped at the role-classification step (Claude CLI not logged in),
     // so nothing was emitted. The numbers below are the ones the run
-    // printed before it stopped (GitHub issue #337). The listings cannot be
+    // printed before it stopped (GitHub issue #337; the per-query totals
+    // come from the Mac's cron.log of that day). The listings cannot be
     // fetched again, so percentiles, employers, roles and sectors stay empty.
     month: '2026-10',
     capturedAt: '2026-10-07',
     addedAt: '2026-12-19',
     totalOpenings: 2208,
     queryTotals: {
+      'artificial intelligence': 1099,
+      'machine learning': 1388,
       LLM: 510,
       'AI engineer': 410,
     },
