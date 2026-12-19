@@ -98,6 +98,23 @@ export const MANUAL_UPDATES: Update[] = [
   {
     date: '2026-12-19',
     type: 'site',
+    title: '新增“政府在哪里用 AI”：15 项用途，全部出自国会答复',
+    titleEn: 'New page: where the Government uses AI, 15 uses from parliamentary answers',
+    summary:
+      '新加坡没有公开的政府 AI 系统清单。这一页收录部长在国会说过的 15 项用途：系统做什么，有没有人复核，哪些问题没有得到回答。',
+    summaryEn:
+      'Singapore publishes no register of government AI systems. This page lists 15 uses that Ministers described in Parliament: what each system does, whether a person checks it, and which questions got no answer.',
+    links: [
+      {
+        href: '/government-ai/',
+        label: '政府在哪里用 AI',
+        labelEn: 'Where the Government uses AI',
+      },
+    ],
+  },
+  {
+    date: '2026-12-19',
+    type: 'site',
     title: '新增“按问题读”：创业者和居民各一页',
     titleEn: 'New reader guides: one page for founders, one for residents',
     summary:

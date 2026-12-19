@@ -565,6 +565,13 @@ const residents: Guide = {
           answerEn:
             'The record holds three examples. Bus lane offences: in the trial the AI system detected 415 cases correctly, about 90%, with 257 false positives; an officer reviews each case before enforcement, and officers assess appeals (6 October 2026). The SAFER unit for child protection: the current risk algorithm uses no AI (7 October 2026). AI clinical notes in public healthcare: the professional must read the AI notes before they enter the record (4 August 2026).',
           records: ['debate:written-answer-25086', 'debate:written-answer-25134', 'debate:written-answer-na-23974'],
+          more: [
+            {
+              label: '政府在哪里用 AI',
+              labelEn: 'Where the Government uses AI',
+              href: '/government-ai/',
+            },
+          ],
         },
         {
           id: 'health-data',

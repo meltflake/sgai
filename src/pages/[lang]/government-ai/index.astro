@@ -1,0 +1,20 @@
+---
+// /<lang>/government-ai/ — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import GovAiPage from '~/components/gov-ai/GovAiPage.astro';
+import { NON_DEFAULT_ROUTE_LOCALES, t, type Lang } from '~/i18n';
+
+export function getStaticPaths() {
+  return NON_DEFAULT_ROUTE_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'govAiTitle'), description: t(lang, 'govAiDesc') }}
+  breadcrumbs={[{ label: t(lang, 'govAiTitle') }]}
+  lang={lang}
+>
+  <GovAiPage lang={lang} />
+</Layout>
