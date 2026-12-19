@@ -3,7 +3,7 @@
 // The record: every dated item on the site, sorted into four layers.
 //
 //   said      what the government says   Parliament records, ministerial speeches
-//   done      what the government does   policies, bills, consultations
+//   done      what the government does   policies, laws, bills, consultations
 //   result    what changes               indicator snapshots
 //   judgment  what the site concludes    essays
 //
@@ -15,13 +15,14 @@ import { mddiSpeeches } from '~/data/voices';
 import { speechId } from '~/data/speech-transcripts';
 import { categories as policyCategories } from '~/data/policies';
 import { bills, consultations } from '~/data/reg-lookahead';
+import { legalItemPages } from '~/utils/entity-pages';
 import { jobsIndexSnapshots } from '~/data/ai-jobs-index';
 import { timelineEvents, type TimelineEvent } from '~/data/timeline';
 import { harvestPosts } from '~/utils/derived-updates';
 import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
 
 export type RecordLayer = 'said' | 'done' | 'result' | 'judgment';
-export type RecordKind = 'debate' | 'speech' | 'policy' | 'bill' | 'consultation' | 'data' | 'essay';
+export type RecordKind = 'debate' | 'speech' | 'policy' | 'law' | 'bill' | 'consultation' | 'data' | 'essay';
 
 type DictKey = Parameters<typeof t>[1];
 
@@ -45,6 +46,7 @@ export const KIND_LABEL_KEY: Record<RecordKind, DictKey> = {
   debate: 'kindDebate',
   speech: 'kindSpeech',
   policy: 'kindPolicy',
+  law: 'kindLaw',
   bill: 'kindBill',
   consultation: 'kindConsultation',
   data: 'kindData',
@@ -97,6 +99,13 @@ function build(): RecordEntry[] {
       if (!p.id) continue;
       out.push(entry('done', 'policy', p.id, p.date, p.title, p.titleEn, `/policies/${p.id}/`));
     }
+  }
+
+  // Statutes that have no policy record. The legal page holds the text.
+  for (const l of legalItemPages) {
+    const { item } = l;
+    if (!item.recordDate) continue;
+    out.push(entry('done', 'law', l.slug, item.recordDate, item.title, item.titleEn, `/legal-ai/${l.slug}/`));
   }
 
   for (const b of bills) {

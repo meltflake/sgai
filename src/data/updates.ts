@@ -96,6 +96,23 @@ const MANUAL_TYPES = new Set<UpdateType>(['site', 'fix', 'longform']);
 // sort regardless. Add new entries at the top.
 export const MANUAL_UPDATES: Update[] = [
   {
+    date: '2026-12-19',
+    type: 'site',
+    title: '新增“按问题读”：创业者和居民各一页',
+    titleEn: 'New reader guides: one page for founders, one for residents',
+    summary:
+      '两页入口按读者的问题整理记录：在新加坡做 AI 公司的 14 个问题，AI 与日常生活的 12 个问题。每个回答连到国会记录、政策原文或官方页面。已通过的 AI 相关法律也进入年份页的“做”一层。',
+    summaryEn:
+      'Two pages order the record by the questions readers ask: 14 questions on building an AI company in Singapore, and 12 on AI and daily life. Each answer links to the Parliament record, the policy text or the official page. Enacted AI-related laws now show in the "Done" layer of the year pages.',
+    links: [
+      {
+        href: '/guides/',
+        label: '按问题读',
+        labelEn: 'Reader guides',
+      },
+    ],
+  },
+  {
     date: '2026-12-18',
     type: 'site',
     title: '网站重构：改为一份新加坡 AI 的长期记录',

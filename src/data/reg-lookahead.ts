@@ -74,6 +74,8 @@ export interface BillItem {
   secondReadingAt?: string;
   passedAt?: string;
   assentedAt?: string;
+  /** The date the Act came into operation, when the Act page states one. */
+  commencedAt?: string;
   stageHistory: Array<{ stage: BillStage; observedAt: string }>;
   /** core = directly regulates AI/data/digital infrastructure (DIB
    *  class); adjacent = materially affects the AI ecosystem. */
@@ -114,18 +116,12 @@ export const consultations: ConsultationItem[] = [
   {
     id: 'public-consultation-on-the-proposed-advisory-guidelines-on-use-of-personal-data-in-generat',
     agency: 'PDPC',
-    title: 'PDPC',
-    titleEn: 'PDPC',
-    titleJa: 'PDPC',
-    titleKo: 'PDPC',
+    title: '《生成式 AI 使用个人数据拟议咨询指南》公众咨询',
+    titleEn: 'Public Consultation on the Proposed Advisory Guidelines on Use of Personal Data in Generative AI',
     summary:
-      '个人数据保护委员会正在就拟议咨询指南进行公众咨询，该指南将规管个人数据在生成式人工智能应用中的使用。摘录中未提供日期或详细摘要。',
+      '个人数据保护委员会（PDPC）就《生成式 AI 使用个人数据咨询指南》的拟议稿征询公众意见。PDPC 在 2026 年 7 月 20 日发布了正式指南。指南说明：机构用个人数据开发或改进生成式 AI 模型时，《个人数据保护法》的同意和告知义务如何适用。',
     summaryEn:
-      'The PDPC is conducting a public consultation on proposed advisory guidelines governing the use of personal data in generative AI applications. No dates or detailed summary are provided in the excerpt.',
-    summaryJa:
-      'PDPCは、生成型AIアプリケーションにおける個人データの利用を規定する提案型アドバイザリー・ガイドラインに関する公開協議を実施しています。この抜粋では日付や詳細な概要は提供されていません。',
-    summaryKo:
-      'PDPC는 생성형 AI 애플리케이션에서 개인 데이터의 사용을 규율하는 자문 지침 제안에 관한 공개 협의를 진행하고 있습니다. 발췌문에는 구체적인 날짜나 상세한 요약이 제공되지 않습니다.',
+      'The PDPC consulted the public on its proposed Advisory Guidelines on Use of Personal Data in Generative AI. It issued the final guidelines on 20 July 2026. They explain how the consent and notification duties of the PDPA apply when an organisation uses personal data to develop or improve a generative AI model.',
     status: 'response-published',
     statusHistory: [{ status: 'response-published', observedAt: '2026-08-03' }],
     sourceUrl:
@@ -145,21 +141,23 @@ export const bills: BillItem[] = [
     titleJa: 'デジタルインフラ法案',
     titleKo: '디지털 인프라 법안',
     summary:
-      '《数字基础设施法案》（Bill 20/2026）于 2026 年 9 月 8 日在国会一读。法案设立两套许可制度：一是主要数据中心与云服务商的安全与韧性许可，二是数据中心运营的环保可持续许可，具体要求由后续法规规定。',
+      '《数字基础设施法案》（Bill 20/2026）于 2026 年 9 月 8 日在国会一读，10 月 7 日通过，10 月 29 日获总统批准，成为《2026 年数字基础设施法》（2026 年第 25 号法）。该法设立两套许可制度：一是主要数据中心与云服务商的安全与韧性许可，二是数据中心运营的环保可持续许可，具体要求由后续法规规定。生效日期由部长另行公布。',
     summaryEn:
-      'The Digital Infrastructure Bill (Bill 20/2026) had its first reading in Parliament on 8 September 2026. It establishes two licensing regimes: security and resilience for major data centres and cloud service providers, and environmental sustainability for data-centre operations, with detailed requirements to follow in subsidiary instruments.',
+      'The Digital Infrastructure Bill (Bill 20/2026) had its first reading in Parliament on 8 September 2026. Parliament passed it on 7 October and the President assented on 29 October. It is now the Digital Infrastructure Act 2026 (No. 25 of 2026). It establishes two licensing regimes: security and resilience for major data centres and cloud service providers, and environmental sustainability for data-centre operations, with detailed requirements to follow in subsidiary instruments. The Act comes into operation on a date that the Minister appoints.',
     summaryJa:
       'デジタルインフラ法案（Bill 20/2026）は 2026 年 9 月 8 日に国会で第一読会を経た。主要データセンターとクラウドサービス事業者の安全性・レジリエンス、およびデータセンター運営の環境持続可能性という 2 つのライセンス制度を設け、具体的な要件は下位法令で定める。',
     summaryKo:
       '디지털 인프라 법안(Bill 20/2026)은 2026년 9월 8일 국회에서 1독회를 거쳤다. 주요 데이터센터·클라우드 서비스 제공자의 보안·회복력, 그리고 데이터센터 운영의 환경 지속가능성이라는 두 가지 라이선스 제도를 신설하며, 세부 요건은 하위 법령으로 정한다.',
-    stage: 'passed',
+    stage: 'assented',
     introducedAt: '2026-09-08',
+    assentedAt: '2026-10-29',
     stageHistory: [
       { stage: 'introduced', observedAt: '2026-09-14' },
       { stage: 'passed', observedAt: '2026-10-16' },
+      { stage: 'assented', observedAt: '2026-12-19' },
     ],
     aiRelevance: 'core',
-    sourceUrl: 'https://www.parliament.gov.sg/parliamentary-business/bills-introduced',
+    sourceUrl: 'https://sso.agc.gov.sg/Acts-Supp/25-2026/Published',
     addedAt: '2026-09-14',
   },
   {
@@ -170,20 +168,21 @@ export const bills: BillItem[] = [
     titleJa: 'IMDA（修正）法案',
     titleKo: 'Info-communications Media Development Authority (개정) 법안',
     summary:
-      '在没有当前议会资料来源的情况下，无法验证《2026年第9号法案》的具体条款。IMDA修正法案通常涉及信息通信部门的监管更新，可能包括数字平台治理、数据保护或内容规制框架。',
+      '修订《2016 年资讯通信媒体发展局法》：加强媒体业公平市场行为和有效竞争的条款，减轻媒体业的监管负担，增加 IMDA 的权力，并相应修订《1999 年电信法》。法案全文没有提到人工智能。国会在 2026 年 5 月 7 日通过，总统在 5 月 25 日批准，10 月 2 日生效。',
     summaryEn:
-      'Unable to verify specific provisions of Bill 9/2026 without current parliamentary sources. IMDA Amendment Bills typically address regulatory updates to the info-communications sector, potentially including digital platform governance, data protection, or content regulation frameworks.',
-    summaryJa:
-      '現在の議会資料がない中では、2026年第9号法案の具体的な条項を検証することはできません。IMDA改正法案は、一般的に情報通信セクターの規制更新に対応し、デジタルプラットフォーム・ガバナンス、データ保護、またはコンテンツ規制枠組みが含まれる可能性があります。',
-    summaryKo:
-      '현재 의회 자료 없이는 Bill 9/2026의 구체적 조항을 확인할 수 없습니다. IMDA 개정안은 일반적으로 정보통신 부문의 규제 업데이트를 다루며, 디지털 플랫폼 거버넌스, 데이터 보호 또는 콘텐츠 규제 체계를 포함할 수 있습니다.',
-    stage: 'passed',
+      'Amends the Info-communications Media Development Authority Act 2016. It strengthens the provisions on fair market conduct and competition in the media industry, reduces the regulatory burden on that industry, gives IMDA additional powers, and amends the Telecommunications Act 1999 to match. The text does not mention artificial intelligence. Parliament passed it on 7 May 2026, the President assented on 25 May, and it came into operation on 2 October 2026.',
+    stage: 'assented',
     introducedAt: '2026-04-07',
     secondReadingAt: '2026-05-06',
     passedAt: '2026-05-07',
-    stageHistory: [{ stage: 'passed', observedAt: '2026-08-03' }],
+    assentedAt: '2026-05-25',
+    commencedAt: '2026-10-02',
+    stageHistory: [
+      { stage: 'passed', observedAt: '2026-08-03' },
+      { stage: 'assented', observedAt: '2026-12-19' },
+    ],
     aiRelevance: 'adjacent',
-    sourceUrl: 'https://www.parliament.gov.sg/parliamentary-business/bills-introduced',
+    sourceUrl: 'https://sso.agc.gov.sg/Acts-Supp/13-2026/Published',
     addedAt: '2026-08-03',
   },
 ];

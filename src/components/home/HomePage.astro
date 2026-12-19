@@ -3,7 +3,7 @@
 // and `src/pages/[lang]/index.astro`; the page files supply metadata and
 // JSON-LD only.
 //
-// Order: what the site is → the latest records → the four layers → topics
+// Order: what the site is → the latest records → the four layers → guides → topics
 // → years → data → essays. Each block is one plain list. No cards, no
 // sidebar.
 
@@ -13,6 +13,7 @@ import { debates } from '~/data/debates';
 import { mddiSpeeches } from '~/data/voices';
 import { categories as policyCategories } from '~/data/policies';
 import { topics } from '~/data/topics';
+import { guides } from '~/data/guides';
 import { latestJobsSnapshot } from '~/data/ai-jobs-index';
 import { SITE_UPDATED } from '~/version';
 import { entriesByTopic, TOPIC_KIND_LAYER } from '~/utils/topic-graph';
@@ -112,6 +113,25 @@ const jobs = latestJobsSnapshot();
       ))
     }
   </div>
+</section>
+
+<section class="obs-container obs-section">
+  <h2 class="t-h3">{t(lang, 'obsGuidesTitle')}</h2>
+  <p class="mb-6 mt-2 text-muted">{t(lang, 'obsGuidesDesc')}</p>
+  <ul class="grid gap-x-10 sm:grid-cols-2">
+    {
+      guides.map((g) => (
+        <li class="border-b border-subtle">
+          <a class="group block py-4" href={localizedHref(`/guides/${g.id}/`, lang)}>
+            <span class="font-serif text-lg font-semibold group-hover:text-primary">
+              {pickLocalized(g, 'title', lang)}
+            </span>
+            <span class="mt-1 block text-sm text-muted">{pickLocalized(g, 'summary', lang)}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
 </section>
 
 <section class="obs-container obs-section">
