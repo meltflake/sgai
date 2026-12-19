@@ -134,6 +134,20 @@ for label in com.sgai.auto-update com.sgai.doctor; do
     print_fail "LaunchAgent $label not loaded — run: ~/.venvs/sgai/bin/python scripts/auto_update.py --install-cron"
   fi
 done
+# A loaded agent can still fail to start: on 2026-12-19 macOS refused to
+# spawn the venv python after a Homebrew upgrade (OS_REASON_CODESIGNING),
+# and nothing reported it. Read the last spawn result and the log age.
+agent_state="$(launchctl print "gui/$(id -u)/com.sgai.auto-update" 2>/dev/null)"
+if printf '%s' "$agent_state" | grep -qE "spawn failed|OS_REASON"; then
+  reason="$(printf '%s' "$agent_state" | grep -E "last exit reason|state = " | head -2 | tr -s ' ' | tr '\n' ';')"
+  print_fail "com.sgai.auto-update failed to start ($reason) — rebuild the venv and run --install-cron, see scripts/SETUP.md"
+fi
+last_log="$(ls -t scripts/logs/auto_update_*.log 2>/dev/null | head -1)"
+if [ -n "$last_log" ] && [ -n "$(find "$last_log" -mmin +2880 2>/dev/null)" ]; then
+  print_fail "no pipeline run for over 2 days (last log: $(basename "$last_log")) — check launchctl print gui/$(id -u)/com.sgai.auto-update"
+elif [ -n "$last_log" ]; then
+  print_ok "last pipeline run log: $(basename "$last_log")"
+fi
 if crontab -l 2>/dev/null | grep -q "auto_update.py"; then
   print_warn "legacy sgai crontab line still present — --install-cron removes it"
 fi

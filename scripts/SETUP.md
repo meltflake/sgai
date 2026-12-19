@@ -141,6 +141,16 @@ cp scripts/auto_update_config.example.py scripts/auto_update_config.py
 
 ## 6. 调度（launchd；下面的 crontab 写法已废弃，仅作历史参考）
 
+> **定时任务装好了也可能启动失败**。2026-12-19 Homebrew 升级 Python 后，macOS 拒绝启动 venv 里的 Python（`launchctl print gui/$(id -u)/com.sgai.auto-update` 显示 `spawn failed`、`OS_REASON_CODESIGNING`），当天没有运行日志。`doctor.sh` 现在检查这一项，也检查最近一次运行日志是否超过两天。修法：重建 venv 后重装调度，再手动补跑一次确认：
+>
+> ```bash
+> rm -rf ~/.venvs/sgai && python3 -m venv ~/.venvs/sgai && ~/.venvs/sgai/bin/pip install -r scripts/requirements.txt
+> ~/.venvs/sgai/bin/python scripts/auto_update.py --install-cron
+> launchctl kickstart gui/$(id -u)/com.sgai.auto-update
+> ```
+>
+> 每次运行前，`auto_update.py` 会先拉取 origin/main 并快进本地 main（只在 main 上、没有未提交改动时）。
+
 ```bash
 crontab -e
 ```
