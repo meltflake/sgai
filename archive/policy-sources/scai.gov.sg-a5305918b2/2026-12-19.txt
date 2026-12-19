@@ -1,0 +1,20 @@
+Source: https://www.scai.gov.sg/2025/scai2025-report
+Fetched: 2026-12-19
+Policies: singapore-consensus-on-global-ai-safety-research-priorities
+Raw sha256: b889d6e0dfb04f79600558c443f3ddadcfb0b472b8224d4570a33f2e2ed17d06
+
+- Home
+- 2025
+- The Singapore Consensus on Global AI Safety Research Priorities
+The Singapore Consensus on Global AI Safety Research Priorities
+Building a trusted AI ecosystem: Explore the conclusions drawn from the International Scientific Exchange on AI Safety at SCAI 2025.
+Last updated on 10 September 2026
+The Singapore Consensus on Global AI Safety Research Priorities
+As AI capabilities rapidly evolve, there is vigorous global debate over how to keep AI safe, reliable and beneficial. To fully understand the extent of the risks and how to tackle these risks, there needs to be technical AI safety research areas that are broadly agreed to be valuable, and prioritised to enable more effective R&D efforts to drive safety and evaluation mechanisms to achieve a trusted ecosystem for AI use.
+A key goal of the 2025 Singapore Conference on AI (SCAI): International Scientific Exchange on AI Safety is identifying and prioritising such research areas. Bringing together the global research community and building on the International AI Safety Report chaired by Yoshua Bengio, SCAI 2025’s outcome document – the Singapore Consensus on Global AI Safety Research Priorities – aims to demonstrate substantial consensus around identified important technical AI safety research domains. It will also serve as a foundation document to facilitate global, meaningful conversations amongst AI policymakers, scientists, the broader industry and public, improve understanding of risk management, and spur international research collaboration.
+The Singapore Consensus is a living document and continues to welcome views from the global research community.
+Click here to download a PDF copy of The Singapore Consensus on Global AI Safety Research Priorities (2.7 MB). ↗ (opens in new tab)
+Explore the interactive version of the report
+Click on the link below to take a closer look at the report in an interactive format.
+View interactive report (opens in new tab)
+Back to top

@@ -14,7 +14,7 @@
 //      topics from the closed set, notable quote must be a verbatim span,
 //      speakers must appear in the text)
 //   3. whyItMatters in four languages (lib/why-it-matters-batch)
-//   4. zh fields → ja / ko; transcript paragraphs en → zh / ja / ko
+//   4. transcript paragraphs en → zh (the ja and ko editions retired 2026-12)
 //   Each finished record is cached to scripts/hansard/data/ingest/<id>.json,
 //   so a crash or a rerun never repeats paid work.
 // Then all records are inserted at the top of debates.ts / debate-transcripts.ts
@@ -156,12 +156,6 @@ Return JSON with these keys. zh fields are Simplified Chinese, with one space be
 }`;
 }
 
-const HEADLINE = (lang: string) =>
-  `You translate parliamentary question titles from Simplified Chinese into ${lang} for a policy-analysis website. ` +
-  'Write each as a noun-phrase title, not a sentence: no sentence-final punctuation, no polite verb endings. ' +
-  'Keep acronyms and names as written. Return only JSON: {"paragraphs":["..."]} with the same number of items as the input. ' +
-  'Never use ASCII straight quotes inside the text.';
-
 interface Cached {
   id: string;
   title: string;
@@ -171,26 +165,7 @@ interface Cached {
   paragraphsEn: string[];
   draft: Draft;
   why: { whyItMatters: string; whyItMattersEn: string; whyItMattersJa: string; whyItMattersKo: string };
-  ja: Record<string, string | string[] | null>;
-  ko: Record<string, string | string[] | null>;
   paragraphs: string[];
-  paragraphsJa: string[];
-  paragraphsKo: string[];
-}
-
-async function translateFields(d: Draft, direction: 'zh→ja' | 'zh→ko'): Promise<Record<string, string | string[] | null>> {
-  const lang = direction === 'zh→ja' ? 'Japanese' : 'Korean';
-  const [title] = await translateBatch([d.title], { direction, systemPrompt: HEADLINE(lang) });
-  const scalars = ['summary', 'governmentStance', 'oppositionStance', 'policySignal', 'notableQuote'] as const;
-  const present = scalars.filter((k) => d[k]);
-  const flat = [...present.map((k) => d[k] as string), ...d.keyPoints];
-  const out = await translateBatch(flat, { direction });
-  if (out.length !== flat.length || out.some((x) => !x || !x.trim())) throw new Error(`${direction} returned ${out.length}/${flat.length}`);
-  const res: Record<string, string | string[] | null> = { title: title.trim().replace(/[。.]$/, '') };
-  for (const k of scalars) res[k] = null;
-  present.forEach((k, i) => (res[k] = out[i]));
-  res.keyPoints = out.slice(present.length);
-  return res;
 }
 
 async function buildOne(id: string): Promise<Cached> {
@@ -225,22 +200,13 @@ async function buildOne(id: string): Promise<Cached> {
   const why = whyMap.get(id);
   if (!why) throw new Error(`${id}: whyItMatters drafting failed`);
 
-  const [ja, ko] = [await translateFields(draft, 'zh→ja'), await translateFields(draft, 'zh→ko')];
-  const [paragraphs, paragraphsJa, paragraphsKo] = [
-    await translateBatch(paragraphsEn, { direction: 'en→zh' }),
-    await translateBatch(paragraphsEn, { direction: 'en→ja' }),
-    await translateBatch(paragraphsEn, { direction: 'en→ko' }),
-  ];
-  for (const [name, arr] of [
-    ['zh', paragraphs],
-    ['ja', paragraphsJa],
-    ['ko', paragraphsKo],
-  ] as const) {
-    if (arr.length !== paragraphsEn.length || arr.some((p) => !p.trim())) throw new Error(`${id}: transcript ${name} misaligned`);
+  const paragraphs = await translateBatch(paragraphsEn, { direction: 'en→zh' });
+  if (paragraphs.length !== paragraphsEn.length || paragraphs.some((p) => !p.trim())) {
+    throw new Error(`${id}: transcript zh misaligned`);
   }
 
   const type = TYPE_BY_PREFIX.find(([re]) => re.test(id))?.[1] ?? topic.reportType ?? 'Written Answers to Questions';
-  const cached: Cached = { id, title: draft.title, titleEn: topic.title, date, type, paragraphsEn, draft, why, ja, ko, paragraphs, paragraphsJa, paragraphsKo };
+  const cached: Cached = { id, title: draft.title, titleEn: topic.title, date, type, paragraphsEn, draft, why, paragraphs };
   mkdirSync(CACHE_DIR, { recursive: true });
   writeFileSync(file, JSON.stringify(cached, null, 2) + '\n');
   return cached;
@@ -275,8 +241,6 @@ export function renderDebate(c: Cached, today: string): string {
     ['id', c.id],
     ['titleEn', c.titleEn],
     ['title', d.title],
-    ['titleJa', c.ja.title],
-    ['titleKo', c.ko.title],
     ['date', c.date],
     ['parliament', '15'],
     ['type', c.type],
@@ -290,33 +254,19 @@ export function renderDebate(c: Cached, today: string): string {
     ['topics', d.topics],
     ['summary', d.summary],
     ['summaryEn', d.summaryEn],
-    ['summaryJa', c.ja.summary],
-    ['summaryKo', c.ko.summary],
     ['whyItMatters', c.why.whyItMatters],
     ['whyItMattersEn', c.why.whyItMattersEn],
-    ['whyItMattersJa', c.why.whyItMattersJa],
-    ['whyItMattersKo', c.why.whyItMattersKo],
     ['keyPoints', d.keyPoints],
     ['keyPointsEn', d.keyPointsEn],
-    ['keyPointsJa', c.ja.keyPoints],
-    ['keyPointsKo', c.ko.keyPoints],
     ['governmentStance', d.governmentStance],
     ['governmentStanceEn', d.governmentStanceEn],
-    ['governmentStanceJa', c.ja.governmentStance],
-    ['governmentStanceKo', c.ko.governmentStance],
     ['oppositionStance', d.oppositionStance],
     ['oppositionStanceEn', d.oppositionStanceEn],
-    ['oppositionStanceJa', c.ja.oppositionStance],
-    ['oppositionStanceKo', c.ko.oppositionStance],
     ['controversyLevel', d.controversyLevel],
     ['policySignal', d.policySignal],
     ['policySignalEn', d.policySignalEn],
-    ['policySignalJa', c.ja.policySignal],
-    ['policySignalKo', c.ko.policySignal],
     ['notableQuote', d.notableQuote],
     ['notableQuoteEn', d.notableQuoteEn],
-    ['notableQuoteJa', c.ja.notableQuote],
-    ['notableQuoteKo', c.ko.notableQuote],
     ['transcriptEn', d.transcriptEn],
     ['sourceUrl', sprsUrl(c.id)],
     ['addedAt', today],
@@ -336,8 +286,6 @@ export function renderTranscript(c: Cached, today: string): string {
       ['source', 'sprs-hansard'],
       ['paragraphs', c.paragraphs],
       ['paragraphsEn', c.paragraphsEn],
-      ['paragraphsJa', c.paragraphsJa],
-      ['paragraphsKo', c.paragraphsKo],
     ]
       .map(([k, v]) => `    ${k}: ${lit(v)},`)
       .join('\n') +

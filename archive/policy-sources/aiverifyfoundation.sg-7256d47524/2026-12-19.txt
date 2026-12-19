@@ -1,0 +1,98 @@
+Source: https://aiverifyfoundation.sg/
+Fetched: 2026-12-19
+Policies: ai-verify
+Raw sha256: e049c1d8f97caebd7bdeca9b7b38b5a1228bde3aebf3c68f7fa95f53b258b45e
+
+Global AI
+Assurance Sandbox
+Testing GenAI applications in the real world
+Express Interest
+AI Tester Accreditation
+Programme
+For 3rd party testing service providers
+Read More
+Global AI Assurance Sandbox
+Case Studies
+Read More
+Global AI
+Assurance Sandbox
+Testing GenAI in the real world – Express Interest today!
+Read More
+Project Moonshot: Now integrated with Starter Kit
+⁠Evaluating Large Language Model Just Got Closer than You Think
+Learn More
+AI Verify Toolkit
+Faster and more seamless than before
+Learn More
+Starter Kit for Safety Testing of LLM-Based Application
+Read More
+AI Verify Testing Framework
+Paving the way for Trusted and Reliable AI systems
+Read More
+Building Reliable and Trustworthy AI
+A global open-source community that convenes AI owners, solution providers, users, and policymakers, to build trustworthy AI.
+About AIVF
+Premier Members Powering Trustworthy AI
+Meet All Our Members
+What Our New Members Say
+Capital for impact moves at the speed of trust, so testing the AI that AVPN uses to connect funders with impact organisations across Asia is how we show it is safe, reliable and worthy of that trust. Joining AI Verify Foundation lets us help advance trustworthy AI in the social sector, so charities and funders can adopt it with confidence.
+AVPN
+PRVW works with regulated clients, including financial institutions, where AI has to be shown to be safe before it is trusted. Through AI Verify Foundation, we can have the safeguards on our AI coding agents tested independently, and share what we learn so others can deploy agentic AI with confidence.
+PRVW
+As AI becomes increasingly embedded in business and operational workflows, responsible adoption requires more than principles and guidelines. It requires practical testing and evidence that systems are safe, reliable and appropriately governed. Joining AI Verify Foundation gives BHP the opportunity to learn from and contribute to an international community advancing practical approaches to AI testing and ‘machine-speed’ continuous assurance, while bringing the perspective of a global, asset-intensive and safety-critical organisation.
+BHP
+As a leading employment background screening and MOM qualification verification firm, eeCheck is committed to high standards of compliance and governance. As we develop agentic AI initiatives, we recognise the importance of identifying and mitigating associated risks for our clients. By working closely with the AI Verify Foundation, we aim to strengthen our AI governance and align our practices with recognised industry standards. Maintaining high standards has always been central to our approach and continued success.
+eeCheck
+As we bring AI into everyday ERP and HR work for SMEs, our customers need to know that it is accurate, secure and always under human control. Joining AI Verify Foundation helps us build to that standard and share what we learn from running AI in production.
+MUST Technology Pte. Ltd.
+As AI agents begin to act and transact on people’s behalf, trust can’t be assumed; it has to be tested, verified and proven. Joining the AI Verify Foundation lets Affinidi help shape open, interoperable testing standards so responsible AI can be deployed with confidence across borders and industries.
+Affinidi
+Initiatives and Tools that Benefit You
+We empower our community with frameworks, tools, and best practices in AI governance and testing.
+01
+Initiatives
+Global AI Assurance Sandbox brings AI deployers and technical testing firms together to test GenAI apps
+02
+Testing Tools
+AI Verify Testing Framework and  technical tools enable companies  to be more transparent about  their AI solutions
+03
+Guidelines
+A repository of AI governance best practices for reference and implementation
+Latest Happenings
+Events
+Connect and join conversations  shaping the future of trustworthy AI
+View All Events
+18
+May
+past
+event
+- 3:00pm to 5:00pm
+- Webinar
+Recap of AI Assurance Exchange @ ISE and ATxSummit 2026
+Read More
+RSVP Now
+Publications
+Explore insights and real-world  use cases from the community.
+View All Publications
+AIVF Wrapped 2026: The year of Agentic AI
+- Events
+AI Assurance Exchange Networking Session by AI Verify Foundation
+- Events
+Recap of AI Assurance Exchange @ ISE and ATxSummit 2026
+- Events
+AI Assurance Exchange: Standards in Action
+- Events
+Press Release – Launch of the AI Tester Accreditation Programme
+News
+Agentic Testing Guidelines
+Resources
+Press Release – AI Tester Accreditation Programme
+News
+Model AI Governance Framework for Agentic AI
+Resources
+Case Study Compendium 2026
+Case Study
+Starter Kit for Testing LLM-based Applications for Safety and Reliability
+Resource
+Follow Us
+Linkedin Youtube Github

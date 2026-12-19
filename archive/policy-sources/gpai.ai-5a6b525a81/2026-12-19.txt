@@ -1,0 +1,82 @@
+Source: https://gpai.ai/community/member-countries-and-regions/singapore/
+Fetched: 2026-12-19
+Policies: global-partnership-on-ai-gpai
+Raw sha256: 81f35b06a5457b0bc1799bce3d2aa571302de977d69ee91ebeb2d9251d6ab7cc
+
+Policies, data and analysis for trustworthy artificial intelligence
+Featured
+New!
+Agentic AI in organisations: Early insights from practitioner interviews
+This paper examines how agentic AI systems are being developed, deployed and governed in practice. Drawing on interviews with organisations across a range of regions and sectors, it explores emerging applications, benefits and challenges.
+New!
+Securing AI compute: Government policy approaches
+This policy brief examines government policy approaches on AI compute in line with the OECD Recommendation on Artificial Intelligence. It builds on the 2023 OECD Blueprint for building national compute capacity for artificial intelligence.
+New!
+AI incidents and hazards in the media: Evidence from German-language coverage
+New!
+OECD.AI Index: Tracking progress across key AI policies and enablers
+Papers
+Explore all our publications
+Multistakeholder
+How can policymakers manage AI risks under uncertainty?
+by Catherine Régis, Lee Tiedrich, Sarah Bérubé
+Recent incidents involving autonomous AI agents from Anthropic, Meta and OpenAI, and Google escaping their testing environments have intensified discussions about the risks posed by increasingly capab...
+December 4, 2026 — 7 min read
+International Organisation
+Governing agentic AI: early findings from the HAIP 2.0 reporting framework
+by Lucia Russo, Eunseo Dana Choi
+This blog post focuses on how organisations are governing agentic AI. It is the second in a series exploring the HAIP Reporting Framework 2.0, which supports the application of the Hiroshima Process I...
+December 1, 2026 — 8 min read
+International Organisation
+Inside AI risk management: early insights from the HAIP 2.0 reporting framework
+by Sara Rendtorff-Smith, Lucia Russo, Eunseo Dana Choi
+Drawing on 31 reports submitted between June and September 2026, this blog explores who is reporting, and what reporting organisations are doing to manage AI risks and advance trustworthy AI.
+November 23, 2026 — 9 min read
+International Organisation
+From dialogue to delivery: making AI governance work in Southeast Asia
+by Guillermo Hernández, Takafumi Iwasaki, David O’Connor, Lucia Russo
+Artificial intelligence (AI) is reshaping economies and societies. Governments in Southeast Asia are working to harness these opportunities while putting in place the governance needed to manage risks...
+November 19, 2026 — 6 min read
+Multistakeholder
+Investors matter for the future of trustworthy AI. Are they ready?
+by Celine Caira, Laurie Fitzjohn-Sykes, Paul Fehlinger, Sophie Walker
+Investors are beginning to treat trustworthy AI as a material business factor. The challenge now is helping guide capital flows towards firms developing and deploying trustworthy AI.
+October 12, 2026 — 7 min read
+Civil society
+Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act
+by Charbel-Raphael Ségerie, Jonathan Salter
+This blog article explores how HAIP 2.0 and the EU instruments intersect, where they diverge, and why their complementarity matters for effective AI governance.
+September 30, 2026 — 7 min read
+Government
+Governing with agentic AI: when machines act on government’s behalf
+by OECD Working Group on Agentic AI in Government
+Agentic AI raises new questions about how governments can maintain standards of safe, secure and trustworthy AI while machines act on their behalf.
+September 25, 2026 — 9 min read
+International Organisation
+Putting agentic AI systems to work: What practitioners reveal about deployment and governance
+by Sara Rendtorff-Smith, Yuko Harayama
+How are different organisations using agentic AI in practice? What governance approaches are they adopting to manage it responsibly?
+September 24, 2026 — 5 min read
+Government
+Can the finance sector oversee AI innovation while maintaining its rapid progress?
+by Iota Kaousar Nassr, Dr Henrike Mueller
+Explore AI supervision in finance, FCA AI Live Testing, risk management, governance and responsible AI innovation in financial markets.
+September 3, 2026 — 7 min read
+Academia
+A five-step roadmap to closing the AI evaluation gap
+by Lee Tiedrich
+A five-step roadmap for closing the AI evaluation gap to strengthen trust, security, adoption and effective AI governance.
+July 31, 2026 — 6 min read
+AI Futures
+AI Compute
+AI Risk & Accountability
+AI & Health
+AI Incidents
+AI, Data & Privacy
+Generative AI
+OECD AI Incidents Monitor (AIM)
+AIM tracks AI incidents in the global press for valuable insights into existing AI risks.
+Explore AIM
+OECD Catalogue of Tools & Metrics for Trustworthy AI
+To help AI actors develop and use trustworthy AI systems and applications that respect human rights and are fair, transparent, explainable, robust, secure and safe.
+Visit the Catalogue

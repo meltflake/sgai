@@ -1,0 +1,23 @@
+Source: https://www.mas.gov.sg/publications/monographs-or-information-paper/2024/artificial-intelligence-model-risk-management
+Fetched: 2026-12-19
+Policies: ai-risk-management-guidelines-for-banks
+Raw sha256: 7852f7bd17d53801471c8afc0b284cc50c9d62a48d496b9dbb9faf6bf5bea3c3
+
+Decrease font size
+Increase font size
+Print this page
+Monographs/Information Papers
+Published Date: 05 December 2024
+Artificial Intelligence (AI) Model Risk Management
+MAS conducted a thematic review of banks&rsquo; AI (including Generative AI) model risk management practices in mid-2024. This information paper sets out good practices for AI and Generative AI model risk management that were observed during the review, focusing on those relating to governance and oversight, key risk management systems and processes, and development and deployment of AI. MAS encourages all financial institutions to reference these good practices when developing and deploying AI.
+- Risk Management
+View Document
+Artificial Intelligence (AI) Model Risk Management
+(747.3 KB)
+-
+Jointly developed by industry members of the Guardian Tokenised Collateral Workgroup, the report sets out a common framework for addressing operational requirements across the collateral lifecycle, including eligibility, custody, valuation, return and enforcement. The framework supports industry efforts to move towards...
+-
+Developed by BLOOM industry members, the Field Guide sets out a common framework for understanding and implementing digital money arrangements across different institutional, technical and jurisdictional settings. By examining functions, structure, connectivity and controls across an end-to-end transaction, it provides...
+-
+Through Project Simbolon, the Deutsche Bundesbank and Monetary Authority of Singapore successfully tested cross-border EUR/SGD settlement across independent central bank test environments. The project explored the use of cryptographic proofs to enable each environment to verify that the necessary settlement conditions...
+View all publications

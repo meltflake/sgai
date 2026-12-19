@@ -1,0 +1,50 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/singapore-champions-new-global-ai-testing-standardisation-efforts
+Fetched: 2026-12-19
+Policies: iso-iec-42119-8-generative-ai-testing-standard
+Raw sha256: fdca07355d54365a3b09b2580163e54edee97f8416ee6dc5d0cfa55d68c4ea66
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- Singapore Champions New Global AI Testing Standardisation Efforts on Benchmarking and Red Teaming
+Singapore Champions New Global AI Testing Standardisation Efforts on Benchmarking and Red Teaming
+20 Apr 2026 | 4 mins read
+New proposed standard will guide organisations in testing their GenAI systems to ensure trustworthiness.
+SINGAPORE – 20 APR 2026
+1. Singapore has put forward a new international standard, ISO/IEC 42119-8 , to standardise the testing methodology for Generative AI systems, aimed at strengthening the foundation for trustworthy AI testing. This is the first international standard of its kind for the testing of Generative AI systems and will be discussed at the 17 th ISO/IEC JTC 1/SC 42 plenary meeting 1 , held in Singapore from 20-24 April. Co-organised by the Infocomm Media Development Authority (IMDA) and Enterprise Singapore (EnterpriseSG) and hosted in the ASEAN region for the first time, the bi-annual plenary will gather more than 35 national bodies and over 250 AI experts from around the world, including the US, UK, China, Japan, Germany, France, and the Republic of Korea.
+2. With the rapid development and pervasiveness of AI across ecosystems, it is crucial that there are globally recognised AI standards to ensure AI is used in a reliable and safe way. Specifically, Singapore has put forth a new ISO/IEC 42119-8 standard with a focus on benchmarking and red teaming methodologies for Generative AI systems with standardised testing approaches. Overall, it establishes an important framework for AI testing that enhances the reproducibility and comparability of results. This, in turn, will drive assurance and overall trust in AI systems and enable safer, more reliable adoption by AI deployers and users.
+3. The ISO/IEC 42119-8 builds on IMDA’s past work in developing domestic testing frameworks, including our AI Verify Toolkit and the Starter Kit for Testing of LLM-Based Applications for Safety and Reliability and in the nascent field of assurance through the Global AI Assurance Sandbox. It is part of Singapore's broader commitment to international AI standards, as seen in the national adoption and accreditation programme of ISO/IEC 42001 led by EnterpriseSG, and the contribution of real-world use cases to support ISO/IEC TR 24030's documentation of AI applications in practice. Together, these efforts lay the groundwork for trustworthy AI implementation.
+4. IMDA and EnterpriseSG are hosting a series of capacity building initiatives on the sidelines of the plenary meeting:
+- Broad-Based Foundational Training Workshop, organised in partnership with the American National Standards Institute (ANSI) to strengthen AI standards capability of ASEAN member states in AI Standards.
+- AI Standards and Policy Workshop, a 3 rd global workshop organised by ISO and targeted at national standards bodies and AI policy makers from 15 countries. The workshop focuses on practical applications of key ISO/IEC AI standards for governance.
+- AI Assurance Exchange: AI Standards in Action, organised by Singapore’s AI Verify Foundation with a gathering of participants from global standard-setters, policymakers, and industry leaders to discuss the evolving landscape of AI standards. Participants will take part in three panels - opportunities and gaps in AI standards, standards for the region and translating AI Standards into practice through the Global AI Assurance Sandbox.
+5. Singapore is committed to developing a trusted AI ecosystem through our AI Safety Institute (AISI), leadership in the ASEAN Working Group on AI Governance (WG-AI), and our role as lead ASEAN member for the AI Priority Area under the ASEAN Digital Trade Standards and Conformance Working Group (DTSCWG). This close cooperation advances our shared goal of ensuring AI is built and deployed in a trustworthy manner for individuals and enterprises alike.
+Footnote 1 SC 42 is the subcommittee for AI within ISO-IEC Joint Technical Committee (JTC 1) and is responsible for developing international standards on AI, covering areas such as foundational standards, trustworthiness, use cases, data, and testing.
+Share:
+-
+-
+Jointly Issued by Infocomm Media Development Authority and Enterprise Singapore
+About Infocomm Media Development Authority
+IMDA leads Singapore’s digital transformation by developing a vibrant digital economy and an inclusive digital society. As Architects of Singapore’s Digital Future, we foster growth in Infocomm Technology and Media sectors in concert with progressive regulations, harnessing frontier technologies, and developing local talent and digital infrastructure ecosystems to establish Singapore as a digital metropolis.
+For more news and information, visit www.imda.gov.sg or follow IMDA on LinkedIn (IMDAsg), Facebook (IMDAsg) and Instagram (@imdasg).
+About Enterprise Singapore
+Enterprise Singapore is the government agency championing enterprise development.
+We partner committed companies to build capabilities, innovate and go global. We drive growth – empowering local businesses and shaping industries, anchoring Singapore as a trade and startup hub, and establishing trust in our products through quality and standards.
+We’re here, for wherever you’re growing. Visit www.enterprisesg.gov.sg for more information.
+Explore more
+Related Programmes
+10Gbps Nationwide Broadband Network (10G NBN) Grant Programme
+10Gbps Nationwide Broadband Network (10G NBN) Grant
+IMDA offers grants to support the development of Singapore's 10G Next-Generation Broadband Network, preparing the nation for...
+Seniors Go Digital Public Initiative
+Seniors Go Digital
+Together with a team of digital ambassadors, we are here to support the silver generation on their digital journeys. Making the...
+Wireless@SGx Setup Guide - iOS Non SIM User & Set Up Guide +1 - Public Initiative
+Wireless@SGx Setup Guide - iOS Non SIM
+For iOS devices without SIM cards, for instance, iPad.
+Connects to Wireless@SGx.
+View all programmes
+Stay tuned for our newsletter
+Subscribe now

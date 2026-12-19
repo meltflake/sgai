@@ -1,0 +1,33 @@
+Source: https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration
+Fetched: 2026-12-19
+Policies: bletchley-declaration-on-ai-safety
+Raw sha256: f60ed55c859b1c15cfa99a67940f25a069c95ec6fda7fd1757507ae8e3cfbc5f
+
+Policy paper
+AI Safety Summit 2023: The Bletchley Declaration
+Declaration agreed by countries attending the AI Safety Summit 2023 at Bletchley Park, Buckinghamshire.
+From:
+Prime Minister's Office, No 10 , Department for Science, Innovation and Technology and Foreign, Commonwealth & Development Office
+Published:
+1 November 2023
+Last updated:
+13 February 2025
+—
+See all updates
+Documents
+The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023
+HTML
+Details
+The Bletchley Declaration on AI Safety announces a new global effort to unlock the enormous benefits offered by AI – by ensuring it remains safe.
+Updates to this page
+Last updated:
+13 February 2025
+Show all updates
+-
+13 February 2025
+Updated to include New Zealand as a signatory of the declaration.
+-
+1 November 2023
+First published.
+Sign up for emails or print this page
+Print this page

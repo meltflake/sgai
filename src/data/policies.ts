@@ -1757,7 +1757,7 @@ Strategically, this moves AI Verify from tools and frameworks into market infras
         sourceKo: '싱가포르금융관리청 (MAS)',
         sourceJa: 'シンガポール金融管理局 (MAS)',
         sourceOrgUrl: 'https://www.mas.gov.sg/',
-        sourceUrl: 'https://www.mas.gov.sg/news/media-releases/2024/project-mindforge',
+        sourceUrl: 'https://www.mas.gov.sg/schemes-and-initiatives/project-mindforge',
         summary: 'GenAI 在金融业的风险框架，24 家机构 + 四大云厂商（Microsoft / AWS / Google / NVIDIA）共建。',
         summaryKo:
           '금융업의 GenAI 위험 프레임워크로, 24개 기관 + 4대 클라우드 기업(Microsoft / AWS / Google / NVIDIA)이 함께 구축했습니다.',
@@ -1787,33 +1787,33 @@ Strategically, this moves AI Verify from tools and frameworks into market infras
       },
       {
         id: 'ai-risk-management-guidelines-for-banks',
-        title: 'MAS AI 风险管理指引',
+        title: 'MAS AI 模型风险管理信息文件',
         titleKo: 'MAS AI 위험 관리 지침',
         titleJa: 'MAS AI リスク管理ガイドライン',
-        titleEn: 'AI Risk Management Guidelines for Banks',
+        titleEn: 'MAS Information Paper on AI Model Risk Management',
         date: '2024-12',
         source: '新加坡金融管理局 (MAS)',
         sourceKo: '싱가포르금융관리청 (MAS)',
         sourceJa: 'シンガポール金融管理局 (MAS)',
         sourceOrgUrl: 'https://www.mas.gov.sg/',
-        sourceUrl: 'https://www.mas.gov.sg/regulation/notices/notice-fsm-n29',
-        summary: '金融业 AI 模型风险管理的监管期望书，正式约束银行使用 AI。',
+        sourceUrl:
+          'https://www.mas.gov.sg/publications/monographs-or-information-paper/2024/artificial-intelligence-model-risk-management',
+        summary: 'MAS 2024 年中检查银行的 AI 模型风险管理，把观察到的良好实践整理成信息文件，鼓励金融机构参考。',
         summaryKo: '금융업 AI 모델 위험 관리에 대한 규제 기대 문서로, 은행의 AI 사용을 정식으로 제약합니다.',
-        whyItMatters:
-          'MAS 把多年自愿性监管指引升级为强制规范，银行第三方 AI 风险和模型漂移从此有法可依，问责压力将传导至云厂商与模型供应商',
+        whyItMatters: '这份文件不是强制规定，只是良好实践。MAS 由此先摸清银行的做法，再考虑更正式的指引。',
         whyItMattersEn:
-          'MAS upgraded years of voluntary supervisory guidance to mandatory standards; third-party AI risks and model drift in banks now have legal basis, with accountability pressure flowing to cloud providers and model suppliers',
+          'The paper is not a binding rule. It records good practice, so MAS can see what banks do before it writes formal guidelines.',
         whyItMattersJa:
           'MAS が多年の自主的規制ガイダンスを義務的規範にアップグレードし、銀行の第三者 AI リスクとモデルドリフトが法的根拠を持つようになり、責任追及の圧力がクラウドベンダーとモデルサプライヤーに伝播します。',
         whyItMattersKo:
           'MAS는 여러 해의 자발적 규제 지침을 강제 규범으로 업그레이드했으며, 은행의 제3자 AI 위험과 모델 드리프트에 대한 법적 근거가 마련되었고, 책임 추궁 압박이 클라우드 벤더와 모델 공급업체로 전달될 것입니다.',
         summaryJa: '金融業の AI モデルリスク管理に関する監督期待書。銀行の AI 使用を正式に拘束します。',
-        content: `MAS 于 2024 年 12 月发布 AI Risk Management Guidelines，把 FEAT / Veritas / MindForge 多年累积的实践经验固化为正式监管期望书。覆盖：模型治理（数据、训练、验证、上线）、第三方 AI 风险（云厂商、模型供应商、API）、模型监控（漂移、偏差、性能）、人在回路、事件应对与责任。配套 BuildFin.ai 平台让被监管机构能持续测试和报告。这是全球首批专门针对银行业 AI 的监管文件，比欧盟 AI Act 金融条款落地更快。`,
+        content: `MAS 于 2024 年中对银行的 AI（含生成式 AI）模型风险管理做了专题检查，2024 年 12 月 5 日发布信息文件，整理检查中观察到的良好实践。内容分三部分：治理与监督，关键风险管理系统与流程，AI 的开发与部署。MAS 鼓励所有金融机构在开发和部署 AI 时参考这些做法。文件属于信息文件，不是强制性的监管要求。`,
         contentKo: `MAS는 2024년 12월 AI Risk Management Guidelines를 발표했으며, FEAT / Veritas / MindForge 다년간 축적된 실무 경험을 정식 규제 기대 문서로 확립했습니다. 모델 거버넌스(데이터, 훈련, 검증, 배포), 제3자 AI 위험(클라우드 기업, 모델 공급업체, API), 모델 모니터링(드리프트, 편향, 성능), 휴먼 인더 루프, 사건 대응 및 책임을 포함합니다. BuildFin.ai 플랫폼과 함께 규제 대상 기관이 지속적으로 테스트하고 보고할 수 있습니다. 이것은 은행업 AI를 위한 첫 번째 전문 규제 문서로, 유럽연합 AI Act 금융 조항보다 더 빠르게 시행되었습니다.`,
         contentJa: `MAS は 2024 年 12 月に AI Risk Management Guidelines を発表し、FEAT / Veritas / MindForge が長年にわたって蓄積した実践経験を正式な規制期待書に固定化しました。対象は：モデルガバナンス（データ、トレーニング、検証、本番化）、第三者 AI リスク（クラウドベンダー、モデルサプライヤー、API）、モデル監視（ドリフト、バイアス、パフォーマンス）、ヒューマン・イン・ザ・ループ、インシデント対応と責任。附属の BuildFin.ai プラットフォームにより、規制対象機関は継続的にテストとレポートが可能になります。これは銀行業向け AI に関する世界初の専門的な規制文書で、EU AI Act の金融条項よりも実装が迅速です。`,
         summaryEn:
-          'Supervisory expectations document for AI model risk management in the financial sector, formally constraining how banks use AI.',
-        contentEn: `MAS released the AI Risk Management Guidelines in December 2024, codifying years of practical experience from FEAT, Veritas, and MindForge into formal supervisory expectations. Coverage includes: model governance (data, training, validation, deployment), third-party AI risk (cloud providers, model vendors, APIs), model monitoring (drift, bias, performance), human-in-the-loop, and incident response and accountability. The accompanying BuildFin.ai platform enables regulated institutions to test and report on a continuous basis. These are among the world's first dedicated supervisory documents for AI in banking, landing ahead of the EU AI Act's financial provisions.`,
+          'MAS reviewed how banks manage AI model risk in mid-2024 and published the good practices it saw. It encourages financial institutions to use them.',
+        contentEn: `In mid-2024 MAS did a thematic review of how banks manage the risk of AI models, including generative AI. On 5 December 2024 it published an information paper with the good practices it saw. The paper has three parts: governance and oversight, key risk management systems and processes, and the development and deployment of AI. MAS encourages all financial institutions to use these practices when they develop and deploy AI. The paper is an information paper, not a binding requirement.`,
         sourceEn: 'Monetary Authority of Singapore (MAS)',
         ministry: undefined,
         authorPersonIds: [],

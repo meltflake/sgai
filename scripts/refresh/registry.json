@@ -65,6 +65,17 @@
       ]
     },
     {
+      "id": "policy-sources",
+      "type": "tsx",
+      "schedule": "monthly",
+      "label": "Policy source text archive",
+      "description": "Fetches every policy sourceUrl / pdfUrl in src/data/policies.ts and stores the extracted text under archive/policy-sources/ when it changed. Keeps a version history of each document; does not touch src/data.",
+      "script": "scripts/archive/policy-sources.ts",
+      "args": [],
+      "mode": "auto-pr",
+      "targets": []
+    },
+    {
       "id": "reg-lookahead",
       "type": "tsx",
       "schedule": "weekly",

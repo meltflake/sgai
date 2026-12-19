@@ -1,0 +1,73 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/updated-model-ai-governance-framework-for-agentic-ai
+Fetched: 2026-12-19
+Policies: model-ai-governance-framework-for-agentic-ai
+Raw sha256: 09ce61b00938371f5844fa19501ab87a3665cf23d1248eb4846caacca1efa72c
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- Updated Model AI Governance Framework for Agentic AI
+Updated Model AI Governance Framework for Agentic AI
+SINGAPORE – 20 MAY 2026
+1. The Model AI Governance Framework for Agentic AI (“MGF for Agentic AI”) was launched at the World Economic Forum (WEF) in January this year. This first-of-its-kind framework for reliable and safe agentic AI deployment builds upon the governance foundations of MGF for AI, which was introduced in 2020. It provides guidance to organisations on how to deploy agents responsibly, recommending technical and non-technical measures to mitigate risks, while emphasising that humans are ultimately accountable. More information on the MGF for Agentic AI is available here .
+2. Following the launch, IMDA had called for feedback to refine the framework and submission of case studies to demonstrate how agentic AI can be responsibly deployed. Today, IMDA has updated the framework to include real-world case studies and new best practices. These new additions will help more organisations by providing them with examples of how their counterparts have operationalised the MGF for Agentic AI recommendations for their systems, so that they can do the same.
+3. The updated MGF for Agentic AI incorporates industry feedback from over 60 organisations, such as AWS, DBS, Google, and Salesforce, including how to manage risks from multi-agent systems and third-party agents, and address automation bias. It also features more than ten case studies of real-world agentic deployments that demonstrate how to operationalise different dimensions of the framework. Case studies were contributed by Singaporean and international companies such as Ant International, City Developments Limited (CDL), Cyber Sierra, Dayos, Google, Knovel, OCBC, PwC, Stability Solutions, Tencent, Terminal 3, Workday, and X0PA, as well government agencies including Government Technology Agency of Singapore (GovTech Singapore).
+4. Some examples of case studies include:
+MGF dimension Organisation Agentic use case How it operationalises the MGF
+1: Assess and bound the risks
+Dayos
+An enterprise AI automation company headquartered in Singapore with operations in the US.
+Dayos built an AI-powered ticketing agent which handles every internal IT request that comes in, and either resolves it automatically or routes it to a human.
+Dayos used tiered risk levels to guide and bound the actions taken by its agent.
+Every type of IT ticket was assessed for severity of impact, reversibility and feasibility of human oversight.
+Depending on this, the agent would have a different autonomy level. For example:
+- For Tier 1 actions (low severity, fully reversible) such as password resets, this is fully automated by the agent but its actions are audited biweekly.
+- For Tier 2 actions (moderate severity, partially reversible), the agent diagnoses and proposes the fixes but can only act with a human’s approval.
+- For Tier 3 actions (high severity, limited reversibility) such as permissions modifications, the agent cannot act at all in relation to these.
+2: Enabling meaningful human accountability
+Tencent
+Multinational technology company headquartered in China, responsible for gaming, messaging app WeChat and AI models such as Hy.
+CodeBuddy is an agentic AI coding system developed by Tencent Cloud and used by its engineers. It can autonomously plan, write, test and deploy code through natural language instructions, with access to filesystems, terminal commands, external APIs and MCP tools.
+To enable meaningful human oversight, CodeBuddy employs a mix of preset secure defaults and configurable permissions to allow for meaningful human oversight without overly fatiguing the user.
+- Defining significant checkpoints for human intervention: For example, the system defines by default which actions need human approval, such as editing files, running shell commands, making network requests, or using external tools.
+- Enabling humans to effectively evaluate requests for approval: Complex commands are explained in plain English to the user, aiding the user to make informed decisions.
+- Complement with automated monitoring: As an additional safety net, suspicious commands will still require human approval, even if the command had been pre-approved previously.
+3: Implement technical controls and processes
+GovTech
+A statutory board in Singapore that develops digital government services and drives public sector transformation.
+GovTech Singapore rolled out agentic coding assistants within the government.
+Govtech Singapore’s phased approach to rollouts of coding assistants allowed them to incrementally monitor risks while preparing controls for new features.
+First phase – limited to internal employees, no external tools, low-risk systems: In the first phase, the tool was limited to GovTech Singapore’s employees, external tools (MCP servers) were not allowed, and only for low-risk systems. This kept the potential damage small if anything went wrong.
+During this time, GovTech Singapore was able to build the necessary safeguards for a wider rollout – such as central logging, monitoring, and a framework to safely connect to approved external tools. They were also able to test the system against potential attacks to ensure effectiveness of guardrails.
+Lessons from phase one also helped improve the rollout – for example, fixing early technical issues, reducing cognitive load of human approvers, and making the overall setup easier to adopt.
+4. Enable end-user responsibility
+Workday
+Global enterprise AI platform for managing people, money and AI agents.
+Workday implemented AI agents to streamline its internal financial and human resources operations. The use cases for HR agents include:
+- Recruiter Agent which supports screening and evaluation of candidates for job roles.
+- Conversational Scheduling Agent which manages the full interview, orientation, and event session scheduling lifecycle.
+To enable end-user responsibility, Workday informed users of:
+- The agent’s identity and range of actions: Workday’s interface ensures that users who interact with Workday's AI agents through platforms like Slack or Microsoft Teams, are informed upfront that they are engaging with an AI-powered tool.
+- Agent’s reasoning: Workday ensured that the agent’s reasoning was visible to users so that they are equipped with relevant information to review and use the results in a responsible manner.
+3. Initiatives such as the MGF for Agentic AI are key to helping enterprises develop, deploy and use AI responsibly so that more can benefit. This is in line with Singapore’s practical and balanced approach to AI Governance, where guardrails are put in place, while providing space for innovation.
+4. For more details, please refer to the update MGF for Agentic AI (2.07MB) .
+Share:
+-
+-
+Explore more
+Related Programmes
+10Gbps Nationwide Broadband Network (10G NBN) Grant Programme
+10Gbps Nationwide Broadband Network (10G NBN) Grant
+IMDA offers grants to support the development of Singapore's 10G Next-Generation Broadband Network, preparing the nation for...
+Seniors Go Digital Public Initiative
+Seniors Go Digital
+Together with a team of digital ambassadors, we are here to support the silver generation on their digital journeys. Making the...
+Wireless@SGx Setup Guide - iOS Non SIM User & Set Up Guide +1 - Public Initiative
+Wireless@SGx Setup Guide - iOS Non SIM
+For iOS devices without SIM cards, for instance, iPad.
+Connects to Wireless@SGx.
+View all programmes
+Stay tuned for our newsletter
+Subscribe now

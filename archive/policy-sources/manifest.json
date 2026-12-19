@@ -1,0 +1,1320 @@
+{
+  "schemaVersion": 1,
+  "note": "Text copies of policy source documents. A new version is stored only when the extracted text changes.",
+  "updatedAt": "2026-12-19",
+  "sources": [
+    {
+      "key": "aiverifyfoundation.sg-5cd4f5005f",
+      "url": "https://aiverifyfoundation.sg/tester-accreditation/",
+      "kind": "page",
+      "policyIds": [
+        "ai-tester-accreditation-programme-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260828175901/https://aiverifyfoundation.sg/tester-accreditation/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 159740,
+          "rawSha256": "bf05da9f95a35a61ec73db792932f74c3ae348526f98cd0301579f59cf5e933d",
+          "textSha256": "a03ccfd37fa9c2a88a4f2b293c685b9109bab3c00a1f2b3023c1faa1878e58ef",
+          "textChars": 6185,
+          "file": "aiverifyfoundation.sg-5cd4f5005f/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "aiverifyfoundation.sg-7256d47524",
+      "url": "https://aiverifyfoundation.sg/",
+      "kind": "page",
+      "policyIds": [
+        "ai-verify"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261130093642/https://aiverifyfoundation.sg/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 256063,
+          "rawSha256": "e049c1d8f97caebd7bdeca9b7b38b5a1228bde3aebf3c68f7fa95f53b258b45e",
+          "textSha256": "3744e4997b2015477a847c32bd2540a82275e5bb081b34f8410ade13ff6e54c7",
+          "textChars": 4676,
+          "file": "aiverifyfoundation.sg-7256d47524/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "asean.org-5195c06b15",
+      "url": "https://asean.org/wp-content/uploads/2024/02/ASEAN-Guide-on-AI-Governance-and-Ethics_beautified_201223_v2.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "asean-guide-on-ai-governance-and-ethics"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261217184238/https://asean.org/wp-content/uploads/2024/02/ASEAN-Guide-on-AI-Governance-and-Ethics_beautified_201223_v2.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 4233765,
+          "rawSha256": "6464a6d912a918a1b49c36b7dbd7f66b4756352e49164c5020f28b0b190bfe4e",
+          "textSha256": "832a2deb6ff535faf17ccf7dc2ca01c2be02eae6d89e0b26d841a3a3a19f1fd6",
+          "textChars": 191724,
+          "file": "asean.org-5195c06b15/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "csa.gov.sg-a27f840129",
+      "url": "https://www.csa.gov.sg/resources/publications/addendum-on-securing-ai-systems/",
+      "kind": "page",
+      "policyIds": [
+        "securing-agentic-ai-addendum"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261205162127/https://www.csa.gov.sg/resources/publications/addendum-on-securing-ai-systems/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 264295,
+          "rawSha256": "00cb1d79ec6dd6c9134e711bb438ffb16b7711c6a17117dbe1b424e34621d11f",
+          "textSha256": "52557752f4b1da46322d9afe19a5fce2deb3d119f7f209c5522c034621b17670",
+          "textChars": 2765,
+          "file": "csa.gov.sg-a27f840129/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "csa.gov.sg-ba588d30fb",
+      "url": "https://www.csa.gov.sg/resources/publications/guidelines-and-companion-guide-on-securing-ai-systems/",
+      "kind": "page",
+      "policyIds": [
+        "guidelines-on-securing-ai-systems"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261209143625/https://www.csa.gov.sg/resources/publications/guidelines-and-companion-guide-on-securing-ai-systems/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 256881,
+          "rawSha256": "eb0ea0d240a60438772886ca8c3522530bfafb2f5745f10961f4699d02ba2b0d",
+          "textSha256": "0f6c700a27a105706fe727508aedb7d9b8eae8e20fe1517886ba776ce7219406",
+          "textChars": 2101,
+          "file": "csa.gov.sg-ba588d30fb/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "edb.gov.sg-45ba35bbd0",
+      "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/four-data-centre-proposals-selected-as-part-of-second-data-centre.html",
+      "kind": "page",
+      "policyIds": [
+        "dc-cfa2-200mw-allocation-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": null,
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 98153,
+          "rawSha256": "16161050656e6b45e7d27feefee8e483edaf76b14078e14cedbc092a61710e96",
+          "textSha256": "a815a4bd40cf884701700d3f681c92f5483c61c837fd8f5553421888cdaec635",
+          "textChars": 1414,
+          "file": "edb.gov.sg-45ba35bbd0/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "file.go.gov.sg-0a4017fc1f",
+      "url": "https://file.go.gov.sg/nais2019.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "national-ai-strategy-nais-10"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261006141225/https://file.go.gov.sg/nais2019.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 9436987,
+          "rawSha256": "7564b06ab468eb9be27e4b9ced093f69a1b4b5737ff5d294fa5b4d7a5fbf22d9",
+          "textSha256": "e54bfed89fc2fd2757f7271f0d87245f49e0ab0069393003cbcdc6f3ed20a741",
+          "textChars": 101491,
+          "file": "file.go.gov.sg-0a4017fc1f/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "file.go.gov.sg-c1462a49e3",
+      "url": "https://file.go.gov.sg/nais2023.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "national-ai-strategy-20-nais-20"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261206180421/https://file.go.gov.sg/nais2023.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 6416930,
+          "rawSha256": "34317684b098c43d7b063ec3a9c00ec0fc7275dd0bc272dd82213dbf4faa0316",
+          "textSha256": "a4da53e48405f17b40a666d4055ff224a08e80ebed01d4df52bbf15d2ef1fc29",
+          "textChars": 67514,
+          "file": "file.go.gov.sg-c1462a49e3/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "file.go.gov.sg-d667593341",
+      "url": "https://file.go.gov.sg/esr-finalreport.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "economic-strategy-review-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260901184708/https://file.go.gov.sg/esr-finalreport.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 2763507,
+          "rawSha256": "caee1f037a758e1a4cab0ff878b33be1021ab37933bc15d1c360f120d706ad00",
+          "textSha256": "dcb2ae062107e9846224b0e2f4d9527109e45e14146183c5d249bbd4805d5df5",
+          "textChars": 231896,
+          "file": "file.go.gov.sg-d667593341/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "gov.sg-993a32cf5a",
+      "url": "https://www.gov.sg/features/esr/",
+      "kind": "page",
+      "policyIds": [
+        "economic-strategy-review-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261202123459/https://www.gov.sg/features/esr/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 314357,
+          "rawSha256": "4150a35d8067f6cfecccebed17a1f7d07592ba6f616fd594276ace0975951ca3",
+          "textSha256": "1a4a00d8364f5189c8e440641e9ad238f2dc9cb2d61004bb074604ae86029f8e",
+          "textChars": 2683,
+          "file": "gov.sg-993a32cf5a/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "gov.uk-243fa770c1",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration",
+      "kind": "page",
+      "policyIds": [
+        "bletchley-declaration-on-ai-safety"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261217172124/https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 69873,
+          "rawSha256": "f60ed55c859b1c15cfa99a67940f25a069c95ec6fda7fd1757507ae8e3cfbc5f",
+          "textSha256": "fafc75d6d01e58f4fc5d91c6b911ca8e83cdd714994a45768f88247eea61bbfd",
+          "textChars": 878,
+          "file": "gov.uk-243fa770c1/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "gpai.ai-5a6b525a81",
+      "url": "https://gpai.ai/community/member-countries-and-regions/singapore/",
+      "kind": "page",
+      "policyIds": [
+        "global-partnership-on-ai-gpai"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": null,
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 122795,
+          "rawSha256": "81f35b06a5457b0bc1799bce3d2aa571302de977d69ee91ebeb2d9251d6ab7cc",
+          "textSha256": "6bdeb9503b5214f2c4df9e80e45c67c08750ed09929dc9330f61c7cf1bb6c1ae",
+          "textChars": 4731,
+          "file": "gpai.ai-5a6b525a81/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "hsa.gov.sg-68c12d1924",
+      "url": "https://www.hsa.gov.sg/medical-devices/regulatory-overview",
+      "kind": "page",
+      "policyIds": [
+        "health-products-act-ai-medical-devices"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261203054020/https://www.hsa.gov.sg/medical-devices/regulatory-overview/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 296669,
+          "rawSha256": "65c7fdce53e33c65e7bf7f27f319c1c1f23daefdbdfdb95ac5dbe2ef2a7e4b61",
+          "textSha256": "058d2e18c3f1cf3185584c658e9428f7e8e93c1a9f8fba6b0e51c480899903ac",
+          "textChars": 2924,
+          "file": "hsa.gov.sg-68c12d1924/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-2bf735f9c3",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/digital-trust-centre",
+      "kind": "page",
+      "policyIds": [
+        "singapore-ai-safety-institute"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261119191558/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/digital-trust-centre",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 123488,
+          "rawSha256": "87c28458c2309c251e1c9883c889fac4be32f080feb4a780aa354fc30082ca91",
+          "textSha256": "b1570639058d7b110841c78c51eb96c03b62e1a64a4bb85b11a31b85db241357",
+          "textChars": 4388,
+          "file": "imda.gov.sg-2bf735f9c3/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-66ea87a0bc",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/research-test-and-deploy-physical-ai-in-punggol-digital-district",
+      "kind": "page",
+      "policyIds": [
+        "pdd-multi-operator-robot-testbed-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": null,
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 130825,
+          "rawSha256": "611740170dc9fb25b6b682fc34e2cf46afdeffaa083882a84951802553bb54bf",
+          "textSha256": "e78304ed0b7b268427d135b8e59e6f5e85ccdf09ead13ae6d882974c745861a8",
+          "textChars": 6465,
+          "file": "imda.gov.sg-66ea87a0bc/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-722910d18d",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/gen-ai-and-digital-foss-ai-governance-playbook",
+      "kind": "page",
+      "policyIds": [
+        "proposed-model-ai-governance-framework-for-generative-ai"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261206173707/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/gen-ai-and-digital-foss-ai-governance-playbook",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 128041,
+          "rawSha256": "2278ff1964f7a3688d6a28a777c45e8c3e02d6d1ccb764703a0903107e29280f",
+          "textSha256": "64ee118427e1139459be04f2e3e4e9dd89413e404033b2e2bdaf1ba09e33b1ad",
+          "textChars": 5893,
+          "file": "imda.gov.sg-722910d18d/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-93c0ed3af2",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security",
+      "kind": "page",
+      "policyIds": [
+        "imda-microsoft-ai-safety-security-mou-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261022135752/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 123960,
+          "rawSha256": "55725b913090c0d1ad3e9e16872e9b732e608b85ff36bf70533f9f95f9b3ff24",
+          "textSha256": "44d93d485e7c2fa600a105bb2569bf3f7468903bb5c34e33e3849853ae87b801",
+          "textChars": 4604,
+          "file": "imda.gov.sg-93c0ed3af2/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-94e3eb676b",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly",
+      "kind": "page",
+      "policyIds": [
+        "imda-generative-ai-chatbot-transparency-guidelines-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260808164627/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 122036,
+          "rawSha256": "9a0705d78b48672430415c0edf130a087926ce190bad749643a2762c9312ff40",
+          "textSha256": "ac6f4aca117e5102f247e824dcd1cf965bf0309303e1f1fcecbb96648369d8a3",
+          "textChars": 8104,
+          "file": "imda.gov.sg-94e3eb676b/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-b46c8e8136",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/ai-agents-insights-from-the-singapore-government-and-google-sandbox",
+      "kind": "page",
+      "policyIds": [
+        "google-singapore-ai-agents-sandbox-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260808155341/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/ai-agents-insights-from-the-singapore-government-and-google-sandbox",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 130654,
+          "rawSha256": "22bd5bbb4c0049f0cabc6d278da0d82614d0ce31013dfe443d9899e0e05e2cce",
+          "textSha256": "79589e85eca819fe8ab699ccc4b1f98bbf9f8d0f039f315361803b160d886a70",
+          "textChars": 9584,
+          "file": "imda.gov.sg-b46c8e8136/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-bf520809a5",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/updated-model-ai-governance-framework-for-agentic-ai",
+      "kind": "page",
+      "policyIds": [
+        "model-ai-governance-framework-for-agentic-ai"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261206020837/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/updated-model-ai-governance-framework-for-agentic-ai",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 128274,
+          "rawSha256": "09ce61b00938371f5844fa19501ab87a3665cf23d1248eb4846caacca1efa72c",
+          "textSha256": "ab8463aefc6617e0088a013ae65caa708612170b55ca958dbbb4a7224247ea31",
+          "textChars": 7952,
+          "file": "imda.gov.sg-bf520809a5/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-dade1c45f4",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/accelerate-real-world-deployment",
+      "kind": "page",
+      "policyIds": [
+        "nvidia-singapore-ai-research-lab-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260811140418/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/accelerate-real-world-deployment",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 138778,
+          "rawSha256": "1efd5457d929586675c09c20d2c6b6c3746c69250b027b4832e2c0d8aef01f84",
+          "textSha256": "7752336a3d914b441f38be4a95e20e7621f9bd8d99bd59ecd8899a0445614b0c",
+          "textChars": 11986,
+          "file": "imda.gov.sg-dade1c45f4/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-e56b6bc474",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/singapore-champions-new-global-ai-testing-standardisation-efforts",
+      "kind": "page",
+      "policyIds": [
+        "iso-iec-42119-8-generative-ai-testing-standard"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261006141322/https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/singapore-champions-new-global-ai-testing-standardisation-efforts",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 132645,
+          "rawSha256": "fdca07355d54365a3b09b2580163e54edee97f8416ee6dc5d0cfa55d68c4ea66",
+          "textSha256": "00d21993154932961ea2356e8b5b4628c9b5a083aace8bc80047a6f8750bef1d",
+          "textChars": 6431,
+          "file": "imda.gov.sg-e56b6bc474/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "imda.gov.sg-f05b4c20d1",
+      "url": "https://www.imda.gov.sg/activities/activities-catalogue/international-scientific-exchange",
+      "kind": "page",
+      "policyIds": [
+        "international-scientific-exchange-on-ai-safety"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261201144055/https://www.imda.gov.sg/activities/activities-catalogue/international-scientific-exchange",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 168693,
+          "rawSha256": "6824569059c3ab791085f1e3448b141e67bbfb8ac7dda756fd9122bfa572ee1f",
+          "textSha256": "1ab702938f931bdd64f815ff8714d09683b98b98b59a6e0a16550a76344ede4f",
+          "textChars": 10029,
+          "file": "imda.gov.sg-f05b4c20d1/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "judiciary.gov.sg-8d913cc2d3",
+      "url": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/guide-on-the-use-of-generative-ai-tools-by-court-users.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "guide-on-use-of-generative-ai-tools-by-court-users"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260211134518/https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/guide-on-the-use-of-generative-ai-tools-by-court-users.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 176073,
+          "rawSha256": "500e0eac3ca2be9b0e214c1c08c842e907afafa1d15c0c46e61ad0aa52622125",
+          "textSha256": "9aa252db73210ab9c21538e3b99a632333df28e0eeadfb7782c520f97fd0086f",
+          "textChars": 12982,
+          "file": "judiciary.gov.sg-8d913cc2d3/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "judiciary.gov.sg-a8cf97e16f",
+      "url": "https://www.judiciary.gov.sg/news-and-resources/news",
+      "kind": "page",
+      "policyIds": [
+        "guide-on-use-of-generative-ai-tools-by-court-users"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261202061324/https://www.judiciary.gov.sg/news-and-resources/news",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 250466,
+          "rawSha256": "bf5bbcc9bac99a3508fe991c20a7e2f453bfd6c2d8e4f12a98eb8a9023ae76a0",
+          "textSha256": "485df1545ec3af146e5ca4f7a6b639e74bda860994b46c8f6a7da7f6a29eca4d",
+          "textChars": 3632,
+          "file": "judiciary.gov.sg-a8cf97e16f/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mas.gov.sg-02c5451dbb",
+      "url": "https://www.mas.gov.sg/schemes-and-initiatives/project-mindforge",
+      "kind": "page",
+      "policyIds": [
+        "project-mindforge-genai-risk-framework-for-financial-sector"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261103095355/https://www.mas.gov.sg/schemes-and-initiatives/project-mindforge",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 251038,
+          "rawSha256": "89a9f9e57babf3ce6ff13040aebaf720df6b7a842db03c72da55999d2c1a2d6e",
+          "textSha256": "18a4ae95916ef59ded7238532c0b1311ac22250e381870a959ea93ca079b787e",
+          "textChars": 2705,
+          "file": "mas.gov.sg-02c5451dbb/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mas.gov.sg-3d2beb2fec",
+      "url": "https://www.mas.gov.sg/publications/monographs-or-information-paper/2024/artificial-intelligence-model-risk-management",
+      "kind": "page",
+      "policyIds": [
+        "ai-risk-management-guidelines-for-banks"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261207201808/https://www.mas.gov.sg/publications/monographs-or-information-paper/2024/artificial-intelligence-model-risk-management",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 257154,
+          "rawSha256": "7852f7bd17d53801471c8afc0b284cc50c9d62a48d496b9dbb9faf6bf5bea3c3",
+          "textSha256": "1a77be92a374237a8e690a11caf991d4b62acf2df408131e5537bc63bfa204f2",
+          "textChars": 1761,
+          "file": "mas.gov.sg-3d2beb2fec/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mas.gov.sg-9b2c3969d4",
+      "url": "https://www.mas.gov.sg/publications/monographs-or-information-paper/2018/FEAT",
+      "kind": "page",
+      "policyIds": [
+        "fairness-ethics-accountability-transparency-feat-principles"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261208010437/https://www.mas.gov.sg/publications/monographs-or-information-paper/2018/FEAT",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 256910,
+          "rawSha256": "0b189fcb4bc3422d542ca139ea4f9c91aa263f6638da641477e7757e6fe3f59f",
+          "textSha256": "25163d15188236a100f457ce6b93bd5f2f1a308efbe1eded2e2ed25e720d7a37",
+          "textChars": 1917,
+          "file": "mas.gov.sg-9b2c3969d4/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mas.gov.sg-db84a6eff1",
+      "url": "https://www.mas.gov.sg/schemes-and-initiatives/veritas",
+      "kind": "page",
+      "policyIds": [
+        "veritas-initiative"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261207015610/https://www.mas.gov.sg/schemes-and-initiatives/veritas",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 259351,
+          "rawSha256": "98acc1cd17d1fbe10673fca010a70ea35d77e21702c1d2285c43fcf4d53e7e05",
+          "textSha256": "be0fee054ac84f7736149f98ef47e53124a3f2ef1861b48bd5cc417d6ade18a8",
+          "textChars": 6420,
+          "file": "mas.gov.sg-db84a6eff1/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mddi.gov.sg-32e9c1f518",
+      "url": "https://www.mddi.gov.sg/newsroom/-speech-by-mos-rahayu-mahzam-at-the-committee-of-supply-debate-2026/",
+      "kind": "page",
+      "policyIds": [
+        "speech-by-mos-rahayu-mahzam-at-the-committee-of-supply-debate-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261007034233/https://www.mddi.gov.sg/newsroom/-speech-by-mos-rahayu-mahzam-at-the-committee-of-supply-debate-2026/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 420966,
+          "rawSha256": "44b5fe6d5662385d58698b4f16c91539187a712abe359b284431daa7cb367690",
+          "textSha256": "3ae6f6f7247e8179d6e6572bfee70f300d32401e4b817da909e8477edd59be36",
+          "textChars": 23613,
+          "file": "mddi.gov.sg-32e9c1f518/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mddi.gov.sg-850f5bfa3d",
+      "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-digital-infrastructure-bill/",
+      "kind": "page",
+      "policyIds": [
+        "digital-infrastructure-bill-consultation-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261011074316/https://www.mddi.gov.sg/newsroom/public-consultation-on-digital-infrastructure-bill/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 284894,
+          "rawSha256": "a2ab43e642b3cde6a4135db86a1843a033ac2b1827af85bf75e77c3a94e65228",
+          "textSha256": "79795c99a584d433f4f92343e5e84f5e4103b658fb2f7e094823dd5150eebb39",
+          "textChars": 10656,
+          "file": "mddi.gov.sg-850f5bfa3d/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mddi.gov.sg-97e7a30b8b",
+      "url": "https://www.mddi.gov.sg/newsroom/-minister-josephine-teo-s-visit-to--geneva--switzerland-for-the-launch-and-inaugural-meeting-of-the--ai-for-good-global-commission-and-related-meetings--7-jul---9-jul-2026-/",
+      "kind": "page",
+      "policyIds": [
+        "minister-josephine-teo-visit-geneva-ai-for-good-global-commission"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260715171007/https://www.mddi.gov.sg/newsroom/-minister-josephine-teo-s-visit-to--geneva--switzerland-for-the-launch-and-inaugural-meeting-of-the--ai-for-good-global-commission-and-related-meetings--7-jul---9-jul-2026-/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 236414,
+          "rawSha256": "88fc098c72414bfdce3e9b77355e929253a1f296822d842a1dcbc3154095abd1",
+          "textSha256": "3759af0e696841c86f0421ef3b9785e8dbcf4e2c910ad8bed49fd1d9e89354c4",
+          "textChars": 3051,
+          "file": "mddi.gov.sg-97e7a30b8b/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mddi.gov.sg-c0825dfcbe",
+      "url": "https://www.mddi.gov.sg/newsroom/singapore-invests-over-s-1-billion-in-national-ai-research-and-development-plan-to-strengthen-ai-research-capabilities-and-our-position-as-global-ai-hub/",
+      "kind": "page",
+      "policyIds": [
+        "public-ai-research-investment-2026-2030"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261020074233/https://www.mddi.gov.sg/newsroom/singapore-invests-over-s-1-billion-in-national-ai-research-and-development-plan-to-strengthen-ai-research-capabilities-and-our-position-as-global-ai-hub/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 248731,
+          "rawSha256": "dd39c55b870faa61c644cd511762d4ae547120d0941c7ef034f98fe541c8606d",
+          "textSha256": "b9bfcc5b6c00268797bd64130acfd9222703fc9b1f1530c59c42166d5a5c5fb5",
+          "textChars": 3579,
+          "file": "mddi.gov.sg-c0825dfcbe/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mddi.gov.sg-f49b6291b9",
+      "url": "https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-atxsummit-2026/",
+      "kind": "page",
+      "policyIds": [
+        "nais-update-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260618145147/https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-atxsummit-2026/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 340080,
+          "rawSha256": "c490a8d7a3e74a1b4637038a805ba2895f540fc4ceed3fba3890b6a04bdc47d3",
+          "textSha256": "d4a9d4ceea2ed8facc5b3379283b977bad8814e24436ccbac12e000bff249338",
+          "textChars": 9397,
+          "file": "mddi.gov.sg-f49b6291b9/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mfa.gov.sg-8ff0463652",
+      "url": "https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2024/05/Artificial-Intelligence-Seoul-Summit",
+      "kind": "page",
+      "policyIds": [
+        "seoul-ai-safety-commitment"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20250403211423/https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2024/05/Artificial-Intelligence-Seoul-Summit",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 251261,
+          "rawSha256": "83808532e36bd5b5fb4f18a92a4afadb6e0cbd0feee611607eaa6a34d8f040cc",
+          "textSha256": "df28e83104b58dd46f70dd71de8ec32b3bc29f2f36b478cb9bdf6ed6c331ad1e",
+          "textChars": 1601,
+          "file": "mfa.gov.sg-8ff0463652/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mfa.gov.sg-a06e61889d",
+      "url": "https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2023/11/20231102---PM-AI-Summit",
+      "kind": "page",
+      "policyIds": [
+        "bletchley-declaration-on-ai-safety"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20250404003318/https://www.mfa.gov.sg/Newsroom/Press-Statements-Transcripts-and-Photos/2023/11/20231102---PM-AI-Summit",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 252901,
+          "rawSha256": "520ba5e693f6d252193ce66cd39a5d581fe5858cf4a22e767847a2b357c53af9",
+          "textSha256": "53da31f56249eef60bf60fd0709b2c55d01211cfec1f102862df5c3fcd7102ef",
+          "textChars": 1911,
+          "file": "mfa.gov.sg-a06e61889d/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mindef.gov.sg-0825b718e7",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/10sep24_nr/",
+      "kind": "page",
+      "policyIds": [
+        "responsible-ai-in-the-military-domain-reaim-seoul-summit"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260612182148/https://www.mindef.gov.sg/news-and-events/latest-releases/10sep24_nr/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 289715,
+          "rawSha256": "2ae51292e1d6b89b843a4dc50d42d110fb33491a34a06805fb062cf69c480edc",
+          "textSha256": "5f758c667517911f0bceb28f400a6f6eb07a06507afd0882dee550b20ab8ad08",
+          "textChars": 3196,
+          "file": "mindef.gov.sg-0825b718e7/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "mindef.gov.sg-fd6a753b9c",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct22_speech",
+      "kind": "page",
+      "policyIds": [
+        "saf-digital-and-intelligence-service-fourth-service"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260704064153/https://www.mindef.gov.sg/news-and-events/latest-releases/28oct22_speech/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 304079,
+          "rawSha256": "1af8aa61e7516953a06cb2a696a51455558902645a7f93d8d5daa31020d534d4",
+          "textSha256": "5f81a18d63fe8a47a51aa185c4487a051e4c6541c9b766a4cd0506fbea99c6d2",
+          "textChars": 6329,
+          "file": "mindef.gov.sg-fd6a753b9c/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "moh.gov.sg-3dd4e6da47",
+      "url": "https://www.moh.gov.sg/licensing-and-regulation/artificial-intelligence-in-healthcare",
+      "kind": "page",
+      "policyIds": [
+        "ai-in-healthcare-guidelines-aihgle"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20240812125559/https://www.moh.gov.sg/licensing-and-regulation/artificial-intelligence-in-healthcare",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 447596,
+          "rawSha256": "5c1e981e23a684d1883f64f9c1942fdec25115cfbcef4fcdaffbc1dcfcc97c01",
+          "textSha256": "7e00936ad08a9f26070f6ae3d376047e84bb0ed62e6f8744ba783acde0213037",
+          "textChars": 9684,
+          "file": "moh.gov.sg-3dd4e6da47/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "nrf.gov.sg-ae6d3284e1",
+      "url": "https://www.nrf.gov.sg/",
+      "kind": "page",
+      "policyIds": [
+        "research-innovation-and-enterprise-2025-plan"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261215032942/https://www.nrf.gov.sg/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 262364,
+          "rawSha256": "f08e3cf12ac202b5b1a72e3597bea3ebe8fecb597731532cfcfa8d04c004318c",
+          "textSha256": "25f718120c58033aa052f1eef27f04a6fa07845c68569531c92e1612019e6b86",
+          "textChars": 2409,
+          "file": "nrf.gov.sg-ae6d3284e1/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "openai.com-b8c4870d9e",
+      "url": "https://openai.com/index/introducing-openai-for-singapore/",
+      "kind": "page",
+      "policyIds": [
+        "openai-for-singapore-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261208185808/https://openai.com/index/introducing-openai-for-singapore/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 357295,
+          "rawSha256": "26ae69e231de895bc8f3c6d72178ee8d28422ca73979eddb3e50ad14ed15bc95",
+          "textSha256": "11fe32f6d564ed466546027a42896e7a55dd9f8d09e8cd174487ccd1a29906f4",
+          "textChars": 5530,
+          "file": null
+        }
+      ]
+    },
+    {
+      "key": "pdpc.gov.sg-368d7e479b",
+      "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-ai-recommendation-and-decision-systems",
+      "kind": "page",
+      "policyIds": [
+        "pdpc-advisory-guidelines-on-use-of-personal-data-in-ai"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261010081421/https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-ai-recommendation-and-decision-systems",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 191557,
+          "rawSha256": "eedd6624cadff2ccea92508778d40f0e2707418db37f602da23f100e5936daad",
+          "textSha256": "038a23c4b478c3409921318b037df404fa97e7157690bbbf63813354e8596372",
+          "textChars": 1326,
+          "file": "pdpc.gov.sg-368d7e479b/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "pdpc.gov.sg-5c37170250",
+      "url": "https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act",
+      "kind": "page",
+      "policyIds": [
+        "personal-data-protection-act-pdpa"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261202215829/https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 58470,
+          "rawSha256": "f4b371bff60c28c6116a1c07cfa7da4d67b1e345f5d9820e00ede8c3784ed3f1",
+          "textSha256": "cf12715c9c87135696aec9b2f250c7286b4bbcdb90472154fdd0055519300979",
+          "textChars": 3692,
+          "file": "pdpc.gov.sg-5c37170250/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "pdpc.gov.sg-6ef8efdf42",
+      "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-generative-ai",
+      "kind": "page",
+      "policyIds": [
+        "pdpc-advisory-guidelines-personal-data-in-generative-ai-2026"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261217024842/https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-generative-ai",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 188913,
+          "rawSha256": "b5e83ff90478dc79889f398159cc3d97fa2b8b227af159bbfed123f3415139ae",
+          "textSha256": "dcb5ffe8324fce1aae8f6804a8aafcdbf65c38d81bb2595b006f696e9d4aa817",
+          "textChars": 1068,
+          "file": "pdpc.gov.sg-6ef8efdf42/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "pdpc.gov.sg-a34c34b014",
+      "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/resource-for-organisation/ai/sgmodelaigovframework2.pdf",
+      "kind": "pdf",
+      "policyIds": [
+        "model-ai-governance-framework"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261209000051/https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/resource-for-organisation/ai/sgmodelaigovframework2.pdf",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 1543277,
+          "rawSha256": "f2d199c826207a259c1c67b8379c0e2b0028fecf142129df9bf16447abcfb2d4",
+          "textSha256": "4fe41547f5725f0bad2a242b47361f245a3a345cbb848d13727d6807ba49c9db",
+          "textChars": 111372,
+          "file": "pdpc.gov.sg-a34c34b014/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "pdpc.gov.sg-ed35127012",
+      "url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework",
+      "kind": "page",
+      "policyIds": [
+        "model-ai-governance-framework"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261120093350/https://www.pdpc.gov.sg/Help-and-Resources/2020/01/Model-AI-Governance-Framework",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 204965,
+          "rawSha256": "12d24d1eacd9a6019317ace6e84bbd429f04b6ef7b5aee71431eaf8e447b0435",
+          "textSha256": "0b2be455373b203cd5f2a86aeb8a3acca6981d0b4776e077dfad9244c57e047b",
+          "textChars": 12246,
+          "file": "pdpc.gov.sg-ed35127012/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "pmo.gov.sg-816b38912b",
+      "url": "https://www.pmo.gov.sg/Newsroom/transcript-prime-minister-lee-hsien-loongs-speech-smart-nation-launch-24-november",
+      "kind": "page",
+      "policyIds": [
+        "smart-nation-initiative"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261125152451/https://www.pmo.gov.sg/newsroom/transcript-prime-minister-lee-hsien-loongs-speech-smart-nation-launch-24-november/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 330047,
+          "rawSha256": "e289f8890ddb291a2f8db4d6aef5a7a593127a03685b7a2b3402e233b4484d3a",
+          "textSha256": "1bd7d87a25e0dfc916cabb2c7298beb11b0b6c8fe337bb2590bf759912c48f41",
+          "textChars": 26091,
+          "file": "pmo.gov.sg-816b38912b/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "scai.gov.sg-a5305918b2",
+      "url": "https://www.scai.gov.sg/2025/scai2025-report",
+      "kind": "page",
+      "policyIds": [
+        "singapore-consensus-on-global-ai-safety-research-priorities"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261204042748/https://www.scai.gov.sg/2025/scai2025-report/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 385039,
+          "rawSha256": "b889d6e0dfb04f79600558c443f3ddadcfb0b472b8224d4570a33f2e2ed17d06",
+          "textSha256": "97dd4b43b5b2832c50f0d72e5797490551ea22d40f2fdaaa07a37c9f957e7f7c",
+          "textChars": 1967,
+          "file": "scai.gov.sg-a5305918b2/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "singaporebudget.gov.sg-20b2eb504a",
+      "url": "https://www.singaporebudget.gov.sg/",
+      "kind": "page",
+      "policyIds": [
+        "budget-2025-ai-related-measures"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261112050258/https://www.singaporebudget.gov.sg/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 93363,
+          "rawSha256": "f3265f94b0f84c6556fbb800a9f27361f220edef0adbe456a257f3f0c88be6aa",
+          "textSha256": "360e9d74778d92daef1646412d99526ca69d2b8f0c183ea25630de89903cc8a4",
+          "textChars": 870,
+          "file": "singaporebudget.gov.sg-20b2eb504a/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "singaporebudget.gov.sg-8ab59af1aa",
+      "url": "https://www.singaporebudget.gov.sg/budget-speech/budget-statement/c-harness-ai-as-a-strategic-advantage",
+      "kind": "page",
+      "policyIds": [
+        "budget-2026-national-ai-acceleration"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261020060234/https://www.singaporebudget.gov.sg/budget-speech/budget-statement/c-harness-ai-as-a-strategic-advantage",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 175518,
+          "rawSha256": "abd2cf5b620b2f79f063baf7334a371c72ef4ba5702c8162a591bdf07e74fc74",
+          "textSha256": "5b64c6f69331d5805452301b8cf18a9458e0c0c88ac23a48115bd52ddeaee01d",
+          "textChars": 11785,
+          "file": "singaporebudget.gov.sg-8ab59af1aa/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "smartnation.gov.sg-0287e3bb3a",
+      "url": "https://www.smartnation.gov.sg/about/our-goals/goals-of-smart-nation/",
+      "kind": "page",
+      "policyIds": [
+        "goals-of-smart-nation-20"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261126022212/https://www.smartnation.gov.sg/about/our-goals/goals-of-smart-nation/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 238334,
+          "rawSha256": "3c7aafd6c4e4c8abfcce2c62912e20ba8e92f6c7c96de17cca44a8f3909592de",
+          "textSha256": "b58ae72d032819c9cbb03efb1e2fe3b74f328d0f474f502b2f7e60b9d1f95d10",
+          "textChars": 989,
+          "file": "smartnation.gov.sg-0287e3bb3a/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "smartnation.gov.sg-7ba428ca68",
+      "url": "https://www.smartnation.gov.sg/initiatives/national-ai-strategy/",
+      "kind": "page",
+      "policyIds": [
+        "national-ai-strategy-20-nais-20",
+        "smart-nation-20",
+        "national-ai-strategy-nais-10"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261209195716/https://www.smartnation.gov.sg/initiatives/national-ai-strategy/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 339973,
+          "rawSha256": "6c1911c7d26995a15052c497778c15fa105c00c4cdee33f1147d2934ca96755d",
+          "textSha256": "8db74381096ec398c9b2da6046491fd21688d3e9864704c6319449a82fe354da",
+          "textChars": 5912,
+          "file": "smartnation.gov.sg-7ba428ca68/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "smartnation.gov.sg-85c150addc",
+      "url": "https://www.smartnation.gov.sg/about/our-vision/smart-nation-vision/",
+      "kind": "page",
+      "policyIds": [
+        "smart-nation-initiative"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261211163248/https://www.smartnation.gov.sg/about/our-vision/smart-nation-vision/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 243802,
+          "rawSha256": "d03a1887392943131cf6011d2fe5542974bcb73841c897490822a1901dad9524",
+          "textSha256": "e916e2ce6fd28fc6554005c9444352d7158a3784d72849cf9d44b30898311fec",
+          "textChars": 2345,
+          "file": "smartnation.gov.sg-85c150addc/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "smartnation.gov.sg-eb1abd4a45",
+      "url": "https://www.smartnation.gov.sg/initiatives/national-ai-missions/",
+      "kind": "page",
+      "policyIds": [
+        "national-ai-missions"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261126123852/https://www.smartnation.gov.sg/initiatives/national-ai-missions/",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 410043,
+          "rawSha256": "1daf563013ae8839299e2b58dab4f409a2fbf8b6edf670fa890c95a508bfcf9b",
+          "textSha256": "aac1dd2a1677a7b2fef9c3b3568296c3d7bf4c0d2e5dea19eb83b376c5bf5dc8",
+          "textChars": 15610,
+          "file": "smartnation.gov.sg-eb1abd4a45/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "sso.agc.gov.sg-209b3e2270",
+      "url": "https://sso.agc.gov.sg/Act/RTA1961?ProvIds=P1A6C-#pr6C-",
+      "kind": "page",
+      "policyIds": [
+        "road-traffic-act-autonomous-vehicles"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": null,
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 202,
+          "contentType": "text/html",
+          "bytes": 0,
+          "rawSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "textSha256": "e3dff276a0da613b9f6425076b8e1c63fed24612c8984187ce08110852ebf156",
+          "textChars": 21534,
+          "file": "sso.agc.gov.sg-209b3e2270/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "sso.agc.gov.sg-af14a0d815",
+      "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=P14-#pr244-",
+      "kind": "page",
+      "policyIds": [
+        "copyright-act-2021-section-244-computational-data-analysis-exception"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20260502112859/https://sso.agc.gov.sg/Act/CA2021?ProvIds=P14-",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 202,
+          "contentType": "text/html",
+          "bytes": 0,
+          "rawSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "textSha256": "a307509dcd1bff24fc0b2cf97a402a8118c93665bce4b5a9a903e83d0c87bd2f",
+          "textChars": 46445,
+          "file": "sso.agc.gov.sg-af14a0d815/2026-12-19.txt"
+        }
+      ]
+    },
+    {
+      "key": "straitstimes.com-5588983256",
+      "url": "https://www.straitstimes.com/singapore/politics/ai-genetic-screening-and-flexible-financing-to-bolster-preventive-medicine-for-super-aged-spore-ong",
+      "kind": "page",
+      "policyIds": [
+        "moh-committee-of-supply-2026-healthcare-ai-medisave-reform"
+      ],
+      "lastCheckedAt": "2026-12-19",
+      "lastError": null,
+      "waybackUrl": "https://web.archive.org/web/20261207091733/https://www.straitstimes.com/singapore/politics/ai-genetic-screening-and-flexible-financing-to-bolster-preventive-medicine-for-super-aged-spore-ong",
+      "versions": [
+        {
+          "fetchedAt": "2026-12-19",
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "bytes": 177675,
+          "rawSha256": "bec871b3ada54e87633a28a0c4f57708512cf05fdf50aed2fc20c8e7bf694b78",
+          "textSha256": "20a69607646539dc877eee5810618e5f0fdc27f6810254a8673a8f84fd57525d",
+          "textChars": 11819,
+          "file": null
+        }
+      ]
+    }
+  ]
+}

@@ -38,7 +38,7 @@ interface OgTarget {
 }
 
 const targets: OgTarget[] = [
-  { name: 'home', title: "Singapore's AI strategy,", subtitle: 'tracked from the source.' },
+  { name: 'home', title: 'How Singapore responds to AI', subtitle: 'A long-term record: what the government said, did, and what changed.' },
   ...dimensions.map((d) => ({
     name: d.id,
     title: d.kind === 'quantified' ? (d.headlineEn ?? d.headline) : (d.badgeEn ?? d.badge),
@@ -49,23 +49,20 @@ const targets: OgTarget[] = [
 function svgFor(t: OgTarget): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="630" fill="#F8F3EA"/>
-  <circle cx="1040" cy="80" r="240" fill="#D80D32" fill-opacity="0.08"/>
-  <circle cx="114" cy="520" r="220" fill="#0F172A" fill-opacity="0.05"/>
-  <path d="M822 98C936 129 1020 208 1074 333C1129 462 1047 551 908 521C790 496 717 405 681 297C645 190 708 67 822 98Z" fill="#D80D32" fill-opacity="0.1"/>
-  <rect x="72" y="72" width="1056" height="486" rx="36" fill="#FFFDF9" stroke="#E5DDD2" stroke-width="2"/>
-  <image href="${logoDataUrl}" x="104" y="104" width="92" height="92"/>
-  <text x="224" y="138" fill="#D80D32" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="7">SGAI.MD</text>
-  <text x="224" y="183" fill="#0F172A" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Singapore AI Observatory</text>
-  <line x1="104" y1="238" x2="1096" y2="238" stroke="#E5DDD2" stroke-width="2"/>
-  <text x="104" y="324" fill="#0F172A" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">
-    <tspan x="104" dy="0">${t.title}</tspan>
+  <rect width="1200" height="630" fill="#FCFCFA"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#C8102E"/>
+  <image href="${logoDataUrl}" x="96" y="96" width="72" height="72"/>
+  <text x="192" y="128" fill="#1A1A1A" font-family="'Source Serif 4', 'Noto Serif', Georgia, serif" font-size="34" font-weight="700">sgai</text>
+  <text x="192" y="160" fill="#6B6B6B" font-family="Arial, Helvetica, sans-serif" font-size="22">Singapore AI Observatory</text>
+  <line x1="96" y1="222" x2="1104" y2="222" stroke="#E4E2DC" stroke-width="2"/>
+  <text x="96" y="322" fill="#1A1A1A" font-family="'Source Serif 4', 'Noto Serif', Georgia, serif" font-size="64" font-weight="700">
+    <tspan x="96" dy="0">${t.title}</tspan>
   </text>
-  <text x="104" y="404" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="500">
-    <tspan x="104" dy="0">${t.subtitle}</tspan>
+  <text x="96" y="392" fill="#4A4A4A" font-family="Arial, Helvetica, sans-serif" font-size="30">
+    <tspan x="96" dy="0">${t.subtitle}</tspan>
   </text>
-  <text x="104" y="504" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="500">
-    <tspan x="104" dy="0">sgai.md — policies · debates · levers · ecosystem signals</tspan>
+  <text x="96" y="540" fill="#8A8A8A" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    <tspan x="96" dy="0">sgai.md · Parliament · Policy · Data · Annual review</tspan>
   </text>
 </svg>`;
 }

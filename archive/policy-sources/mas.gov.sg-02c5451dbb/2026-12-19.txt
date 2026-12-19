@@ -1,0 +1,34 @@
+Source: https://www.mas.gov.sg/schemes-and-initiatives/project-mindforge
+Fetched: 2026-12-19
+Policies: project-mindforge-genai-risk-framework-for-financial-sector
+Raw sha256: 89a9f9e57babf3ce6ff13040aebaf720df6b7a842db03c72da55999d2c1a2d6e
+
+Decrease font size
+Increase font size
+Print this page
+Schemes and Initiatives
+Published Date: 13 November 2025
+Project MindForge
+Project MindForge is a collaborative industry initiative led by the Monetary Authority of Singapore (MAS) and delivered cooperatively by a consortium of FIs across the banking, insurance and capital market sectors, supported by consulting and technology partners and industry associations.
+Phase 1
+In phase one, the consortium has developed a Gen AI risk framework. The framework will enable financial institutions to use Gen AI in a responsible manner. A platform-agnostic Gen AI reference architecture was also developed, providing a list of the building blocks and components that organisations can use to create robust enterprise-level Gen AI technology capabilities.
+The MindForge Phase 1 consortium members include:
+- Banks: DBS Bank, OCBC Bank, United Overseas Bank Limited, Standard Chartered Bank, Citi Singapore and HSBC
+- Industry associations: ABS
+- Technology and consulting partners: Accenture, Google Cloud and Microsoft
+In Phase 1, the consortium produced a whitepaper outlining the risk framework:
+- The executive summary (1.58 MB) of this whitepaper was released on 15 November 2023.
+- The full white paper can be found by this link: Emerging Risks and Opportunities of Generative AI for Banks (1.21 MB) .
+Phase 2
+Project MindForge phase two’s scope expanded beyond banking to include insurance and asset management sectors. The scope broadened from Generative AI to cover traditional AI, Generative AI, and Agentic AI technologies.
+The MindForge Phase 2 consortium members include:
+- Banks: Citi, DBS, GXS, HSBC, Julius Baer, Maybank, MUFG Bank, OCBC, SMBC, Standard Chartered Bank, UBS, and UOB
+- Insurers: AIA, Great Eastern Life, HSBC Life, Income Insurance, Manulife, MSIG, Munich Re, and Prudential
+- Capital market firms: BlackRock, Eastspring Investments, GIC, and State Street
+- Industry associations: ABS, GIA, IMAS, LIA, and SFA
+- Technology and consulting partners: Accenture, AWS, Google Cloud, Microsoft and Nvidia
+In Phase two, the consortium produced the Artificial Intelligence (AI) Risk Management Toolkit, featuring the following publications:
+- AI Risk Management Executive Handbook (4.97 MB) - Strategic considerations and implementation practices
+- AI Risk Management Operationalisation Handbook (1.74 MB) - Detailed operational guidance and examples
+- AI Risk Management Implementation Examples (3.63 MB) - Case studies from financial institutions
+The handbooks aim to serve as a companion guide for financial institutions implementing AI Risk Management in their organisation and will be updated according to relevant MAS’ guidelines.

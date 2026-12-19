@@ -1,11 +1,13 @@
 ---
 import { getLangFromPath, t } from '~/i18n';
+import mark from '~/assets/favicons/favicon.svg';
 
 const lang = getLangFromPath(new URL(Astro.url).pathname);
 const siteName = t(lang, 'siteName');
 ---
 
-<span class="inline-flex min-w-0 items-baseline gap-2 whitespace-nowrap">
+<span class="inline-flex min-w-0 items-center gap-2 whitespace-nowrap">
+  <img src={mark.src} width="26" height="26" alt="" class="h-[26px] w-[26px] shrink-0" />
   <span class="font-serif text-xl font-semibold tracking-tight text-gray-900 dark:text-white">sgai</span>
   <span class="hidden truncate text-sm text-muted sm:inline">{siteName}</span>
 </span>

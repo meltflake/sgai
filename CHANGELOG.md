@@ -4,6 +4,34 @@
 
 ---
 
+## 0.31.0 — 2026-12-19
+
+### 新增：logo 和图标
+
+- **logo**：朱红方印，白色衬线小写 “sg”，字体是站内标题用的 Source Serif 4，转成路径，不依赖字体文件。页头 logo 改为“方印 + sgai + 站名”。
+- **图标**：`favicon.svg`、`favicon.ico`（16、32、48）、`favicon-32.png`、`apple-touch-icon.png`（180，满版方形）、`icon-192.png`、`icon-512.png` 全部换成新 logo。浏览器主题色和 `mask-icon` 改为朱红 `#c8102e`，`manifest.json` 背景色改为页面底色。
+- **分享图**：`og-default.png`、首页和六个仪表盘维度的分享图改为新版式：纸白底、顶部朱红细条、新 logo。首页分享图文字改为新定位 “How Singapore responds to AI”。
+
+### 新增：政策原文存档
+
+- 新脚本 `scripts/archive/policy-sources.ts` 抓取 `policies.ts` 里每个 `sourceUrl` 和 `pdfUrl`，提取纯文本，存到 `archive/policy-sources/<来源>/<日期>.txt`。只在文本变化时存新版本，多年后形成每份文件的版本记录。
+- `archive/policy-sources/manifest.json` 记录每个网址的抓取日期、原始文件 sha256、文本 sha256 和最近的 Wayback Machine 快照。原始 PDF 不入库。
+- 首次运行检查了 57 个网址：55 个政府和官方机构网址存了全文；新闻网站和公司网站各 1 个，只记哈希和 Wayback 链接，不存全文（仓库公开，这类内容有版权）。IMDA、PDPC 等网站要运行脚本才显示正文，脚本用无头浏览器读取。
+- 每月运行一次，登记在 `scripts/refresh/registry.json` 的 `policy-sources`。有新版本才开 PR。
+
+### 补录：2026 年 11 月 3–4 日国会会期
+
+- 新增 11 条 AI 相关辩论：智能体 AI 安全与保证、自主 AI 事件通报、AI 代理跨设备自我复制、关键 AI 能力的本地运营、数码政府学院成效、初级科技岗位招聘、监控 AI 输出的精神疲劳、警方口供的 AI 翻译、PHP2Shell 漏洞、自动驾驶巴士 400 路和 191 路、自动驾驶车与拥车证。
+- `DEBATE_STATS` 250 → 261，README 和 `skill/url-map.json` 同步。
+- 起草脚本 `scripts/hansard/ingest-debates.ts` 不再生成日文和韩文字段。
+
+### 修正
+
+- MAS 两个链接已失效（404）：Project MindForge 改链到 MAS 的项目页；“AI 风险管理指引”改链到 2024 年 12 月的信息文件。
+- 后一条记录的内容有误。MAS 2024 年 12 月发布的是 AI 模型风险管理信息文件，整理银行的良好实践，不是强制性的监管要求。`policies.ts`、`legal-ai.ts`、`levers.ts` 三处的标题、摘要和说明已按原文改正。
+
+---
+
 ## 0.30.0 — 2026-12-18
 
 ### 重构：网站改为一份长期记录

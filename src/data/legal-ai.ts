@@ -369,33 +369,34 @@ export const sections: LegalSection[] = [
         sourceUrl: 'https://www.judiciary.gov.sg/news-and-resources/news',
       },
       {
-        title: 'MAS AI 风险管理指引',
+        title: 'MAS AI 模型风险管理信息文件',
         topicIds: ['finance', 'governance-regulation'],
         titleKo: 'MAS AI 위험 관리 지침',
         titleJa: 'MAS AI リスク管理ガイドライン',
-        titleEn: 'AI Risk Management Guidelines for Banks',
+        titleEn: 'MAS Information Paper on AI Model Risk Management',
         date: '2024-12',
         authority: 'MAS',
         authorityEn: 'Monetary Authority of Singapore (MAS)',
         authorityUrl: 'https://www.mas.gov.sg/',
         scope: 'governance',
-        status: '已生效',
+        status: '已颁布',
         statusKo: '시행 중',
         statusJa: '既に発効しています。',
-        statusEn: 'In force',
-        summary: '金融业 AI 模型风险管理的正式监管期望书——全球首批专门针对银行业 AI 的监管文件。',
+        statusEn: 'Issued',
+        summary: 'MAS 检查银行的 AI 模型风险管理后，整理出良好实践，鼓励金融机构参考。不是强制规定。',
         summaryKo: '금융업 AI 모델 위험 관리를 위한 정식 규제 기대서—은행업 AI를 위한 세계 최초의 규제 문서입니다.',
         summaryJa: '金融業の AI モデルリスク管理に関する正式な規制期待書――世界初の銀行業 AI に特化した規制文書。',
         summaryEn:
-          'Formal supervisory expectations for AI model risk management in financial services — among the first dedicated banking-AI regulations globally.',
-        body: 'MAS 把 FEAT (2018) → Veritas (2021) → MindForge (2024) 多年实践累积的经验固化为正式监管期望书。覆盖：模型治理、第三方 AI 风险、模型监控、人在回路、事件应对与责任。配套 BuildFin.ai 平台让被监管机构能持续测试和报告。这是全球首批专门针对银行业 AI 的监管文件，比欧盟 AI Act 金融条款落地更快。',
+          'Good practices for AI model risk management that MAS saw in its 2024 review of banks. Financial institutions are encouraged to use them. Not a binding rule.',
+        body: 'MAS 于 2024 年中对银行的 AI（含生成式 AI）模型风险管理做了专题检查，2024 年 12 月 5 日发布信息文件。内容分三部分：治理与监督，关键风险管理系统与流程，AI 的开发与部署。MAS 鼓励所有金融机构参考这些做法。文件不是强制性的监管要求。',
         bodyKo:
           'MAS는 FEAT (2018) → Veritas (2021) → MindForge (2024)의 다년간 실무 경험을 정식 규제 기대서로 체계화했습니다. 모델 거버넌스, 제3자 AI 위험, 모델 모니터링, 인간-루프, 사건 대응 및 책임을 포함합니다. 함께 제공되는 BuildFin.ai 플랫폼을 통해 감시 기관들은 지속적으로 테스트 및 보고할 수 있습니다. 이는 은행업 AI를 위한 세계 최초의 규제 문서로, EU의 AI Act 금융 조항보다 더 빨리 시행됩니다.',
         bodyJa:
           'MASはFEAT (2018) → Veritas (2021) → MindForge (2024)の多年の実践蓄積経験を正式な規制期待書に固化させます。カバー範囲：モデル統治、第三者AIリスク、モデル監視、ループ内の人間、事件対応と責任。付属のBuildFin.aiプラットフォームにより、規制対象機関は継続的なテストと報告が可能になります。これはグローバル初の銀行業AI専門の規制文書であり、欧州AI Actの金融条項の実装より早いです。',
         bodyEn:
-          'MAS has codified the experience accumulated through FEAT (2018) → Veritas (2021) → MindForge (2024) into a formal set of supervisory expectations. Coverage spans model governance, third-party AI risk, model monitoring, human-in-the-loop, and incident response and accountability. The companion BuildFin.ai platform allows regulated institutions to continuously test and report. This is among the first dedicated banking-AI regulations in the world, landing earlier than the financial services provisions of the EU AI Act.',
-        sourceUrl: 'https://www.mas.gov.sg/regulation/notices/notice-fsm-n29',
+          'In mid-2024 MAS did a thematic review of how banks manage the risk of AI models, including generative AI. On 5 December 2024 it published an information paper with three parts: governance and oversight, key risk management systems and processes, and the development and deployment of AI. MAS encourages all financial institutions to use these practices. The paper is not a binding requirement.',
+        sourceUrl:
+          'https://www.mas.gov.sg/publications/monographs-or-information-paper/2024/artificial-intelligence-model-risk-management',
       },
       {
         title: 'CSA AI 系统安全指南',

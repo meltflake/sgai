@@ -1,0 +1,85 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/digital-trust-centre
+Fetched: 2026-12-19
+Policies: singapore-ai-safety-institute
+Raw sha256: 87c28458c2309c251e1c9883c889fac4be32f080feb4a780aa354fc30082ca91
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- Digital Trust Centre designated as Singapore's AISI
+Digital Trust Centre designated as Singapore’s AI Safety Institute
+SINGAPORE – 22 MAY 2024
+1. The Digital Trust Centre has been designated as
+Singapore’s AI Safety Institute (AISI).
+2. Singapore first set up the Digital Trust Centre (DTC) in June 2022 to lead
+Singapore’s research and development efforts for trust technologies. With an initial
+funding of S$50million, the Infocomm Media Development Authority (IMDA) had
+appointed Nanyang Technological University (NTU) to establish the DTC, led by
+Professor Lam Kwok Yan. The DTC would drive research and innovation of the trust
+technologies, enabling businesses to experiment with these technologies and
+assimilate them into operations, as well as deepening local capabilities by nurturing
+R&D talents in digital trust to strengthen Singapore’s status as a trusted hub in the
+digital economy. Areas of research focus included AI testing and privacy enhancing
+technologies.
+3. With the rapid development of AI and the increasing importance of AI safety,
+and building on the work DTC has been doing over the past two years, the Singapore
+AISI will work on addressing the gaps in global AI safety science, leveraging
+Singapore’s work in AI evaluation and testing. It will pull together Singapore’s research
+ecosystem, collaborate internationally with other AISIs to advance the sciences of AI
+safety and provide science-based input to our work in AI governance. The initial
+research areas are:
+- Testing & Evaluation
+- Safe Model Design, Development and Deployment
+- Content Assurance
+- Governance & Policy
+4. The Singapore AISI will work with other countries’ AI Safety Institutes to
+collectively address AI safety research. We are already in discussions with the US and
+UK AISIs to explore collaborations in AI safety, particularly around Generative AI
+(GenAI) evaluations.
+5. The designation of Singapore AISI is an extension of our ongoing efforts such
+as expanding AI Verify to test for GenAI safety, and also working with like-minded
+international partners to exchange insights and best practices in AI safety. At this
+year’s ASEAN Digital Ministers’ Meeting, chaired by Singapore, we launched the
+ASEAN Guide on AI Governance and Ethics, to help address our region’s AI safety
+needs in an interoperable and cohesive manner.
+Share:
+-
+-
+Issued by the Infocomm Media Development Authority
+About Infocomm Media Development Authority
+The Infocomm Media Development Authority (IMDA) leads Singapore’s digital
+transformation by developing a vibrant digital economy and an inclusive digital society.
+As Architects of Singapore’s Digital Future, we foster growth in Infocomm Technology
+and Media sectors in concert with progressive regulations, harnessing frontier
+technologies, and developing local talent and digital infrastructure ecosystems to
+establish Singapore as a digital metropolis.
+For more news and information, visit http://www.imda.gov.sg or follow IMDA on
+LinkedIn (IMDAsg) and Instagram (@imdasg).
+For media clarifications, please contact:
+(Ms) Brenda Tan
+Manager
+(Communications and Marketing)
+IMDA
+Email: media@imda.gov.sg
+(Ms) Tracy Won
+Deputy Director
+(Communications and Marketing)
+IMDA
+Email: media@imda.gov.sg
+Explore more
+Related Programmes
+10Gbps Nationwide Broadband Network (10G NBN) Grant Programme
+10Gbps Nationwide Broadband Network (10G NBN) Grant
+IMDA offers grants to support the development of Singapore's 10G Next-Generation Broadband Network, preparing the nation for...
+Seniors Go Digital Public Initiative
+Seniors Go Digital
+Together with a team of digital ambassadors, we are here to support the silver generation on their digital journeys. Making the...
+Wireless@SGx Setup Guide - iOS Non SIM User & Set Up Guide +1 - Public Initiative
+Wireless@SGx Setup Guide - iOS Non SIM
+For iOS devices without SIM cards, for instance, iPad.
+Connects to Wireless@SGx.
+View all programmes
+Stay tuned for our newsletter
+Subscribe now
