@@ -1,0 +1,80 @@
+---
+// /government-ai/ body. One block per government AI use that a Minister
+// described in Parliament: what it does, what was said about human review,
+// what was not disclosed, and the records.
+import { t, pickLocalized, type Lang } from '~/i18n';
+import RecordRows from '~/components/record/RecordRows.astro';
+import { govAiUses, type GovAiStatus } from '~/data/gov-ai-uses';
+import { resolveRecords } from '~/utils/guides';
+import { toRow } from '~/utils/record';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+type DictKey = Parameters<typeof t>[1];
+const STATUS_KEY: Record<GovAiStatus, DictKey> = {
+  'in-use': 'govAiStatusInUse',
+  trial: 'govAiStatusTrial',
+  'in-development': 'govAiStatusInDevelopment',
+  'not-used': 'govAiStatusNotUsed',
+  'no-ai': 'govAiStatusNoAi',
+};
+const STATUS_ORDER: GovAiStatus[] = ['in-use', 'trial', 'in-development', 'not-used', 'no-ai'];
+
+const text = <T extends object>(record: T, field: string) => pickLocalized<string>(record, field, lang) ?? '';
+const uses = [...govAiUses].sort((a, b) => (a.asOf < b.asOf ? 1 : a.asOf > b.asOf ? -1 : 0));
+const counts = STATUS_ORDER.map((status) => ({
+  status,
+  n: govAiUses.filter((u) => u.status === status).length,
+})).filter((c) => c.n > 0);
+const latest = uses[0]?.asOf;
+---
+
+<section class="obs-container pb-10 pt-12 md:pt-16">
+  <h1 class="t-h1">{t(lang, 'govAiTitle')}</h1>
+  <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{t(lang, 'govAiLead')}</p>
+  <p class="mt-4 max-w-2xl text-sm text-muted">{t(lang, 'govAiLimits')}</p>
+  <dl class="mt-10 flex flex-wrap gap-x-10 gap-y-6">
+    {
+      counts.map((c) => (
+        <div>
+          <dd class="t-stat">{c.n}</dd>
+          <dt class="mt-1 text-sm text-muted">{t(lang, STATUS_KEY[c.status])}</dt>
+        </div>
+      ))
+    }
+  </dl>
+  <p class="mt-6 text-sm text-muted">{t(lang, 'govAiLatest')}{latest}</p>
+</section>
+
+<section class="obs-container obs-section">
+  {
+    uses.map((u) => (
+      <article class="mb-14 scroll-mt-24" id={u.id}>
+        <h2 class="t-h3">{text(u, 'name')}</h2>
+        <p class="mt-2 text-sm text-muted">
+          {text(u, 'agency')} · {t(lang, STATUS_KEY[u.status])} · {t(lang, 'govAiAsOf')}
+          {u.asOf}
+        </p>
+        <p class="mt-4 max-w-2xl leading-relaxed">{text(u, 'what')}</p>
+        <dl class="mt-4 max-w-2xl">
+          <dt class="text-sm text-muted">{t(lang, 'govAiOversight')}</dt>
+          <dd class="mt-1 leading-relaxed">{text(u, 'oversight')}</dd>
+          {u.notDisclosed && (
+            <>
+              <dt class="mt-4 text-sm text-muted">{t(lang, 'govAiNotDisclosed')}</dt>
+              <dd class="mt-1 leading-relaxed">{text(u, 'notDisclosed')}</dd>
+            </>
+          )}
+        </dl>
+        <div class="mt-6">
+          <h3 class="text-sm text-muted">{t(lang, 'guideRecords')}</h3>
+          <RecordRows rows={resolveRecords(u.records, `gov-ai-uses/${u.id}`).map((e) => toRow(e, lang))} lang={lang} />
+        </div>
+      </article>
+    ))
+  }
+  <p class="max-w-2xl text-sm text-muted">{t(lang, 'guideCorrection')}</p>
+</section>

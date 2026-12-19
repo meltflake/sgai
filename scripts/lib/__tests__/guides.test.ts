@@ -51,3 +51,15 @@ test('record: enacted statutes without a policy record are in the done layer', (
   }
   assert.ok(laws.some((e) => e.key === 'law:digital-infrastructure-act-2026'));
 });
+
+test('gov-ai-uses: ids are unique and every record key resolves', async () => {
+  const { govAiUses } = await import('../../../src/data/gov-ai-uses');
+  const { resolveRecords } = await import('../../../src/utils/guides');
+  assert.equal(new Set(govAiUses.map((u) => u.id)).size, govAiUses.length);
+  for (const u of govAiUses) {
+    assert.ok(u.records.length > 0, u.id);
+    const entries = resolveRecords(u.records, u.id);
+    // asOf is the date of the newest cited answer.
+    assert.equal(u.asOf, entries[entries.length - 1].date, u.id);
+  }
+});

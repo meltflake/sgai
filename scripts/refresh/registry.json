@@ -118,6 +118,11 @@
   "editorialComment": "src/data/*.ts files with NO refresh pipeline that are legitimately human-edited or derived. coverage-audit treats these as accounted-for. Adding a new data file means either giving some pipeline a `targets` entry for it or adding it here with a reason.",
   "editorial": [
     {
+      "file": "src/data/gov-ai-uses.ts",
+      "reason": "政府 AI 用途清单，人工从国会答复整理；国会有新答复时手动追加或更新 asOf",
+      "owner": "editorial"
+    },
+    {
       "file": "src/data/guides.ts",
       "reason": "按问题读的入口页（创业者、居民），回答由人工对照记录写成；记录有新进展时手动更新并改 reviewedAt",
       "owner": "editorial"

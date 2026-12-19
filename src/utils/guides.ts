@@ -1,5 +1,5 @@
 // src/utils/guides.ts
-// Resolves the record keys of a guide into record entries. A key that does
+// Resolves the record keys of a guide or of a government AI use into record entries. A key that does
 // not resolve stops the build: a guide must never cite a record that the
 // site does not hold.
 
@@ -16,14 +16,18 @@ export function guideById(id: string): Guide | undefined {
   return guides.find((g) => g.id === id);
 }
 
-/** The record entries of one question, oldest first, so the reader sees the sequence of events. */
-export function questionRecords(q: GuideQuestion): RecordEntry[] {
-  const entries = q.records.map((key) => {
+/** Record keys to record entries, oldest first, so the reader sees the sequence of events. */
+export function resolveRecords(keys: string[], owner: string): RecordEntry[] {
+  const entries = keys.map((key) => {
     const e = byKey().get(key);
-    if (!e) throw new Error(`[guides] question "${q.id}" cites an unknown record key: ${key}`);
+    if (!e) throw new Error(`[records] "${owner}" cites an unknown record key: ${key}`);
     return e;
   });
   return entries.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+}
+
+export function questionRecords(q: GuideQuestion): RecordEntry[] {
+  return resolveRecords(q.records, `guides/${q.id}`);
 }
 
 export function questionCount(g: Guide): number {
