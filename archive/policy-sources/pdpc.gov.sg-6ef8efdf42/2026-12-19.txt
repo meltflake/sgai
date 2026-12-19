@@ -1,0 +1,20 @@
+Source: https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-generative-ai
+Fetched: 2026-12-19
+Policies: pdpc-advisory-guidelines-personal-data-in-generative-ai-2026
+Raw sha256: b5e83ff90478dc79889f398159cc3d97fa2b8b227af159bbfed123f3415139ae
+
+Be aware of scammers impersonating as PDPC officers and report any suspicious activities to the Police. Do not reveal personal information to unknown parties. You may call PDPC (6377 3131) to verify the identity of the alleged PDPC officer. For scam-related advice, visit www.scamshield.gov.sg .
+Close notifications
+These Advisory Guidelines provide guidance on:
+- How personal data can be collected and used to develop Generative AI models;
+- The allocation of data protection responsibilities across the Generative AI lifecycle; and
+- How individuals’ requests concerning the processing of their personal data for Generative AI should be handled.
+These Guidelines should be read in conjunction with the following two Advisory Guidelines:
+Advisory Guidelines on use of Personal Data in AI Recommendation and Decision Systems
+Advisory Guidelines on Key Concepts in the PDPA
+Advisory Guidelines on Use of Personal Data in Generative AI
+Guidance on how personal data can be used in Generative AI models and systems
+Access Document
+Share: - facebook
+- linkedin
+- whatsapp

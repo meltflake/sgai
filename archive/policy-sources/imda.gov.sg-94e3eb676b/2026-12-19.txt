@@ -1,0 +1,46 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-transparency-guidelines-to-help-consumers-use-generative-ai-chatbots-safely-and-responsibly
+Fetched: 2026-12-19
+Policies: imda-generative-ai-chatbot-transparency-guidelines-2026
+Raw sha256: 9a0705d78b48672430415c0edf130a087926ce190bad749643a2762c9312ff40
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- New Transparency Guidelines to help consumers use Generative AI Chatbots Safely and Responsibly
+New Transparency Guidelines to help consumers use Generative AI Chatbots Safely and Responsibly
+SINGAPORE – 20 JUL 2026
+1. New voluntary guidelines have been published by the Infocomm Media Development Authority (IMDA) to help consumers navigate the use of Generative AI (GenAI) Chatbots. As GenAI chatbots become embedded in everyday life, transparency is crucial as it allows users to understand what these applications can and cannot do, and how key risks are managed. The Transparency Guidelines for GenAI Chatbots, amongst the first of its kind in the world, aims to standardise how information is shared with the public, while creating a trusted ecosystem where users can engage GenAI with confidence, built on a foundation of transparency.
+2. The guidelines set out how GenAI chatbot deployers can provide meaningful transparency to consumers. They cover what information consumers may find relevant and how deployers can share it clearly, accessibly, and in a timely manner. The guidelines aim to:
+- Enable informed use — When users understand an application's capabilities and limitations, they can make better decisions, verify outputs where appropriate, and recognise when use may be inappropriate.
+- Standardise disclosure — A consistent framework helps users compare applications and find relevant information quickly, rather than navigating multiple documentation.
+- Enhance accountability — By stating their own safety commitments clearly, deployers have an opportunity to set a public standard for their chatbot’s safety and reliability, against which users can better understand and assess the service.
+Chatbot info card
+3. At the heart of the guidelines is a chatbot info card. This can take different forms, such as a dedicated information page or a disclosure document. Like a nutrition label or medicine label, it gives users a single, consolidated place to find essential information about the chatbot they are using. The info card is built around three straightforward principles.
+- Relevance — the info card should answer the questions users actually care about: what the chatbot can and cannot do, how reliable and safe it is, how their data is handled, and how to raise concerns or report issues.
+- Accessibility — the information should be written in plain language, easy to navigate, and easy to find.
+- Timeliness — the info card should remain up to date. Deployers are encouraged to publish it when the chatbot is made available to users and to update it when significant changes affect the chatbot’s capabilities, risks or safety policies.
+4. The guidelines were developed with input from industry, Government agencies and consumers. IMDA engaged a wide range of stakeholders, including major technology companies, enterprises with consumer-facing chatbots, public agencies and local chatbot users, to better understand current transparency practices, practical implementation considerations, and the information consumers would find useful. The guidelines seek to balance these perspectives by providing a practical framework to improve transparency in a way that is useful to consumers and realistic for chatbot deployers to implement.
+5. Organisations across the AI ecosystem have expressed support for greater transparency in AI deployments. Several organisations have also indicated that, over the next 12 months, these guidelines will provide a point of reference as they continually improve the transparency practices for their public-facing chatbots. These organisations recognise that meaningful transparency can help foster trust, improve user understanding and encourage responsible adoption of AI technologies. They include global AI companies such as Google (for the Gemini app), Meta as well as major AI deployers in Singapore, such as DBS, OCBC, Singapore Airlines and Synapxe.
+6. Sector regulators also recognise this effort. As AI adoption continues to accelerate in Singapore’s financial and healthcare sectors, the Monetary Authority of Singapore and the Ministry of Health have issued sector-specific guidance on responsible use of AI, namely the Proposed Guidelines on Artificial Intelligence Risk Management and the updated Artificial Intelligence in Healthcare Guidelines respectively, both of which emphasise transparency as an important principle. IMDA’s transparency guidelines complements these sector-specific guidance, particularly where organisations deploy GenAI chatbots.
+7. The Singapore public sector will also lead by example. Public sector agencies, including the National Library Board and Health Promotion Board, plan to take reference from the guidelines when providing information for their own public-facing chatbots.
+8. Taken together, the broad support from global AI companies, industry deployers, sector regulators and the public sector reflect a shared commitment to promoting responsible AI adoption and strengthening public confidence in AI innovation through greater transparency.
+9. More of what organisation have to say is available in the annex on Organisation Quotes (211.27KB) .
+10. The guidelines centre on GenAI chatbots as a starting point, given their scale, high consumer touchpoint, and growing societal concerns around data privacy, the safety of minors, and risks to mentally vulnerable users. Nonetheless, deployers can use the guidelines as a reference point when providing transparency for other GenAI applications. Sectoral regulators can also build on them to develop more specific transparency guidelines for applications in their sectors. More information on the Guidelines can be found here: https://go.gov.sg/transparency-guidelines
+11. These transparency guidelines mark a significant step in Singapore's efforts to build a trusted AI ecosystem. They provide practical guidance for chatbot deployers to communicate their capabilities, limitations and safety policies to users, while preserving flexibility for them to implement transparency measures in ways that fit their services and their users. As AI expands into sectors such as healthcare, education, and financial services, IMDA will work with sectoral regulators and other partners to extend and adapt these principles to address the unique transparency demands of different domains. Singapore remains committed to contributing to global efforts on AI transparency, working alongside international organisations and standards bodies to shift the conversation from model-level to application-level transparency — with the shared goal of an AI ecosystem that is innovative and worthy of public trust. This is in line with Singapore’s practical and balanced approach to AI Governance, where guardrails support trust while providing space for innovation.
+Share:
+-
+-
+Issued by Infocomm Media Development Authority
+About Infocomm Media Development Authority
+The Infocomm Media Development Authority (IMDA) leads Singapore’s digital transformation by developing a vibrant digital economy and an inclusive digital society. As Architects of Singapore’s Digital Future, we foster growth in Infocomm Technology and Media sectors in concert with progressive regulations, harnessing frontier technologies, and developing local talent and digital infrastructure ecosystems to establish Singapore as a digital metropolis.
+For more news and information, visit www.imda.gov.sg or follow IMDA on LinkedIn (IMDAsg), Facebook (IMDAsg) and Instagram (@imdasg).
+For media clarifications, please contact:
+(Ms) Sumita Sreedharan
+Manager
+(Communications and Marketing)
+IMDA
+Email: media@imda.gov.sg
+Stay tuned for our newsletter
+Subscribe now

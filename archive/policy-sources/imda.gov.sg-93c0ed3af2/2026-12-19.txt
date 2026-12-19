@@ -1,0 +1,51 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/imda-and-microsoft-commit-to-advancing-ai-safety-and-security
+Fetched: 2026-12-19
+Policies: imda-microsoft-ai-safety-security-mou-2026
+Raw sha256: 55725b913090c0d1ad3e9e16872e9b732e608b85ff36bf70533f9f95f9b3ff24
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- IMDA and Microsoft commit to advancing AI safety and security
+IMDA and Microsoft commit to advancing AI safety and security
+12 Jun 2026 | 3 mins read
+SINGAPORE – 12 JUN 2026
+1. The Infocomm Media Development Authority (IMDA) and Microsoft Corporation today signed a Memorandum of Understanding (MOU) to deepen collaboration on artificial intelligence safety and security. The partnership reflects both organisations' commitment to ensuring that AI development remains safe, secure, and trustworthy. The MOU was signed by Kiren Kumar, Deputy Chief Executive, IMDA and Natasha Crampton, Chief Responsible AI Officer, Microsoft.
+2. Under the MOU, IMDA and Microsoft will work together across three key areas.
+- Technical and research collaborations on AI safety and security
+The scope of the MOU will include joint research into agentic AI and the development of evaluation methods, tools, and benchmarks for AI models, including in the area of multilingual AI safety. It will also explore ways to strengthen societal resilience against broader trust and safety challenges posed by AI systems.
+- Facilitate information sharing on AI safety and security
+IMDA and Microsoft will exchange knowledge, best practices, governance frameworks, and research findings on AI safety and security. This information may be extended to relevant ecosystem partners where appropriate.
+- Develop a policy framework for trusted access to frontier AI models
+IMDA, the Singapore AI Safety Institute and Microsoft will work together, with participation from other Singapore government agencies to explore a framework for how governments and infrastructure operators can responsibly structure access to frontier AI models for purposes such as safety and security testing. This work will include the joint development of a white paper examining demand-side needs, including those of government agencies and infrastructure operators, and supply-side policy considerations for model providers.
+3. Such partnerships are essential as AI is moving faster than any single actor can manage alone. It is also in line with Singapore’s collaborative approach, where we partner with industry to collectively advance the science of AI safety and security even as the technology rapidly evolves. The goal is ultimately a trusted ecosystem which facilitates innovation while still ensuring safe and reliable development and deployment.
+Our collaboration on AI safety with Microsoft demonstrates how government and industry can partner together to drive and scale good governance for the public good. This goes beyond developing policy frameworks towards jointly building benchmarks, tools and other evaluation methods, concretely advancing the state of evaluation sciences in an area of increasing importance.
+Kiren Kumar
+Deputy Chief Executive
+IMDA
+Singapore is helping shape the global conversation on how AI can be developed and deployed safely, securely, and responsibly. Through this partnership with IMDA, we can combine government insight with Microsoft’s technical and operational experience to strengthen AI evaluation, address emerging risks, and build greater trust in advanced AI systems.
+Natasha Crampton
+Chief Responsible AI Officer
+Microsoft
+Share:
+-
+-
+Issued by Infocomm Media Development Authority
+About Infocomm Media Development Authority
+The Infocomm Media Development Authority (IMDA) leads Singapore’s digital transformation by developing a vibrant digital economy and an inclusive digital society. As Architects of Singapore’s Digital Future, we foster growth in Infocomm Technology and Media sectors in concert with progressive regulations, harnessing frontier technologies, and developing local talent and digital infrastructure ecosystems to establish Singapore as a digital metropolis.
+For more news and information, visit www.imda.gov.sg or follow IMDA on Facebook (IMDAsg) and Twitter (@IMDAsg).
+For media clarifications, please contact:
+(Ms) Sumita Sreedharan
+Manager
+(Communications and Marketing)
+IMDA
+Email: media@imda.gov.sg
+Simran Singh Sethi
+Director
+(Communications – ASEAN, Hong Kong & Taiwan)
+Microsoft
+Email: simsethi@microsoft.com
+Stay tuned for our newsletter
+Subscribe now

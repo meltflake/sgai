@@ -1,0 +1,23 @@
+Source: https://www.mas.gov.sg/publications/monographs-or-information-paper/2018/FEAT
+Fetched: 2026-12-19
+Policies: fairness-ethics-accountability-transparency-feat-principles
+Raw sha256: 0b189fcb4bc3422d542ca139ea4f9c91aa263f6638da641477e7757e6fe3f59f
+
+Decrease font size
+Increase font size
+Print this page
+Monographs/Information Papers
+Published Date: 12 November 2018
+Principles to Promote Fairness, Ethics, Accountability and Transparency (FEAT) in the Use of Artificial Intelligence and Data Analytics in Singapore’s Financial Sector
+This document provides firms offering financial products and services with a set of foundational principles on the responsible use of artificial intelligence and data analytics (AIDA). The Principles also help firms to strengthen internal governance around data management and use, fostering greater public confidence and trust in the use of AIDA.
+View Document
+Principles to Promote Fairness, Ethics, Accountability and Transparency (FEAT) in the Use of Artificial Intelligence and Data Analytics in Singapore’s Financial Sector
+(819 KB)
+Para 1.4 has been updated on 7 Feb 2019 to reflect PDPC&rsquo;s Model AI Governance Framework.
+-
+Jointly developed by industry members of the Guardian Tokenised Collateral Workgroup, the report sets out a common framework for addressing operational requirements across the collateral lifecycle, including eligibility, custody, valuation, return and enforcement. The framework supports industry efforts to move towards...
+-
+Developed by BLOOM industry members, the Field Guide sets out a common framework for understanding and implementing digital money arrangements across different institutional, technical and jurisdictional settings. By examining functions, structure, connectivity and controls across an end-to-end transaction, it provides...
+-
+Through Project Simbolon, the Deutsche Bundesbank and Monetary Authority of Singapore successfully tested cross-border EUR/SGD settlement across independent central bank test environments. The project explored the use of cryptographic proofs to enable each environment to verify that the necessary settlement conditions...
+View all publications

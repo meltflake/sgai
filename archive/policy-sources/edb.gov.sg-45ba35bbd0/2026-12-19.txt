@@ -1,0 +1,34 @@
+Source: https://www.edb.gov.sg/en/about-edb/media-releases-publications/four-data-centre-proposals-selected-as-part-of-second-data-centre.html
+Fetched: 2026-12-19
+Policies: dc-cfa2-200mw-allocation-2026
+Raw sha256: 16161050656e6b45e7d27feefee8e483edaf76b14078e14cedbc092a61710e96
+
+Four data centre proposals selected as part of second data centre - call for application (“DC-CFA2”)
+21 Aug 2026 • 1 min read
+The Singapore Economic Development Board (EDB) and the Infocomm Media Development Authority (IMDA) provisionally allocated 200 megawatts (MW) of new capacity to four data centre (DC) operators through the Second Data Centre – Call for Application (DC-CFA2) exercise.
+For information on the DC-CFA2 launched on 1 Dec 2025, you may refer to the publication here .
+Fact Sheet
+21 August 2026
+Download (158.6 KB)
+Topics
+Technology
+Related insights
+Technology
+From classroom to cutting-edge AI: How Microsoft is nurturing Singapore's next generation of talent
+10 Dec 2026 · 4 min read
+Technology
+From classroom to cutting-edge AI: How Microsoft is nurturing Singapore's next generation of talent
+10 Dec 2026 · 4 min read
+Technology
+The Smart Move: From quantum computing to AI – why global companies choose Singapore for international expansion
+04 Dec 2026 · 6 min read
+Technology
+The Smart Move: From quantum computing to AI – why global companies choose Singapore for international expansion
+04 Dec 2026 · 6 min read
+Technology
+Data centre 'building doctor': He keeps power, cooling systems running
+10 Nov 2026 · 6 min read
+Technology
+Data centre 'building doctor': He keeps power, cooling systems running
+10 Nov 2026 · 6 min read
+The latest business insights and news delivered to your inbox

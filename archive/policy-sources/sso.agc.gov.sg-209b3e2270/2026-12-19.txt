@@ -1,0 +1,1141 @@
+Source: https://sso.agc.gov.sg/Act/RTA1961?ProvIds=P1A6C-#pr6C-
+Fetched: 2026-12-19
+Policies: road-traffic-act-autonomous-vehicles
+Raw sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Road Traffic Act 1961 - Singapore Statutes Online
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+FAQs | Feedback
+A-
+A+
+Road Traffic Act 1961
+Status:
+Current version
+as at 19 Dec 2026
+Print
+Select the provisions you wish to print using the checkboxes and then click the relevant "Print"
+Select All
+Clear All
+Print - HTML
+Print - PDF
+Print - Word
+Road Traffic Act 1961
+Table of Contents
+Long Title
+1 Short title
+2 Interpretation
+Part 1 REGISTRATION AND LICENSING OF VEHICLES, ETC.
+Division 1 — General
+3 Vehicles to which this Part applies
+4 Classification of motor vehicles
+Division 2 — Use and construction of vehicles
+5 Prohibition of vehicles not complying with rules as to construction, etc.
+5A No riding of personal mobility devices, etc., on roads
+5B No riding of personal mobility device, etc., when towed by motor vehicle
+6 Rules as to use and construction of vehicles
+6A Alteration of fuel-measuring equipment
+6B Leaving Singapore in motor vehicle with altered fuel‑measuring equipment
+6C Trials and use of autonomous motor vehicles, etc.
+6D Exemptions and modified application of laws to approved trials and special uses
+6E Interfering with autonomous motor vehicle trial, etc.
+6F Motor vehicles to be installed with speed limiters, etc.
+7 Savings
+Division 3 — Registration, licensing and other duties relating to vehicles
+8 Definition of licence
+9 Appointment of Registrar, Deputy Registrar and assistant registrars
+10 Registration of vehicles
+10A Vehicles not to be registered without permits issued by Registrar
+10B Heavy vehicle not to be registered without valid vehicle parking certificate
+10C Selling de-registered vehicles, etc., for keeping or use on roads
+11 Charge of tax on vehicles
+11AA Vehicular emissions tax
+11A Restricted licences and supplementary licences
+11B Taxes and fees payable upon loss of exempt status
+12 Vehicles licensed outside Singapore
+13 Commencement and duration of licences
+14 (Repealed)
+15 Using and keeping of vehicle without licence
+16 Presumption as to use or keeping of vehicle
+17 Continuous liability for duty
+18 Suit for recovery of tax
+19 Issue and exhibition of licences
+20 Number of persons carried on vehicle
+21 Late application for licence
+22 Surrender of licences
+23 Vehicle destroyed, exported, etc.
+23A Duty of manufacturers and dealers to notify Registrar and owners of safety-related defects in vehicles
+24 Alteration of vehicle or of its use
+25 Visitors’ vehicles
+26 Registration and identification marks
+27 Cancellation of registration
+28 General licences
+28A Special purpose licences
+29 Offences in connection with licensing of vehicles
+29A Court may order offender to pay arrears of taxes
+30 Power to seize and sell vehicles for unpaid tax
+31 Limitation on bringing of proceedings for recovery of over‑payment of tax
+32 (Repealed)
+33 Exemptions or reduction of taxes, fees and levies
+33A (Repealed)
+33B (Repealed)
+34 Rules for purposes of this Part
+Part 1A ROAD-USER CHARGES
+34A Interpretation of this Part
+34B Levying of road-user charge
+34C Electronic or computerised or other charge collecting facilities
+34D Rules for purposes of this Part
+34E Registrar’s power of inspection and seizure, etc.
+Part 2 LICENSING OF DRIVERS AND RIDERS
+Division 1 — Driving of motor vehicles except test‑needed‑to‑ride‑on‑road vehicles
+34F Application of Division
+35 Licensing of drivers, etc.
+35AA Court to order forfeiture of vehicle for person driving motor vehicle without driving licence
+35A Power of Deputy Commissioner of Police to revoke driving licence
+35B Licensee may make representations against revocation of driving licence
+35C Surrender of driving licence
+36 Prescribed test of competence to drive for grant of driving licence
+37 Provisions as to physical fitness of applicants for driving licences
+38 Recognition of foreign driving licences and driving permits
+39 Production of driving licences
+40 Possession of driving licence belonging to another person
+41 (Repealed)
+42 Disqualification for offences
+42A Disqualification for failing to attend court
+42B Imprisonment during disqualification period
+43 Provisions as to disqualifications and suspensions
+44 Recording of particulars of convictions or disqualifications by Deputy Commissioner of Police
+45 Power of Deputy Commissioner of Police to suspend driving licence
+46 Licensee may make representations against suspension of driving licence
+47 Surrender and return of driving licence
+47A Effect of suspension of licence by Deputy Commissioner of Police
+47B Disqualification or suspension to continue in certain circumstances
+47C Immediate suspension of driving licence in certain circumstances
+47D Definition of serious injury
+47E Penalties for offences under sections 47(5) and 47C(7)
+47F Prohibition order against holders of foreign driving licences
+Division 2 — Competency test for riding test‑needed‑to‑ride‑on‑road vehicle on road
+47G Unauthorised riding of test‑needed‑to‑ride‑on‑road vehicle
+47H Grant of competency test certificate for road‑only PAB
+47I Validity of competency test certificate for road‑only PAB
+47J Unlawful use of competency test certificate for road‑only PAB
+47K Allowing untested rider, etc., on road
+47L Production of competency test certificate
+47M Production of false, etc., competency test certificate
+47N Power to seize competency test certificate
+Division 3 — Miscellaneous
+48 Rules for purposes of this Part
+49 Exemption
+Part 3 LICENSING OF DRIVING INSTRUCTORS AND DRIVING SCHOOLS
+50 Definition of driving instructor
+51 Licensing of driving instructors
+52 Application for instructor’s licence
+53 Revocation or suspension of instructor’s licence
+54 Licensing of driving school
+55 Application for driving school licence
+56 Cash deposit
+57 Revocation of driving school licence and forfeiture of deposit
+58 Notice to owner of driving school
+59 Refusal to grant or renew licence
+60 Appeal to Minister or Commissioner of Police
+61 Rules for purposes of this Part
+Part 4 GENERAL PROVISIONS RELATING TO ROAD TRAFFIC
+Division 1 — Provisions as to driving and offences in connection therewith
+62 Restriction on driving or riding by young persons
+62A Restriction on driving certain categories of heavy motor vehicles
+63 Rate of speed
+63A Purposeful endangerment using motor vehicle
+64 Reckless or dangerous driving
+65 Driving without due care and attention or reasonable consideration
+65AA Court to order forfeiture of motor vehicle for reckless or dangerous driving, etc.
+65A Collision of heavy motor vehicles and public service vehicles with buildings or structures
+65B Holding mobile communication device while driving
+66 (Repealed)
+67 Driving while under influence of drink, etc.
+67A Enhanced penalties for offenders with previous convictions under certain sections
+68 Being in charge of motor vehicle when under influence of drink, etc.
+69 Preliminary breath tests
+70 Provision of specimen for analysis
+71 How breath test or blood test is to be carried out
+71A Evidence in proceedings for offences under sections 67 and 68
+71B Deputy Commissioner of Police may require registered medical practitioner to send blood specimen for laboratory test
+72 Interpretation of sections 67 to 71B, etc.
+73 Pillion riding
+74 Drivers and pillion riders of motor cycles to wear protective helmets
+75 Wearing of seat belts
+76 Sale of seat belts
+77 Requirements as to employment of drivers and attendants
+78 Restriction on number of trailers drawn
+79 Offence for driving heavy motor vehicle without police escort
+80 (Repealed)
+81 Duty to give information
+82 Amendment of Third Schedule
+83 Liability of owner of vehicle for specified offence
+Division 2 — Accidents
+84 Duty to stop in case of accident
+85 Inquiry into accident
+Division 3 — Miscellaneous
+86 Power of Authority to authorise carriage of greater weights on specified roads
+87 Power to order production of vehicle and licence
+88 Fee for inspection of vehicle
+89 Rules prescribing fees
+90 Test of satisfactory condition of vehicle
+91 Vehicle without test certificate cannot be used
+92 Power to inspect premises
+93 Power to examine vehicles
+94 Weighing of vehicles
+95 Power to seize vehicles
+95A Power to immobilise or seize and detain vehicle belonging to person against whom warrant of arrest is in force
+95B Forfeiture by Authority of seized non‑compliant power‑assisted bicycles and other vehicles
+96 Taking of motor vehicle without owner’s consent
+97 Restriction on persons taking hold of motor vehicle in motion
+98 Application to vehicles belonging to Government and armed forces
+Part 5 PUBLIC SERVICE VEHICLES
+99 Application of this Part
+100 Classification and descriptions of public service vehicles
+101 Prohibition of use of unlicensed public service vehicles
+101A Advertising unlawful ride-hail service
+101B Power to issue directions against advertisement of unlawful ride‑hail service
+102 Issue of public service vehicle licences
+102A Modification of public service vehicle licence conditions
+102B Appeal to Minister
+103 Maximum number of new public service vehicle licences
+104 Transfer of public service vehicle licences
+105 Markings of public service vehicles
+106 Rates of hire
+107 Responsibility of owner of public service vehicles
+108 Revocation and suspension of licences
+109 Public stands
+110 Vocational licences
+110A General suspension of participating bookable drivers
+110B Interpretation of sections 110A and 111
+111 Rules for purposes of this Part
+Part 6 PROVISIONS AS TO USE OF HIGHWAYS
+112 Issue by Minister of highway code for guidance of users of roads
+113 Power to restrict use of vehicles on specified roads
+114 Traffic regulation on special roads
+114A Regulation of use of excluded vehicles on expressways
+115 Power of Authority temporarily to prohibit or restrict traffic on roads
+116 Restriction of competitions and speed trials
+117 Court to order forfeiture of vehicle
+118 Power to prohibit or restrict use of vehicles on certain bridges
+119 Power to place traffic signs
+120 Duty to comply with traffic directions and traffic signs
+121 Pedestrian crossings
+122 Leaving vehicles in positions likely to cause danger, obstruction or undue inconvenience
+123 Removal or immobilisation of abandoned or illegally parked vehicles, etc.
+123A Removal of stationary vehicles from expressways
+124 Provisions with respect to stretching of ropes, etc., across roads
+125 Application to vehicles and drivers in the service of Government
+126 Goods vehicles not to be used for passengers
+127 Power of arrest, stopping and detention
+127A Power to require evidence of identity in certain cases
+127B (Repealed)
+127C (Repealed)
+128 Police officer not in uniform to produce identification card
+Part 7 MISCELLANEOUS PROVISIONS
+129 False statements, forging of licences, etc.
+130 Presumptions
+131 Offences and penalties
+131A Service of summonses and other documents
+131B Offences by bodies corporate, etc.
+132 (Repealed)
+133 Traffic ticket notice
+134 Forms of notices for purposes of section 133
+135 Composition of offences
+136 Payment for licences by cheque
+137 Moneys received under this Act
+138 Registrar and Deputy Commissioner of Police to be informed of convictions
+139 Provisions as to evidence
+139AA Court may take into account compounded offences for purposes of sentencing
+139A Authentication of documents
+140 General provisions as to rules
+141 Rules to be presented to Parliament
+142 Power to exempt
+142A Designation of Minister of State and Parliamentary Secretary to hear appeals
+142B Authorisation of security officers to regulate traffic
+143 Regulation of traffic in connection with events, etc.
+144 Property left in public service vehicles
+145 Protection from personal liability
+FIRST SCHEDULE
+Specified Acts
+SECOND SCHEDULE
+Classification and descriptions of public service vehicles
+THIRD SCHEDULE
+Specified offences
+Legislative History
+Abbreviations
+Comparative Table
+Select All
+Clear All
+Print
+- HTML
+- PDF
+- Word
+Road Traffic Act 1961
+Status:
+Current version
+as at 19 Dec 2026
+Please check the legislation timeline to ensure that you are viewing the correct legislation version. See also FAQ B3 .
+Road Traffic Act 1961
+- Subsidiary Legislation
+- Hide Amendment Annotation
+- Add to My Collections
+- Amendments RSS Feed
+- Print
+- Help
+Timeline
+- Document
+- Provision
+Versions
+01 Dec 2026
+or
+find current version as at
+01 Dec 2026
+-
+-
+01 Dec 2026
+Amended by
+Act 26 of 2026
+-
+01 Dec 2026
+Amended by
+Act 18 of 2026
+-
+01 Dec 2026
+Amended by
+Act 5 of 2026
+-
+01 Dec 2026
+Amended by
+Act 2 of 2025
+-
+23 Sep 2026
+Amended by
+Act 17 of 2025
+-
+17 Aug 2026
+Amended by
+Act 21 of 2025
+-
+20 Jul 2026
+Amended by
+Act 2 of 2025
+-
+04 May 2026
+Amended by
+Act 5 of 2026
+-
+01 May 2026
+Amended by
+Act 9 of 2026
+-
+14 Apr 2026
+Amended by
+Act 5 of 2026
+-
+27 Feb 2026
+Amended by
+Act 5 of 2026
+-
+01 Jan 2026
+Amended by
+Act 2 of 2025
+-
+01 Dec 2025
+Amended by
+Act 31 of 2023
+-
+03 Oct 2025
+Amended by
+Act 2 of 2025
+-
+12 Jun 2025
+Amended by
+Act 2 of 2025
+-
+01 Jan 2025
+Amended by
+Act 30 of 2024
+-
+31 Dec 2024
+Amended by
+Act 31 of 2023
+-
+01 Jun 2024
+Amended by
+Act 12 of 2023
+-
+01 Apr 2024
+Amended by
+Act 4 of 2008
+-
+30 Oct 2023
+Amended by
+S 678/2023
+-
+01 Nov 2022
+Amended by
+Act 31 of 2022
+-
+01 Apr 2022
+Amended by
+Act 25 of 2021
+-
+03 Jan 2022
+Amended by
+Act 12 of 2021
+-
+31 Dec 2021
+2020 RevEd
+-
+30 Sep 2021
+Amended by
+Act 12 of 2021
+-
+30 Jun 2021
+Amended by
+Act 12 of 2021
+-
+29 Jun 2021
+Amended by
+Act 19 of 2019
+-
+01 Apr 2021
+Amended by
+Act 25 of 2020
+-
+30 Oct 2020
+Amended by
+Act 20 of 2019
+-
+28 Aug 2020
+Amended by
+Act 26 of 2020
+-
+01 Aug 2020
+Amended by
+Act 9 of 2020
+-
+29 May 2020
+Amended by
+Act 20 of 2019
+-
+03 Apr 2020
+Amended by
+Act 9 of 2020
+-
+01 Jan 2020
+Amended by
+Act 15 of 2019
+-
+01 Nov 2019
+Amended by
+Act 19 of 2019
+-
+03 Jun 2019
+Amended by
+Act 38 of 2018
+-
+18 Feb 2019
+Amended by
+Act 29 of 2018
+-
+02 Jan 2019
+Amended by
+Act 38 of 2018
+-
+31 Aug 2018
+Amended by
+Act 9 of 2018
+-
+01 May 2018
+Amended by
+Act 10 of 2017
+-
+01 May 2018
+Amended by
+Act 3 of 2017
+-
+15 Jan 2018
+Amended by
+Act 3 of 2017
+-
+01 Jan 2018
+Amended by
+Act 24 of 2017
+-
+24 Aug 2017
+Amended by
+Act 10 of 2017
+-
+14 Aug 2017
+Amended by
+Act 10 of 2017
+-
+14 Aug 2017
+Amended by
+Act 3 of 2017
+-
+20 Jul 2017
+Amended by
+Act 10 of 2017
+-
+01 Jul 2017
+Amended by
+Act 10 of 2017
+-
+20 Jun 2017
+Amended by
+S 311/2017
+-
+20 Jun 2017
+Amended by
+Act 10 of 2017
+-
+20 Jun 2017
+Amended by
+Act 3 of 2017
+-
+22 Jan 2016
+Amended by
+Act 10 of 2017
+-
+22 Jan 2016
+Amended by
+Act 31 of 2015
+-
+22 Jan 2016
+Amended by
+Act 30 of 2015
+-
+01 Jan 2016
+Amended by
+Act 28 of 2014
+-
+01 Nov 2015
+Amended by
+Act 28 of 2014
+-
+01 Sep 2015
+Amended by
+Act 17 of 2015
+-
+01 Feb 2015
+Amended by
+Act 28 of 2014
+-
+10 Mar 2014
+Amended by
+Act 4 of 2014
+-
+01 Jan 2014
+Amended by
+Act 23 of 2013
+-
+01 Jun 2013
+Amended by
+Act 37 of 2012
+-
+01 Jan 2013
+Amended by
+Act 37 of 2012
+-
+01 Sep 2012
+Amended by
+Act 7 of 2012
+-
+01 Jan 2012
+Amended by
+Act 25 of 2011
+-
+02 Jan 2011
+Amended by
+Act 15 of 2010
+-
+01 Nov 2010
+Amended by
+Act 24 of 2010
+-
+01 Feb 2008
+Amended by
+Act 51 of 2007
+-
+01 Jul 2007
+Amended by
+Act 30 of 2007
+-
+01 Mar 2007
+Amended by
+Act 2 of 2007
+-
+23 Jun 2006
+Amended by
+Act 1 of 2006
+-
+01 Apr 2006
+Amended by
+Act 4 of 2006
+-
+27 Feb 2006
+Amended by
+Act 4 of 2006
+-
+31 Dec 2004
+Amended by
+S 304/2005
+-
+31 Dec 2004
+2004 RevEd
+-
+17 Mar 2003
+Amended by
+Act 1 of 2003
+-
+16 Dec 2002
+Amended by
+Act 21 of 2002
+-
+01 Sep 2002
+Amended by
+Act 21 of 2002
+-
+10 Sep 2001
+Amended by
+Act 28 of 2001
+-
+21 Dec 1999
+Amended by
+Act 45 of 1999
+-
+01 Mar 1999
+Amended by
+Act 1 of 1999
+-
+01 Apr 1998
+Amended by
+Act 5 of 1998
+-
+20 Dec 1997
+1997 RevEd
+-
+01 Oct 1997
+Amended by
+Act 7 of 1997
+-
+10 May 1996
+Amended by
+Act 11 of 1996
+-
+01 Sep 1995
+Amended by
+Act 28 of 1995
+-
+28 Oct 1994
+Amended by
+Act 8 of 1994
+-
+15 Jul 1994
+1994 RevEd
+-
+01 Jul 1994
+Amended by
+Act 33 of 1993
+-
+15 Apr 1993
+Amended by
+Act 3 of 1993
+-
+01 Apr 1991
+Amended by
+Act 16 of 1991
+-
+02 Apr 1990
+Amended by
+Act 7 of 1990
+-
+17 Apr 1989
+Amended by
+Act 20 of 1989
+-
+14 Aug 1987
+Amended by
+Act 18 of 1987
+-
+30 Mar 1987
+1985 RevEd
+-
+Table of Contents
+Part 1 REGISTRATION AND LICENSING OF VEHICLES, ETC.
+Division 1 — General
+Division 2 — Use and construction of vehicles
+Division 3 — Registration, licensing and other duties relating to vehicles
+Part 1A ROAD-USER CHARGES
+Part 2 LICENSING OF DRIVERS AND RIDERS
+Division 1 — Driving of motor vehicles except test‑needed‑to‑ride‑on‑road vehicles
+Division 2 — Competency test for riding test‑needed‑to‑ride‑on‑road vehicle on road
+Division 3 — Miscellaneous
+Part 3 LICENSING OF DRIVING INSTRUCTORS AND DRIVING SCHOOLS
+Part 4 GENERAL PROVISIONS RELATING TO ROAD TRAFFIC
+Division 1 — Provisions as to driving and offences in connection therewith
+Division 2 — Accidents
+Division 3 — Miscellaneous
+Part 5 PUBLIC SERVICE VEHICLES
+Part 6 PROVISIONS AS TO USE OF HIGHWAYS
+Part 7 MISCELLANEOUS PROVISIONS
+FIRST SCHEDULE
+Specified Acts
+SECOND SCHEDULE
+Classification and descriptions of public service vehicles
+THIRD SCHEDULE
+Specified offences
+Legislative History
+Abbreviations
+Comparative Table
+Reset
+Get Provisions
+Whole Document
+Road Traffic Act 1961
+Status:
+Current version as at 19 Dec 2026
+-
+Timeline
+-
+Subsidiary Legislation
+- Amendment Annotation
+- Loading...
+-
+Actions
+- Add to My Collections
+- Amendments RSS Feed
+-
+-
+-
+- Document
+- Provision
+-
+30 Mar 1987
+1985 RevEd
+-
+14 Aug 1987
+Amended by
+Act 18 of 1987
+-
+17 Apr 1989
+Amended by
+Act 20 of 1989
+-
+02 Apr 1990
+Amended by
+Act 7 of 1990
+-
+01 Apr 1991
+Amended by
+Act 16 of 1991
+-
+15 Apr 1993
+Amended by
+Act 3 of 1993
+-
+01 Jul 1994
+Amended by
+Act 33 of 1993
+-
+15 Jul 1994
+1994 RevEd
+-
+28 Oct 1994
+Amended by
+Act 8 of 1994
+-
+01 Sep 1995
+Amended by
+Act 28 of 1995
+-
+10 May 1996
+Amended by
+Act 11 of 1996
+-
+01 Oct 1997
+Amended by
+Act 7 of 1997
+-
+20 Dec 1997
+1997 RevEd
+-
+01 Apr 1998
+Amended by
+Act 5 of 1998
+-
+01 Mar 1999
+Amended by
+Act 1 of 1999
+-
+21 Dec 1999
+Amended by
+Act 45 of 1999
+-
+10 Sep 2001
+Amended by
+Act 28 of 2001
+-
+01 Sep 2002
+Amended by
+Act 21 of 2002
+-
+16 Dec 2002
+Amended by
+Act 21 of 2002
+-
+17 Mar 2003
+Amended by
+Act 1 of 2003
+-
+31 Dec 2004
+2004 RevEd
+-
+31 Dec 2004
+Amended by
+S 304/2005
+-
+27 Feb 2006
+Amended by
+Act 4 of 2006
+-
+01 Apr 2006
+Amended by
+Act 4 of 2006
+-
+23 Jun 2006
+Amended by
+Act 1 of 2006
+-
+01 Mar 2007
+Amended by
+Act 2 of 2007
+-
+01 Jul 2007
+Amended by
+Act 30 of 2007
+-
+01 Feb 2008
+Amended by
+Act 51 of 2007
+-
+01 Nov 2010
+Amended by
+Act 24 of 2010
+-
+02 Jan 2011
+Amended by
+Act 15 of 2010
+-
+01 Jan 2012
+Amended by
+Act 25 of 2011
+-
+01 Sep 2012
+Amended by
+Act 7 of 2012
+-
+01 Jan 2013
+Amended by
+Act 37 of 2012
+-
+01 Jun 2013
+Amended by
+Act 37 of 2012
+-
+01 Jan 2014
+Amended by
+Act 23 of 2013
+-
+10 Mar 2014
+Amended by
+Act 4 of 2014
+-
+01 Feb 2015
+Amended by
+Act 28 of 2014
+-
+01 Sep 2015
+Amended by
+Act 17 of 2015
+-
+01 Nov 2015
+Amended by
+Act 28 of 2014
+-
+01 Jan 2016
+Amended by
+Act 28 of 2014
+-
+22 Jan 2016
+Amended by
+Act 30 of 2015
+-
+22 Jan 2016
+Amended by
+Act 31 of 2015
+-
+22 Jan 2016
+Amended by
+Act 10 of 2017
+-
+20 Jun 2017
+Amended by
+Act 3 of 2017
+-
+20 Jun 2017
+Amended by
+Act 10 of 2017
+-
+20 Jun 2017
+Amended by
+S 311/2017
+-
+01 Jul 2017
+Amended by
+Act 10 of 2017
+-
+20 Jul 2017
+Amended by
+Act 10 of 2017
+-
+14 Aug 2017
+Amended by
+Act 3 of 2017
+-
+14 Aug 2017
+Amended by
+Act 10 of 2017
+-
+24 Aug 2017
+Amended by
+Act 10 of 2017
+-
+01 Jan 2018
+Amended by
+Act 24 of 2017
+-
+15 Jan 2018
+Amended by
+Act 3 of 2017
+-
+01 May 2018
+Amended by
+Act 3 of 2017
+-
+01 May 2018
+Amended by
+Act 10 of 2017
+-
+31 Aug 2018
+Amended by
+Act 9 of 2018
+-
+02 Jan 2019
+Amended by
+Act 38 of 2018
+-
+18 Feb 2019
+Amended by
+Act 29 of 2018
+-
+03 Jun 2019
+Amended by
+Act 38 of 2018
+-
+01 Nov 2019
+Amended by
+Act 19 of 2019
+-
+01 Jan 2020
+Amended by
+Act 15 of 2019
+-
+03 Apr 2020
+Amended by
+Act 9 of 2020
+-
+29 May 2020
+Amended by
+Act 20 of 2019
+-
+01 Aug 2020
+Amended by
+Act 9 of 2020
+-
+28 Aug 2020
+Amended by
+Act 26 of 2020
+-
+30 Oct 2020
+Amended by
+Act 20 of 2019
+-
+01 Apr 2021
+Amended by
+Act 25 of 2020
+-
+29 Jun 2021
+Amended by
+Act 19 of 2019
+-
+30 Jun 2021
+Amended by
+Act 12 of 2021
+-
+30 Sep 2021
+Amended by
+Act 12 of 2021
+-
+31 Dec 2021
+2020 RevEd
+-
+03 Jan 2022
+Amended by
+Act 12 of 2021
+-
+01 Apr 2022
+Amended by
+Act 25 of 2021
+-
+01 Nov 2022
+Amended by
+Act 31 of 2022
+-
+30 Oct 2023
+Amended by
+S 678/2023
+-
+01 Apr 2024
+Amended by
+Act 4 of 2008
+-
+01 Jun 2024
+Amended by
+Act 12 of 2023
+-
+31 Dec 2024
+Amended by
+Act 31 of 2023
+-
+01 Jan 2025
+Amended by
+Act 30 of 2024
+-
+12 Jun 2025
+Amended by
+Act 2 of 2025
+-
+03 Oct 2025
+Amended by
+Act 2 of 2025
+-
+01 Dec 2025
+Amended by
+Act 31 of 2023
+-
+01 Jan 2026
+Amended by
+Act 2 of 2025
+-
+27 Feb 2026
+Amended by
+Act 5 of 2026
+-
+14 Apr 2026
+Amended by
+Act 5 of 2026
+-
+01 May 2026
+Amended by
+Act 9 of 2026
+-
+04 May 2026
+Amended by
+Act 5 of 2026
+-
+20 Jul 2026
+Amended by
+Act 2 of 2025
+-
+17 Aug 2026
+Amended by
+Act 21 of 2025
+-
+23 Sep 2026
+Amended by
+Act 17 of 2025
+-
+01 Dec 2026
+Amended by
+Act 2 of 2025
+-
+01 Dec 2026
+Amended by
+Act 5 of 2026
+-
+01 Dec 2026
+Amended by
+Act 18 of 2026
+-
+01 Dec 2026
+Amended by
+Act 26 of 2026
+-
+Search within Legislation
+Exit Search
+- Search Results
+- Provision
+Singapore Statutes Online
+- FAQs
+- Feedback
+- Sitemap
+-
+Report Vulnerability
+-
+Privacy Statement
+-
+Terms of Use
+© 2026 Attorney-General's Chambers of Singapore,
+Last updated 18 Dec 2026
+Singapore Statutes Online is provided by the Legislation Division of the Attorney-General's Chambers of Singapore.
+All of these words
+Any of these words
+This exact phrase
+Current
+Current Acts and Subsidiary Legislation
+Current Acts
+Current Subsidiary Legislation
+My Collections
+All Collections
+As Published
+Acts Supplement
+Bills Supplement
+Subsidiary Legislation Supplement
+Revised Editions of Acts
+Revised Editions of Subsidiary Legislation
+Help
+Add to My Collections
+Add to Existing Collection

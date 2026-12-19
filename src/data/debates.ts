@@ -68,6 +68,639 @@ export interface Debate {
 
 export const debates: Debate[] = [
   {
+    id: 'oral-answer-4271',
+    titleEn:
+      'Exposure of Government Systems and Infrastructure to Recently-disclosed Critical PHP2Shell Software Vulnerabilities   ',
+    title: '政府系统应对 PHP2Shell 漏洞',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Oral Answers to Questions',
+    speakers: ['Dr Charlene Chen', 'Mr Tan Kiat How', 'Ms Cassandra Lee'],
+    personIds: ['charlene-chen', 'tan-kiat-how', 'cassandra-lee'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI & National Security', 'AI in Public Sector'],
+    summary:
+      '陈以君（Charlene Chen）询问数码发展及新闻部，政府系统和关键信息基础设施是否已评估受 PHP2Shell 漏洞影响、是否发现入侵，以及如何确保及时修补漏洞。高级政务部长陈杰豪（Tan Kiat How）答复说，政府科技局和网络安全局已与各机构及关键信息基础设施（CII）拥有者修补受影响系统，目前没有证据显示政府或 CII 系统被利用。他还介绍了对中小企业的支持，并回应了吕思憓（Cassandra Lee）关于追溯检查和第三方验证的追问。',
+    summaryEn:
+      "Dr Charlene Chen asked the Minister for Digital Development and Information whether Government systems and CII were assessed for the PHP2Shell vulnerabilities, whether any compromise was found, and how the Government ensures timely fixes. Senior Minister of State Tan Kiat How said GovTech and CSA worked with agencies and CII owners to secure affected systems, and that there is no evidence of exploitation in Government or CII systems. He also described support for SMEs and answered Ms Cassandra Lee's follow-ups on retrospective checks and vendor verification.",
+    whyItMatters:
+      '陈杰豪说，PHP2Shell 漏洞披露后，没有证据显示政府和关键信息基础设施系统被成功利用。他也说 AI 正在加快漏洞的发现和网络攻击的速度。',
+    whyItMattersEn:
+      'Tan Kiat How said there is no evidence that the PHP2Shell flaws were exploited in Government or CII systems. He also said AI is speeding up the discovery of flaws and the speed of cyber attacks.',
+    keyPoints: [
+      '政府科技局（GovTech）和网络安全局（CSA）已与政府机构及 CII 拥有者找出并保护受影响系统；无法立即打补丁时，已采取替代措施。',
+      '到目前为止，没有证据显示 PHP2Shell 漏洞在政府或 CII 系统中被成功利用。政府在漏洞披露后做了追溯检查，并持续监测。',
+      '对 CII，《网络安全实务守则》要求拥有者维护资产和依赖项清单，并建立识别和管理漏洞的流程。CII 拥有者还须与供应商合作，找出受影响产品。',
+      '对政府系统，除机构和供应商的声明外，政府还主动扫描有漏洞的 PHP 组件，包括嵌入第三方应用的组件，再与机构和供应商核实。',
+      '对中小企业，网络安全局的 SG Cyber Safe 计划及其他政府计划最高提供 70% 的共同出资。CISO-as-a-Service 计划提供漏洞评估和渗透测试，网络事件求助热线将尽快推出。',
+    ],
+    keyPointsEn: [
+      'GovTech and CSA worked with Government agencies and CII owners to identify and secure affected systems, and used alternative measures where immediate patching was not possible.',
+      'There is no evidence to date of successful exploitation of the PHP2Shell vulnerabilities in Government or CII systems. The Government ran retrospective checks after disclosure and continues to monitor.',
+      'For CII, the Cyber Security Code of Practice requires owners to keep inventories of assets and dependencies and to set up processes to identify and manage vulnerabilities. CII owners also had to work with vendors to identify affected products.',
+      'For Government systems, the Government complements agency and vendor declarations with proactive scanning for vulnerable PHP components, including those embedded in third party applications, and then validates exposures with agencies and vendors.',
+      "For SMEs, CSA's SG Cyber Safe Programme and other programmes offer up to 70% co-funding. The CISO-as-a-Service programme provides vulnerability assessment and penetration testing, and a Cyber Incident Helpline will launch as soon as possible.",
+    ],
+    governmentStance:
+      '政府称已迅速行动，并采取多层次的威胁检测、主动扫描和持续监测，优先保护关键政府服务和 CII 系统。政府没有说明修补的合约期限，也没有说明追溯检查回溯到何时，只说会继续评估现有漏洞管理要求是否足够。',
+    governmentStanceEn:
+      'The Government says it acted quickly and uses layered threat detection, proactive scanning and continuous monitoring, with priority on essential Government services and CII systems. It did not state a contractual patching deadline or how far back the retrospective checks went, and said only that it will keep assessing whether existing vulnerability management requirements are sufficient.',
+    oppositionStance:
+      '陈以君担心，单一软件弱点可能影响政府和企业系统，中断关键服务并暴露消费者敏感数据。她还关心持有敏感个人数据的企业能否及时行动，以及缺乏专门网络安全团队的小企业能得到什么实际帮助。',
+    oppositionStanceEn:
+      "Dr Chen is concerned that a single software weakness can affect Government and business systems, disrupt critical services and expose consumers' sensitive data. She also asked how businesses holding sensitive data are made to act in time, and what practical help small firms without cybersecurity teams can get.",
+    controversyLevel: 2,
+    policySignal:
+      '政府把 AI 加速发现漏洞视为网络风险上升的原因，强调主动扫描、监测和第三方组件管理，而不只依赖供应商自我声明。对中小企业，政策侧重共同出资计划、外部专业服务和事件求助热线。',
+    policySignalEn:
+      'The Government treats AI-accelerated vulnerability discovery as a rising cyber risk. It stresses proactive scanning, monitoring and third party component management, not only vendor self-declaration. For SMEs, policy leans on co-funding, outside professional services and an incident helpline.',
+    notableQuote: '所以，这不只是一个声明走过场的做法，我们也会采取主动措施，例如扫描这些漏洞。',
+    notableQuoteEn:
+      'So, it is not just a declaration exercise, we also take proactive steps, like scanning for those vulnerabilities.',
+    transcriptEn:
+      'Dr Charlene Chen asked whether Government systems and CII were assessed for the PHP2Shell vulnerabilities, whether any compromise was detected, and how timely remediation is ensured. Mr Tan Kiat How said GovTech and CSA worked with agencies and CII owners to secure affected systems, with no evidence of exploitation in Government or CII systems. Dr Chen then asked how businesses holding sensitive data are made to act early, and what help small businesses get. Mr Tan pointed to PDPC and CSA advisories, the SG Cyber Safe Programme with up to 70% co-funding, the CISO-as-a-Service programme and a planned Cyber Incident Helpline. Ms Cassandra Lee asked about checks for earlier compromise and whether the Government verifies vendor patching. Mr Tan said retrospective checks were done, CII owners must keep asset inventories, and the Government scans for vulnerable PHP components and validates them with agencies and vendors.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=oral-answer-4271',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-25597',
+    titleEn:
+      'Enhancing Safeguards for Accused Persons with Limited English Proficiency Through AI-generated Translations, and Interpreter Contemporaneous Note-keeping',
+    title: 'AI 翻译与口译员实时笔记：被告语言保障',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Ms Diana Pang Li Yen', 'Mr K Shanmugam'],
+    personIds: ['k-shanmugam'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI in Public Sector', 'AI Governance & Regulation'],
+    summary:
+      '彭丽燕（Diana Pang Li Yen）询问内政部：是否考虑向英语能力有限的被告提供母语的 AI 翻译口供，作为签署前宣读核对的补充；以及是否要求口译员在法庭程序结束前保留实时笔记。尚穆根（K Shanmugam）答复：现有 AI 翻译工具不够准确，口译员也难以做实时笔记，但警方会继续研发适用的 AI 方案。',
+    summaryEn:
+      'Ms Diana Pang Li Yen asked the Home Affairs Ministry whether it would give accused persons with limited English an AI-generated translation of their statement as a supplementary check, and require interpreters to keep contemporaneous notes until court proceedings end. Mr K Shanmugam said existing AI tools are not accurate enough and that interpreters find it difficult to keep such notes, but the Police will keep working on suitable AI solutions.',
+    whyItMatters:
+      '内政部说，警方评估过 AI 翻译工具，但现有工具处理不了语码转换和口语，准确度不够。口供仍由口译员宣读核对。',
+    whyItMattersEn:
+      'MHA said the Police assessed AI translation tools, but they cannot handle code-switching or colloquial speech and are not accurate enough. Interpreters still read statements back before signing.',
+    keyPoints: [
+      '警方聘用具备必要资格和相关工作经验的口译员。',
+      '受访者签署口供前，警方会用其听得懂的语言宣读并口译，并给予澄清或更正的机会。',
+      '警方一直在探索新技术，也评估过 AI 翻译工具，但现有工具无法处理语码转换和口语，可能实质影响语义，准确度不足。',
+      '警方将继续与技术伙伴合作，开发适用的 AI 方案。',
+      '口译员难以做实时笔记；正式记录应是口供本身，若法庭对口译的准确性或过程有疑问，口译员可被传召出庭作证。',
+    ],
+    keyPointsEn: [
+      'The Police engage interpreters with the necessary qualifications and relevant work experience.',
+      'Before an interviewee signs, the statement is read back and interpreted in a language they understand, and they can clarify or correct it.',
+      'The Police keep exploring new technology and have considered AI translation tools, but existing tools cannot handle code-switching and colloquial speech, which can materially affect meaning.',
+      'The Police will keep working with technology partners to develop AI solutions that are fit for purpose.',
+      'Interpreters find it difficult to keep contemporaneous notes; the statement is the proper record, and interpreters can be called to testify in Court if questions arise about interpretation accuracy or conduct.',
+    ],
+    governmentStance:
+      '政府认为现行宣读和口译程序运作良好，现有 AI 翻译工具尚不够准确，不会现在采用。政府也不要求口译员保留实时笔记，只表示警方会继续研发适用的 AI 方案。',
+    governmentStanceEn:
+      'The Government considers the current read-back and interpretation process to work well and says existing AI tools are not accurate enough to use now. It declined to require interpreters to keep contemporaneous notes, and only said the Police will keep developing suitable AI solutions.',
+    oppositionStance:
+      '彭丽燕关注英语能力有限的被告能否真正核实口供内容，建议用 AI 翻译作补充核对，并让口译员保留笔记以便日后验证。',
+    oppositionStanceEn:
+      'Ms Pang is concerned that accused persons with limited English can truly verify their statements, and suggests AI translation as a supplementary check and interpreter notes for later verification.',
+    controversyLevel: 2,
+    policySignal: '政府对在警方取证等高风险环节使用 AI 持谨慎态度，要求工具准确度达标后才采用，同时保持探索。',
+    policySignalEn:
+      'The Government is cautious about using AI in high-stakes police evidence-taking. It wants tools to be accurate enough first, while continuing to explore.',
+    notableQuote: '然而，现有工具不够准确，因为它们无法考虑语码转换和口语等因素，处理不当会实质影响语义。',
+    notableQuoteEn:
+      'However, existing tools are not accurate enough as they are unable to take into account factors, like code-switching and colloquial speech, which can materially affect meaning if not handled properly.',
+    transcriptEn:
+      'Ms Diana Pang Li Yen asked the Minister for Home Affairs whether the Ministry would give accused persons with limited English an AI-generated translation of their investigation statement as a supplementary check before signing, and require interpreters to keep contemporaneous notes until Court proceedings conclude. Mr K Shanmugam said the Police engage qualified interpreters and read back and interpret each statement before signing, with a chance to clarify or correct it. He said this process has worked well. The Police have considered AI translation tools, but existing tools are not accurate enough because of code-switching and colloquial speech. The Police will keep working with technology partners on suitable AI solutions. He said it is difficult for interpreters to keep contemporaneous notes, the statement is the proper record, and interpreters may be called to testify in Court.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-25597',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25363',
+    titleEn: 'Establishing Singapore as Global Leader in Agentic AI Security and Assurance',
+    title: '新加坡发展智能体AI安全与保证业务',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Sharael Taha', 'Mrs Josephine Teo'],
+    personIds: ['sharael-taha', 'josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Governance & Regulation', 'AI Safety & Ethics', 'AI Economy & Industry'],
+    summary:
+      '沙礼尔（Sharael Taha）问数码发展及新闻部长：网络安全局发布《智能体AI安全增编》后，新加坡如何成为智能体AI安全与保证的全球领导者，能否牵头制定国际认可的测试与认证标准以吸引投资。杨莉明（Josephine Teo）答称，行业形态尚不明朗，现阶段重点是与应用AI的行业合作，开发并验证测试方法，同时参与国际标准制定。',
+    summaryEn:
+      'Mr Sharael Taha asked the Minister for Digital Development and Information how Singapore would become a global leader in agentic AI security and assurance after the Cyber Security Agency released the Securing Agentic AI Addendum. He also asked whether Singapore can lead internationally recognised testing and certification standards. Mrs Josephine Teo said the shape of the industry is still unknown, and that the focus now is to work with industry to develop and validate testing methods and to contribute to international standards.',
+    whyItMatters:
+      '杨莉明说 AI 保证行业的形态尚不清楚。现阶段新加坡与行业合作开发测试方法，并提出了 ISO/IEC 42119-8 国际标准提案。',
+    whyItMattersEn:
+      'Josephine Teo said the shape of the AI assurance industry is still unknown. For now Singapore works with industry on testing methods and has proposed the ISO/IEC 42119-8 standard.',
+    keyPoints: [
+      '随着AI系统能力增强、应用普及，企业对AI测试与保证服务的需求将增长，包括智能体AI。',
+      '新加坡需要可信的AI保证服务提供者，这可能推动行业发展，形成服务区域和全球需求的AI保证中心。',
+      '行业的形态和结构尚不确定，取决于优先评估的风险，以及这些风险如何转化为可行的保障措施和测试方法。',
+      'AI Verify Foundation 的 AI Tester Accreditation Programme 帮助企业识别合格的测试服务商，为有竞争力的专业保证行业打下基础。',
+      '新加坡提出了 ISO/IEC 42119-8（生成式AI系统测试方法）的标准提案，以提高国际社会对新加坡所开发测试与保证方法的认可。',
+    ],
+    keyPointsEn: [
+      'As AI systems grow more capable and widely deployed, business demand for AI testing and assurance services will grow, including for agentic AI.',
+      'Singapore needs credible AI assurance providers. This may catalyse industry development and grow an AI assurance hub serving regional and global needs.',
+      'The shape and structure of the industry remain unknown. They depend on which risks are prioritised and how these become actionable safeguards and testing methodologies.',
+      "The AI Verify Foundation's AI Tester Accreditation Programme helps businesses identify competent testing providers, laying the foundation for a competitive assurance industry.",
+      'Singapore has proposed ISO/IEC 42119-8 on testing methodologies for generative AI systems, to build recognition of Singapore-developed testing and assurance methods.',
+    ],
+    governmentStance:
+      '政府认为AI保证有望成为新的产业，但现阶段不预设其形态，重点是与行业合作验证测试方法，并通过国际标准提案争取认可。政府没有承诺牵头制定国际认证标准，也没有提出具体的投资或产业目标。',
+    governmentStanceEn:
+      'The Government sees AI assurance as a possible growth industry but does not presuppose its shape. It focuses on validating testing methods with industry and gaining recognition through an international standards proposal. It did not commit to leading international certification standards or set investment or industry targets.',
+    oppositionStance: '沙礼尔关注新加坡能否借智能体AI安全与保证的国际标准和认证，吸引投资并建立有全球竞争力的产业。',
+    oppositionStanceEn:
+      'Mr Sharael Taha is concerned about whether Singapore can use international standards and certification for agentic AI security and assurance to attract investment and build a globally competitive industry.',
+    controversyLevel: 1,
+    policySignal:
+      '新加坡对AI保证产业持谨慎、务实的态度：先与行业共同开发并验证测试方法，再通过认证计划和国际标准参与来积累认可度，而不是提前划定产业蓝图。',
+    policySignalEn:
+      'Singapore takes a cautious, practical approach to the AI assurance industry. It builds and validates testing methods with industry, then gains recognition through accreditation and international standards work, instead of setting an industry blueprint early.',
+    notableQuote: '但这个行业的形态和结构仍不明朗。',
+    notableQuoteEn: 'But the shape and structure of the industry remain unknown.',
+    transcriptEn:
+      "Mr Sharael Taha asked the Minister for Digital Development and Information how Singapore intends to become a global leader in agentic AI security and assurance, following the Cyber Security Agency's Securing Agentic AI Addendum. He also asked whether Singapore can spearhead internationally recognised testing and certification standards to attract investment. Mrs Josephine Teo said demand for AI testing and assurance, including for agentic AI, will grow. She said credible local providers are needed, and this may grow an AI assurance hub, but the industry's shape is unknown. She said the focus now is to work with industries and build ecosystem capability to develop and validate testing methods. She cited the AI Verify Foundation's AI Tester Accreditation Programme and Singapore's ISO/IEC 42119-8 proposal on testing methodologies for generative AI systems.",
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25363',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25708',
+    titleEn: 'Assessment of Risk of AI Systems Replicating Across Internet-connected Devices in Singapore',
+    title: 'AI 系统跨联网设备自我复制的风险评估',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Ms Joan Pereira', 'Mrs Josephine Teo'],
+    personIds: ['joan-pereira', 'josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Safety & Ethics', 'AI Governance & Regulation', 'AI & National Security'],
+    summary:
+      '祖安清心（Joan Pereira）问数码发展及新闻部长：政府如何评估 AI 系统在新加坡联网设备上自主复制的风险，现有网络安全要求是否足够，以及有何措施帮助家庭和小企业自保。杨莉明（Josephine Teo）答称，能复制的 AI 代理可能带来额外风险，但在真实环境中未必容易扩散；现有安全措施仍然适用，政府通过多项计划提供支持。',
+    summaryEn:
+      'Ms Joan Pereira asked the Minister for Digital Development and Information how the Government assesses the risk of AI systems replicating autonomously across internet-connected devices, whether current cybersecurity requirements are adequate, and what help exists for families and small businesses. Mrs Josephine Teo said replicating AI agents could add risk, but may not easily spread in real-world settings. She said existing safeguards remain relevant and listed Government programmes.',
+    whyItMatters:
+      '杨莉明说，研究显示 AI 代理能在预设条件下自我复制，但在真实环境中未必容易扩散。政府沿用现有网络安全措施，没有提出新规定。',
+    whyItMattersEn:
+      'Josephine Teo said research shows AI agents can replicate under set conditions, but they may not spread easily in real settings. The Government relies on existing cyber safeguards and proposed no new rules.',
+    keyPoints: [
+      '自我复制的恶意软件并不新鲜，但能跨设备复制的 AI 代理可能带来额外风险：它们能适应不同环境，较少依赖人工就能利用安全漏洞，更难被发现和遏制。',
+      '近期研究显示 AI 代理能在预设条件下复制，但这不一定意味着它们能在真实环境中轻易入侵设备并扩散。',
+      '现有网络安全措施仍然适用，因为这类威胁通常依赖利用设备和网络的漏洞。',
+      '制造商有责任在产品中内置安全，包括默认安全配置和及时的安全更新；消费者和企业也要做好网络卫生，选择安全的设备并妥善保护。',
+      '政府的支持包括网络安全局的网络安全标签计划、SG Cyber Safe 计划、Cyber Essentials 标志，以及面向中小企业的首席信息安全官即服务（CISO-as-a-Service）计划。',
+    ],
+    keyPointsEn: [
+      'Self-replicating malware is not new, but AI agents that replicate across devices could add risk: they can adapt to environments, exploit weaknesses with less human intervention, and be harder to detect and contain.',
+      'Recent research showed AI agents can replicate under pre-set conditions, but this does not necessarily mean they can easily compromise and spread across devices in real-world settings.',
+      'Existing cybersecurity safeguards remain relevant, because such threats typically rely on exploiting vulnerabilities in devices and networks.',
+      'Manufacturers must build in security, including secure by default configurations and timely security updates; consumers and businesses must also practise good cyber hygiene, choosing secure devices and keeping them protected.',
+      "Government support includes the Cyber Security Agency's Cybersecurity Labelling Scheme, the SG Cyber Safe programme, the Cyber Essentials mark, and the Chief Information Security Officer-as-a-Service programme for SMEs.",
+    ],
+    governmentStance:
+      '政府认为 AI 代理自我复制会带来额外风险，但真实环境中的扩散能力尚未证实。政府认为现有网络安全措施仍然适用，并强调制造商、消费者和企业共同负责；答复没有提出新的法规或要求。',
+    governmentStanceEn:
+      'The Government sees extra risk from replicating AI agents, but says real-world spread is not yet shown. It holds that existing cybersecurity safeguards remain relevant and stresses shared responsibility among manufacturers, consumers and businesses. The answer announced no new rules or requirements.',
+    oppositionStance: '祖安清心关注 AI 自主复制的风险、现有设备网络安全要求是否足够，以及家庭和小企业能否得到保护。',
+    oppositionStanceEn:
+      'Ms Pereira is concerned about the risk of autonomous AI replication, whether current device cybersecurity requirements are enough, and whether families and small businesses are protected.',
+    controversyLevel: 1,
+    policySignal:
+      '政府目前把 AI 代理复制视为现有网络安全问题的延伸，倾向依靠现有标签、指引和咨询计划，而不是另设针对性的新规。',
+    policySignalEn:
+      'The Government currently treats AI agent replication as an extension of existing cybersecurity problems. It leans on current labelling, guidance and advisory programmes, not new targeted rules.',
+    notableQuote: '然而，这不一定意味着它们能在真实环境中轻易入侵设备并扩散。',
+    notableQuoteEn:
+      'However, this does not necessarily mean that they can easily compromise and spread across devices in real-world settings.',
+    transcriptEn:
+      "Ms Joan Pereira asked the Minister for Digital Development and Information about the Government's assessment of the risk of AI systems autonomously replicating across internet-connected devices in Singapore. She also asked whether existing cybersecurity requirements for such devices are adequate, and what measures help families and small businesses protect themselves. Mrs Josephine Teo said self-replicating malware is not new, but AI agents that replicate could add risks because they adapt to environments and exploit weaknesses with less human intervention. She noted that recent research showed replication under pre-set conditions, which does not necessarily mean easy spread in real-world settings. She said existing safeguards remain relevant, manufacturers must build in security, and consumers and businesses must practise good cyber hygiene. She listed the Cybersecurity Labelling Scheme, SG Cyber Safe, the Cyber Essentials mark and the CISO-as-a-Service programme for SMEs.",
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25708',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25711',
+    titleEn:
+      'Changes in Entry-level Hiring for Software Engineering and Other Technology Roles Arising from AI Adoption',
+    title: 'AI 影响下科技初级岗位招聘与 Bridge2Tech 成效评估',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Sharael Taha', 'Mrs Josephine Teo'],
+    personIds: ['sharael-taha', 'josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI & Employment', 'AI Economy & Industry', 'AI in Education'],
+    summary:
+      '沙礼尔（Sharael Taha）问数码发展及新闻部长：资讯通信媒体发展局是否追踪 AI 对软件工程等科技初级岗位招聘的影响，Bridge2Tech 的成效如何评估，以及是否鼓励雇主设立替代性学徒途径。杨莉明（Josephine Teo）答称，资讯通信媒体发展局通过调查监测科技人力趋势，并与技能与人力发展局及业界研究科技工作的未来；Bridge2Tech 将以学生参与率、就业结果和各方反馈评估；政府以培训和岗位重新设计计划配合雇主。',
+    summaryEn:
+      'Mr Sharael Taha asked the Minister for Digital Development and Information whether IMDA tracks AI-driven changes in entry-level tech hiring, how Bridge2Tech outcomes will be assessed, and whether employers are encouraged to set up alternative apprenticeship pathways. Mrs Josephine Teo said IMDA monitors tech workforce trends through surveys and a workgroup on the future of tech work. Bridge2Tech will be assessed on participation, employment outcomes and feedback, and Government schemes support employers.',
+    whyItMatters:
+      '杨莉明没有给出 AI 影响初级科技岗位的数据。资讯通信媒体发展局正与技能与人力发展局及业界组成工作组研究这个问题。',
+    whyItMattersEn:
+      'Josephine Teo gave no data on how AI affects entry-level tech jobs. IMDA is co-leading a workgroup with SWDA and industry to study it.',
+    keyPoints: [
+      '资讯通信媒体发展局通过其信息通信与媒体人力年度调查和教育部的毕业生就业调查，监测科技人力趋势和科技毕业生的就业结果。',
+      '该局正与技能与人力发展局（SWDA）及业界伙伴共同牵头一个工作组，研究 AI 如何重塑科技职位、招聘趋势和技能要求。',
+      'Bridge2Tech 隶属 TIP Alliance+，帮助工艺教育学院、理工学院和自主大学的资讯与数码科技学生培养技能并获得职场经验；将以学生参与率、就业结果以及雇主、高等院校和学生的反馈评估成效。',
+      '政府通过公司主导培训计划、SWDA 转业计划、数码领袖计划，以及工作重新设计+和公司培训委员会津贴，支持雇主培训新员工和重新设计工作。',
+      '杨莉明表示，AI 改变初级工作性质，公司需要调整培训和指导初级员工的方式，让他们继续积累经验和技能。',
+    ],
+    keyPointsEn: [
+      "IMDA monitors tech workforce trends and tech graduates' employment outcomes through its Annual Survey on Infocomm and Media Manpower and the Ministry of Education's Graduate Employment Survey.",
+      'IMDA is co-leading a workgroup with SWDA and industry partners to study how AI adoption is reshaping tech jobs, hiring trends and skills requirements.',
+      "Bridge2Tech, under IMDA's TIP Alliance+, helps IDT students from ITE, polytechnics and autonomous universities build skills and gain workplace experience. It will be assessed on participation, employment outcomes and feedback from employers, institutes of higher learning and students.",
+      "The Government supports employers through the Company-Led Training Programme, SWDA's career conversion programmes, the Digital Leaders Programme, Job Redesign+ and the Company Training Committee Grant.",
+      'Mrs Teo said that as AI changes entry-level work, companies must adapt how they train and mentor junior employees so that they keep gaining experience and skills.',
+    ],
+    governmentStance:
+      '政府认为雇主在培养科技人才上负有重要责任，须调整对初级员工的培训方式，政府则以现有计划提供配合。答复未提出新的学徒制途径，也未承诺公布具体的成效指标或目标。',
+    governmentStanceEn:
+      'The Government sees employers as having an important role in developing tech talent and says they must adapt how they train junior staff, with Government schemes as support. It did not announce new apprenticeship pathways or commit to specific outcome targets.',
+    oppositionStance:
+      '沙礼尔关注 AI 自动化初级任务后，科技新人的入行机会和职业发展是否受影响，以及政府是否有数据和替代途径应对。',
+    oppositionStanceEn:
+      'Mr Taha is concerned that AI automation of junior tasks may reduce entry opportunities and career progression for new tech workers, and asks whether the Government has data and alternative pathways in place.',
+    controversyLevel: 2,
+    policySignal:
+      '政策重心是用现有培训和岗位重新设计计划配合雇主应对 AI，同时先通过工作组和调查了解 AI 对科技职位的影响，而非推出新的专门措施。',
+    policySignalEn:
+      "Policy relies on existing training and job redesign schemes alongside employers, and first seeks to understand AI's impact on tech jobs through a workgroup and surveys rather than launching new dedicated measures.",
+    notableQuote: '我们的目标是确保 AI 的采用与未来劳动力的培养同步进行。',
+    notableQuoteEn: 'Our aim is to ensure that AI adoption goes hand-in-hand with developing our future workforce.',
+    transcriptEn:
+      'Mr Sharael Taha asked whether IMDA tracks changes in entry-level hiring for software engineering and other tech roles due to AI, how Bridge2Tech outcomes will be assessed, and whether employers are encouraged to create alternative apprenticeship pathways. Mrs Josephine Teo said her reply also covered a related question filed for a later Sitting. She said IMDA monitors tech workforce trends through its Annual Survey on Infocomm and Media Manpower and the MOE Graduate Employment Survey, and co-leads a workgroup with SWDA and industry on the future of tech work. She said Bridge2Tech will be assessed on student participation, employment outcomes and stakeholder feedback. She said employers must adapt how they train and mentor juniors, and listed Government schemes that support them. She closed by saying AI adoption should go hand-in-hand with developing the future workforce.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25711',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25771',
+    titleEn: 'Reporting of Serious and Near-miss Incidents Involving Autonomous AI Systems',
+    title: '自主 AI 系统严重事件与未遂事件的通报',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Melvin Yong Yik Chye', 'Mr Sharael Taha', 'Mrs Josephine Teo'],
+    personIds: ['melvin-yong-yik-chye', 'sharael-taha', 'josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Governance & Regulation', 'AI Safety & Ethics', 'AI & National Security'],
+    summary:
+      '杨益财（Melvin Yong Yik Chye）问数码发展及新闻部长，是否会考虑强制通报自主 AI 系统的严重事件和未遂事件。沙礼尔（Sharael Taha）问现有网络安全通报框架能否涵盖 AI 代理的未遂事件，是否考虑统一的未遂事件通报框架，以及如何在机构与关键基础设施营运商之间共享情报。杨莉明（Josephine Teo）答复说，资讯通信媒体发展局和网络安全局正在研究如何加强严重 AI 事件的通报，并会按需要增加通报或信息共享安排。',
+    summaryEn:
+      'Melvin Yong Yik Chye asked the Minister for Digital Development and Information whether the Ministry will consider mandatory reporting of serious incidents and near-misses involving autonomous AI systems. Sharael Taha asked whether existing cybersecurity reporting frameworks capture near-misses involving AI agents, whether a standardised near-miss framework is considered, and how intelligence can be shared across agencies and critical infrastructure operators. Mrs Josephine Teo replied that IMDA and the Cyber Security Authority are studying how to strengthen reporting of serious AI-related incidents, including whether additional reporting or information-sharing arrangements are needed.',
+    whyItMatters:
+      '杨莉明承认，没有造成可通报损害的 AI 事件可能落在现行通报门槛之外。资讯通信媒体发展局和网络安全局正在研究是否需要新的通报或信息共享安排。',
+    whyItMattersEn:
+      'Josephine Teo said AI incidents that cause no reportable harm may fall outside current reporting rules. IMDA and CSA are studying whether new reporting or sharing arrangements are needed.',
+    keyPoints: [
+      '新加坡已对涉及个人数据、网络安全以及关键或受监管服务中断的严重事件设有通报要求，无论 AI 是否是事件原因，这些要求都适用。',
+      '越来越自主的 AI 系统可能采取非预期行动，危及安全；这类事件若未造成须通报的损害，可能不在现有通报门槛之内。',
+      '这类事件和未遂事件可以提供新兴风险的信息，有助于加强预防措施。',
+      '资讯通信媒体发展局和网络安全局正在研究是否需要额外的通报或信息共享安排，并会参考国际做法，在可行时利用现有机制，例如网络安全局与主要科技供应商及关键信息基础设施营运商交换网络安全情报。',
+      '新增安排应有针对性且适度，并考虑合理的安全和商业敏感性；新加坡也将与有意愿的伙伴合作，就 AI 事件和未遂事件形成共识，并探讨安全共享信息的实际做法。',
+    ],
+    keyPointsEn: [
+      'Singapore already has reporting requirements for serious incidents involving personal data, cybersecurity and disruption of critical or regulated services, and they apply whether or not AI contributed.',
+      'Increasingly autonomous AI systems may take unintended actions that pose safety and security risks, and such incidents may fall outside existing reporting thresholds when they cause no reportable harm.',
+      'Information on these incidents and near-misses could give insights on emerging risks and help strengthen preventive safeguards.',
+      "IMDA and CSA are studying whether additional reporting or information-sharing arrangements are needed, drawing on international approaches and building on existing mechanisms such as CSA's exchange of cybersecurity intelligence with major technology providers and CII operators where feasible.",
+      'Any additional arrangements should be targeted and proportionate and consider security and commercial sensitivities; Singapore will also work with interested partners on a common understanding of AI incidents and near-misses and on secure information sharing.',
+    ],
+    governmentStance:
+      '政府承认现有通报要求可能漏掉未造成损害的 AI 事件，正在研究加强通报与信息共享。政府没有承诺强制通报，也没有承诺建立统一的未遂事件框架，只称任何新增安排都应有针对性且适度。',
+    governmentStanceEn:
+      'The Government accepts that existing reporting rules may miss AI incidents that cause no harm, and is studying stronger reporting and information sharing. It did not commit to mandatory reporting or a standardised near-miss framework, saying only that any new arrangement should be targeted and proportionate.',
+    oppositionStance:
+      '两位议员关心自主 AI 系统的非预期行动，包括可能危及敏感数据、干扰基本服务或造成公共伤害的行为，现有通报制度可能没有涵盖这些事件和未遂事件。',
+    oppositionStanceEn:
+      'Both MPs are concerned that unintended actions by autonomous AI systems, which could compromise sensitive data, disrupt essential services or harm the public, and near-misses may not be captured by current reporting regimes.',
+    controversyLevel: 1,
+    policySignal:
+      '新加坡正从依靠现有的数据、网络安全和关键服务通报制度，转向研究专门针对 AI 事件的通报与信息共享安排。方向是务实且适度，并重视国际合作。',
+    policySignalEn:
+      'Singapore is moving from relying on existing data, cybersecurity and critical-service reporting regimes towards studying AI-specific incident reporting and information sharing. The approach is pragmatic and proportionate, with emphasis on international cooperation.',
+    notableQuote: '任何额外安排都应有针对性且适度，同时考虑合理的安全和商业敏感性。',
+    notableQuoteEn:
+      'Any additional arrangements should be targeted and proportionate, while taking into account legitimate security and commercial sensitivities.',
+    transcriptEn:
+      'Mr Melvin Yong Yik Chye asked whether the Ministry will consider mandatory reporting of serious incidents and near-misses involving autonomous AI systems. Mr Sharael Taha asked whether existing cybersecurity reporting frameworks capture AI agent near-misses, whether a standardised framework is considered, and how intelligence can be shared across agencies and critical infrastructure operators. Mrs Josephine Teo answered both together. She said Singapore already requires reporting of serious incidents involving personal data, cybersecurity and disruption of critical or regulated services, whether or not AI contributed. She said autonomous AI systems may take unintended actions that fall outside these thresholds, yet information on them could help strengthen safeguards. IMDA and CSA are studying whether more reporting or information-sharing arrangements are needed, drawing on international approaches and existing mechanisms. She added that any new arrangement should be targeted and proportionate, and that Singapore will work with partners on a common understanding of AI incidents and near-misses.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25771',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25779',
+    titleEn: 'Deployment Challenges for Autonomous Bus Services 400 and 191',
+    title: '自动驾驶巴士400路与191路的部署调整',
+    date: '2026-11-04',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Ms Poh Li San', 'Mr Jackson Lam', 'Mr Jeffrey Siow'],
+    personIds: ['poh-li-san', 'jackson-lam'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Infrastructure & Research', 'AI Strategy'],
+    summary:
+      '傅丽珊（Poh Li San）和林纬量（Jackson Lam）询问交通部长，为何停止胜思巴士400路和191路的自动驾驶巴士试验、六辆巴士的花费以及之后的用途。萧振祥（Jeffrey Siow）答称，政府将更渐进、更有节制地部署，先从员工接驳等聚焦场景做起。他说合约总值约814万新元，陆路交通管理局仍打算把六辆巴士全部用于这些场景。',
+    summaryEn:
+      'Poh Li San and Jackson Lam asked the Minister for Transport why the autonomous bus trials on SBS Transit services 400 and 191 were called off, what the six buses cost, and how they will now be used. Jeffrey Siow said the Government will deploy more gradually and in a calibrated way, starting with focused use cases such as employee shuttles. He said the contract was worth about $8.14 million, and LTA still intends to use all six buses for these use cases.',
+    whyItMatters:
+      '政府暂不把自动驾驶巴士用于公共巴士路线，改先用于员工接驳等场景。试点合约约 814 万新元，六辆巴士都会继续使用。',
+    whyItMattersEn:
+      'The Government will not put autonomous buses on public bus routes first; it will start with uses such as staff shuttles. The pilot contract was about $8.14 million, and all six buses will be used.',
+    keyPoints: [
+      '政府打算更渐进、更有节制地部署自动驾驶巴士。',
+      '公共巴士的运营环境更复杂，乘客类型也更多样，因此不再先用于公共巴士。',
+      '部署将先从员工接驳等聚焦场景开始，较小型的自动驾驶巴士在这些场景中也更可行。',
+      '试点合约总值约 814 万新元，包括巴士、软件系统、充电设施和其他基础设施费用。',
+      '第一辆巴士先到港供测试，其余五辆随后抵达；陆路交通管理局打算把六辆全部用于聚焦场景。',
+    ],
+    keyPointsEn: [
+      'The Government intends to deploy autonomous buses more gradually and in a calibrated way.',
+      'Public buses have a more complex operating environment and more diverse commuter profiles, so they will not be the first use.',
+      'Deployment will start with focused use cases such as employee shuttle services, where smaller autonomous buses are also more likely to be viable.',
+      'The pilot contract was worth about $8.14 million, covering the buses, software systems, charging infrastructure and other infrastructure costs.',
+      'The first bus was delivered earlier for testing and the other five arrived later; LTA intends to deploy all six for focused use cases.',
+    ],
+    governmentStance:
+      '政府转向更谨慎的路径，不再先把自动驾驶巴士用于公共巴士，改从员工接驳等聚焦场景起步。答复没有说明400路和191路何时恢复，也没有回答为何只试行一辆巴士或原定时间表延迟多久。',
+    governmentStanceEn:
+      'The Government is moving to a more cautious path. It will not start with public bus services and will begin with focused use cases such as employee shuttles. The answer did not say when services 400 and 191 might resume, why only one bus was trialled, or how long the original timeline was delayed.',
+    oppositionStance: '两位议员关切试验为何中止、约814万新元的投入是否物有所值，以及已购的六辆巴士将如何使用。',
+    oppositionStanceEn:
+      'The two MPs asked why the trials stopped, what was paid for the buses, and how the six buses already bought will be used.',
+    controversyLevel: 2,
+    policySignal: '新加坡对自动驾驶公共交通的态度趋于审慎，重点从公共巴士转向环境较可控的聚焦场景。',
+    policySignalEn:
+      'Singapore is taking a more cautious approach to autonomous public transport. The focus is shifting from public buses to more controlled, focused use cases.',
+    notableQuote: '我们打算以更渐进、更有节制的方式部署自动驾驶巴士。',
+    notableQuoteEn: 'We intend to be more gradual and calibrated in deploying autonomous buses.',
+    transcriptEn:
+      'Ms Poh Li San asked why the autonomous bus trials on services 400 and 191 were called off, why only one of six buses was trialled, and how far the timeline slipped. Mr Jackson Lam asked how much was paid or committed for the six buses, what issues led LTA to halt deployment, and how the buses will now be used. Mr Jeffrey Siow said the Government intends to be more gradual and calibrated. Instead of public buses, where the operating environment is more complex and commuter profiles more diverse, it will start with focused use cases such as employee shuttles. He said the pilot contract was worth about $8.14 million, including buses, software, charging and other infrastructure. He added that the first bus came earlier for testing, the other five arrived later, and LTA intends to deploy all six for focused use cases.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25779',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25343',
+    titleEn: 'Mental Fatigue of Employees whose Roles Require Monitoring and Checking of AI Outputs',
+    title: 'AI 监控工作的精神疲劳',
+    date: '2026-11-03',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Sanjeev Kumar Tiwari', 'Ms Jasmin Lau'],
+    personIds: ['jasmin-lau'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI & Employment'],
+    summary:
+      '尚杰夫（Sanjeev Kumar Tiwari）问人力部代理部长，部门是否会研究需要密切监控和检查 AI 输出的员工所承受的精神疲劳，以及是否会更新《职场心理健康与福祉三方咨询文件》。刘洁敏（Jasmin Lau）答复，人力部承认这类工作的认知负担，会继续观察，但目前没有专门为 AI 任务更新该文件的计划。',
+    summaryEn:
+      'Mr Sanjeev Kumar Tiwari asked the Acting Minister for Manpower whether the Ministry will study the mental fatigue of employees who must closely monitor and check AI outputs, and whether the Tripartite Advisory on Mental Health and Well-being at Workplaces will be updated. Ms Jasmin Lau replied that the Ministry recognises the cognitive demands and will keep examining the issue, but has no current plan to update the Advisory for AI-related tasks.',
+    whyItMatters: '人力部承认，监控和核对 AI 输出的员工可能有精神疲劳，但目前不打算为此更新职场心理健康三方咨询文件。',
+    whyItMattersEn:
+      'MOM said workers who check AI outputs may face mental fatigue, but it has no plan to update the tripartite advisory on workplace mental health for this.',
+    keyPoints: [
+      '人力部承认，需要密切监控和验证 AI 输出的员工可能面临额外的认知负担，包括精神疲劳。',
+      '人力部会在监测 AI 如何改变工作、影响员工福祉的过程中，继续研究这个问题。',
+      '目前没有专门针对 AI 相关任务更新《职场心理健康与福祉三方咨询文件》的计划。',
+      '该咨询文件提供宽泛的指引，帮助雇主识别和管理工作要求带来的压力源，包括监控或验证 AI 输出的工作。',
+      '若这类工作带来疲劳风险，雇主可参考《职场安全与健康疲劳管理指南》，其中有管理员工疲劳的更具体的良好做法。',
+    ],
+    keyPointsEn: [
+      'The Ministry recognises that employees who closely monitor and validate AI outputs may face extra cognitive demands, including mental fatigue.',
+      "The Ministry will keep examining the issue as part of its monitoring of how AI changes work and affects workers' well-being.",
+      'There are currently no plans to update the Tripartite Advisory on Mental Health and Well-being at Workplaces specifically for AI-related tasks.',
+      'The Advisory gives broad guidance to help employers identify and manage work stressors from job demands, including jobs that involve monitoring or validating AI outputs.',
+      'Where such work creates fatigue risks, employers can use the Workplace Safety and Health Guidelines on Fatigue Management, which give more specific good practices.',
+    ],
+    governmentStance:
+      '政府认可这个问题，并会继续评估证据，但认为现有的三方咨询文件和疲劳管理指南已经足够覆盖。政府没有承诺为 AI 任务更新咨询文件，也没有承诺专项研究。',
+    governmentStanceEn:
+      'The Government recognises the issue and will keep assessing the evidence, but says the existing Advisory and the fatigue management guidelines already cover it. It did not commit to update the Advisory for AI tasks or to a dedicated study.',
+    oppositionStance:
+      '尚杰夫关注，需要长时间监控和检查 AI 输出的员工可能精神过劳，雇主在设计 AI 工作安排时应考虑这类职责，避免员工负荷过重。',
+    oppositionStanceEn:
+      'Mr Tiwari is concerned that employees who must closely monitor and check AI outputs may suffer mental fatigue, and that employers should account for such duties so employees are not overloaded.',
+    controversyLevel: 1,
+    policySignal:
+      '新加坡目前倾向于用现有的工作场所指引处理 AI 带来的新型工作压力，而不是另立 AI 专项规则。政府保留了日后根据证据提供更具体指引的空间。',
+    policySignalEn:
+      'Singapore currently prefers to handle new AI-related work stress through existing workplace guidance rather than AI-specific rules. The Government keeps room to issue more specific guidance later, based on evidence.',
+    notableQuote: '我们会继续评估证据，并考虑是否需要为雇主和员工提供更具体的指引。',
+    notableQuoteEn:
+      'We will continue to assess the evidence and consider whether more specific guidance for employers and employees is needed .',
+    transcriptEn:
+      "Mr Sanjeev Kumar Tiwari asked the Acting Minister for Manpower whether the Ministry will study the mental fatigue of employees whose roles require them to closely monitor and check AI outputs. He also asked whether the Tripartite Advisory on Mental Health and Well-being at Workplaces will be updated to guide employers on designing AI work so that these responsibilities do not overload employees. Ms Jasmin Lau said the Ministry recognises that such employees may face added cognitive demands, including mental fatigue, and will keep examining the issue as part of its monitoring of AI's effect on work. She said there are no current plans to update the Advisory specifically for AI-related tasks, because it already gives broad guidance on job-demand stressors, including monitoring or validating AI outputs. She added that employers can use the Workplace Safety and Health Guidelines on Fatigue Management for more specific guidance on fatigue. She closed by saying the Ministry will keep assessing the evidence and consider whether more specific guidance is needed.",
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25343',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25361',
+    titleEn:
+      'AI Capabilities that Require Domestic Ability to Operate and that Can Be Diversified to Foreign Providers',
+    title: '关键AI能力的本地运营与外部供应商多元化',
+    date: '2026-11-03',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Victor Lye', 'Mrs Josephine Teo'],
+    personIds: ['victor-lye', 'josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Strategy', 'AI Infrastructure & Research'],
+    summary:
+      '赖添发（Victor Lye）问数码发展及新闻部长，国家人工智能战略是否区分「靠多元化外国供应商就足够有韧性」的AI能力，与「新加坡应保有独立本地运营能力」的关键能力，以及区分原则是什么。杨莉明（Josephine Teo）答称，政府的目标是确保安全可靠地获得所需的AI能力，做法是使用全球能力，同时与多家供应商合作并在新加坡建设相关能力。她说部署AI时采取基于风险的做法。',
+    summaryEn:
+      'Mr Victor Lye asked the Minister for Digital Development and Information whether the National AI Strategy distinguishes AI capabilities where diversified foreign providers give enough resilience from critical ones that Singapore should be able to run on its own, and what principles set the line. Mrs Josephine Teo said the goal is secure and reliable access to needed AI capabilities, using global capabilities while working with multiple providers and building relevant capabilities locally. She said AI deployment follows a risk-based approach.',
+    whyItMatters:
+      '杨莉明没有列出必须由本地运营的 AI 能力，只给出四项考量：用例的关键程度、所需能力、成本效益和有无替代方案。',
+    whyItMattersEn:
+      'Josephine Teo did not list the AI capabilities that Singapore must run itself. She gave four factors: how critical the use is, the capability needed, cost-effectiveness and alternatives.',
+    keyPoints: [
+      '新加坡的目标是确保安全可靠地获得所需的AI能力。',
+      '政府使用全球可得的能力，同时与多家供应商合作，以增强韧性。',
+      '政府也在新加坡建设相关能力。',
+      '部署AI时采取基于风险的做法。',
+      '考量因素包括用例的关键程度、所需能力、成本效益，以及是否有合适的替代方案。',
+    ],
+    keyPointsEn: [
+      "Singapore's objective is secure and reliable access to the AI capabilities it needs.",
+      'It uses globally available capabilities and works with multiple providers to strengthen resilience.',
+      'It also builds relevant capabilities in Singapore.',
+      'AI deployment follows a risk-based approach.',
+      'Factors include the criticality of the use case, the capability required, cost-effectiveness and the availability of suitable alternatives.',
+    ],
+    governmentStance:
+      '政府采取务实的混合做法：使用全球能力、多元化供应商，并在本地建设相关能力。答复没有划出哪些能力必须本地运营的明确清单或固定标准，只说明按风险逐案考量。',
+    governmentStanceEn:
+      'The Government takes a pragmatic mixed approach: use global capabilities, diversify providers and build relevant capabilities locally. The answer gave no list of capabilities that must be run locally and no fixed criteria. It only said decisions follow a risk-based, case-by-case approach.',
+    oppositionStance:
+      '赖添发关注政府是否有清晰的原则，区分可依赖外国供应商的AI能力与须保有独立本地运营能力的关键能力。',
+    oppositionStanceEn:
+      'Mr Lye is concerned about whether the Government has clear principles to separate AI capabilities that can rely on foreign providers from critical ones that need independent domestic ability to operate.',
+    controversyLevel: 1,
+    policySignal:
+      '这显示新加坡的AI政策倾向灵活务实，不追求全面自主，也不完全依赖外部，而是按用例风险决定。政府没有公布固定的区分标准。',
+    policySignalEn:
+      "This shows Singapore's AI policy favours flexibility over full self-reliance or full dependence on outside providers, with choices set by use-case risk. The Government did not publish fixed criteria for the distinction.",
+    notableQuote: '这种做法让新加坡既能受益于全球创新，又能保持韧性和灵活性，满足国家需要。',
+    notableQuoteEn:
+      'This approach allows Singapore to benefit from global innovation while maintaining resilience and flexibility to meet our national needs.',
+    transcriptEn:
+      "Mr Victor Lye asked whether Singapore's National AI Strategy distinguishes AI capabilities where diversified access to foreign providers gives enough resilience from critical capabilities that Singapore should be able to operate independently, and what principles set that distinction. Mrs Josephine Teo replied that Singapore aims to ensure secure and reliable access to the AI capabilities it needs. She said Singapore uses globally available capabilities, works with multiple providers to strengthen resilience, and builds relevant capabilities locally. She added that AI deployment takes a risk-based approach, considering the criticality of the use case, the capability required, cost-effectiveness and the availability of suitable alternatives. She said this lets Singapore benefit from global innovation while keeping resilience and flexibility.",
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25361',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25362',
+    titleEn: "Measuring Institute of Digital Government's Effectiveness Beyond Course Completion Rates",
+    title: '数码政府学院成效评估方式',
+    date: '2026-11-03',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Mr Lee Hong Chuang', 'Mrs Josephine Teo'],
+    personIds: ['josephine-teo'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI in Public Sector', 'AI Safety & Ethics'],
+    summary:
+      '李宏壮（Lee Hong Chuang）问数码发展及新闻部长，数码政府学院（IDG）的成效是否会超越课程完成率来衡量，课程是否涵盖负责任使用 AI，以及有无提升公共服务的目标。杨莉明（Josephine Teo）答称，IDG 将从能力、实际应用和服务改善三个层面评估成效，并把安全、负责任和合乎伦理的 AI 使用纳入基础培训。',
+    summaryEn:
+      'Mr Lee Hong Chuang asked the Minister for Digital Development and Information whether the Institute of Digital Government (IDG) will be judged beyond course completion rates, whether its curriculum covers ethical and accountable AI use, and whether service targets exist. Mrs Josephine Teo said IDG will assess effectiveness at three levels and embeds safe, responsible and ethical AI use in its foundational training.',
+    whyItMatters:
+      '数码政府学院计划在 2028 年底前培训超过 15 万名公务员。政府不设全政府统一的数字目标，由各机构自定成效指标。',
+    whyItMattersEn:
+      'The Institute of Digital Government plans to train more than 150,000 public officers by end-2028. There is no single Government-wide target; each agency sets its own measures.',
+    keyPoints: [
+      '到 2028 年底，IDG 的目标是让超过 15 万名公务员具备实用的数码、数据和 AI 能力。',
+      '成效分三个层面评估：officers 是否具备能力、能否把能力用于实际工作问题、新做法能否带来流程和服务的持续改善。',
+      'AI Sprints 让公务员处理所在机构的实际问题，并与终端用户一起快速制作原型和测试；自 2026 年 5 月起已触达超过 1,000 名公务员。',
+      '政府认为各机构自定的指标（如节省时间、处理时间、准确度、服务质量、客户满意度和可及性）比全政府统一的数字目标更有意义。',
+      '所有公务员都要学习 AI 的能力与局限、敏感信息保护、如何审视 AI 输出，以及 AI 辅助决策的伦理影响和问责，内容会随技术和风险定期更新。',
+    ],
+    keyPointsEn: [
+      'By end-2028, IDG aims to equip more than 150,000 public officers with practical digital, data and AI capabilities.',
+      "Effectiveness is assessed at three levels: officers' competency, application to real workplace problems, and sustained improvements in workflows and services.",
+      'AI Sprints have officers work on real problems in their agencies and prototype and test solutions with end-users. They have reached more than 1,000 officers since May 2026.',
+      'The Government believes agency-specific measures, such as time saved, turnaround time, accuracy, service quality, customer satisfaction and accessibility, are more meaningful than a single Government-wide numerical target.',
+      "All officers learn AI's capabilities and limitations, safeguards for sensitive information, how to assess AI outputs, and the ethical implications and accountability of AI-assisted decisions. The content is refreshed regularly as technology and risks change.",
+    ],
+    governmentStance:
+      '政府承诺不只看课程完成率，而是看公务员能否把所学用于实际工作，并持续改善服务。政府不设全政府统一的数字目标，而是采用各机构自己的指标。',
+    governmentStanceEn:
+      'The Government commits to measuring success beyond course completion, by whether officers apply learning to improve their work and services. It declined to set a single Government-wide numerical target and prefers agency-specific measures.',
+    oppositionStance:
+      '提问者关心 IDG 的成效能否超越完成率来衡量，AI 的伦理与问责是否与技术能力并重，以及是否有明确的服务质量目标和进度衡量方式。',
+    oppositionStanceEn:
+      "The questioner is concerned that IDG's effectiveness be measured beyond completion rates, that AI ethics and accountability be taught alongside technical skills, and that there be clear service targets and progress measures.",
+    controversyLevel: 1,
+    policySignal:
+      '政府正在把公共部门的 AI 能力建设重点放在实际应用和成果上，而不是培训人数或完成率。伦理和问责被当作基础培训的一部分，而不是单独的附加内容。',
+    policySignalEn:
+      'The Government is focusing public sector AI capability building on real application and outcomes rather than training numbers or completion rates. Ethics and accountability are treated as part of foundational training, not an add-on.',
+    notableQuote:
+      '我们认为，各机构自己的指标比全政府统一的数字目标更有意义，也更可操作，因为它们反映了每个服务领域中对公民最重要的实际成果。',
+    notableQuoteEn:
+      'We believe agency-specific measures are more meaningful and actionable than a single Government-wide numerical target, as they reflect the actual outcomes that matter most to citizens in each service domain.',
+    transcriptEn:
+      "Mr Lee Hong Chuang asked whether IDG's effectiveness will be measured beyond course completion rates, whether the curriculum covers ethical, responsible and accountable AI use, and whether targets exist for public service quality, efficiency and accessibility. Mrs Josephine Teo said IDG aims to equip more than 150,000 public officers with digital, data and AI capabilities by end-2028. She said success will be judged at three levels: competency, application to real problems, and sustained improvements in workflows and services. She cited AI Sprints, which have reached more than 1,000 officers since May 2026. She said agency-specific measures are preferred over a single Government-wide numerical target. She added that safe, responsible and ethical AI use is built into foundational training, which is refreshed regularly.",
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25362',
+    addedAt: '2026-12-19',
+  },
+  {
+    id: 'written-answer-na-25438',
+    titleEn: 'Impact of Commercial Autonomous Ride-hailing Launch on COE Demand and Prices',
+    title: '自动驾驶网约车对 COE 需求与价格的影响',
+    date: '2026-11-03',
+    parliament: '15',
+    type: 'Written Answers to Questions',
+    speakers: ['Ms Gho Sze Kee', 'Mr Jeffrey Siow'],
+    personIds: ['gho-sze-kee'],
+    topicIds: [],
+    relatedPolicyIds: [],
+    relatedLeverNumbers: [],
+    relatedTimelineYears: [],
+    relatedPostSlugs: [],
+    topics: ['AI Governance & Regulation', 'AI Economy & Industry'],
+    summary:
+      '议员吴诗琪（Gho Sze Kee）询问交通部长，政府是否已评估或计划评估自动驾驶车辆对拥车证（COE）需求和价格的影响。萧振祥（Jeffrey Siow）答称，目前自动驾驶车辆规模很小，且获批车辆暂不需要 COE，因此对 COE 需求和溢价没有影响。',
+    summaryEn:
+      'Ms Gho Sze Kee asked the Minister for Transport whether the Government has assessed, or plans to assess, the impact of autonomous vehicles on COE demand and prices. Mr Jeffrey Siow replied that AV deployment is still small and authorised AVs do not need COEs for now, so there is no impact on COE demand or premiums.',
+    whyItMatters:
+      '交通部说，榜鹅目前有 15 辆载客自动驾驶车，2028 年底沙盒到期前预计再增加几百辆。这些车暂时不需要拥车证。',
+    whyItMattersEn:
+      'MOT said 15 passenger AVs run in Punggol today, and a few hundred more are expected before the sandbox ends in late 2028. They do not need COEs for now.',
+    keyPoints: [
+      '目前路上的自动驾驶车辆受《2017 年道路交通（自动驾驶机动车辆）规则》下的沙盒监管。',
+      '新加坡的自动驾驶部署仍处于早期，榜鹅现有 15 辆载客自动驾驶车辆。',
+      '沙盒将于 2028 年底到期，届时预计再增加数百辆。',
+      '这一规模只占新加坡现有 66 万辆汽车的一小部分。',
+      '获批的自动驾驶车辆目前无需取得 COE，因此对 COE 需求和溢价没有影响。',
+    ],
+    keyPointsEn: [
+      'AVs on the roads today are regulated under the sandbox in the Road Traffic (Autonomous Motor Vehicles) Rules 2017.',
+      "Singapore's AV deployment is at an early stage, with 15 passenger AVs in Punggol today.",
+      'A few hundred more are expected by end-2028, when the sandbox expires.',
+      'This is a small proportion of the 660,000 cars in Singapore today.',
+      'Authorised AVs do not need COEs for now, so there is no impact on COE demand and premiums.',
+    ],
+    governmentStance:
+      '政府认为自动驾驶车辆目前规模很小，且获批车辆暂不需要 COE，所以对 COE 需求和溢价没有影响。答复没有说明政府是否计划评估日后的影响。',
+    governmentStanceEn:
+      'The Government says AV numbers are small and authorised AVs need no COEs for now, so there is no impact on COE demand and premiums. The answer did not say whether it plans to assess future impact.',
+    oppositionStance: '提问者关心商业自动驾驶网约车推出后，会否改变 COE 的需求和价格。',
+    oppositionStanceEn:
+      'The questioner is concerned that the launch of commercial autonomous ride-hailing could change COE demand and prices.',
+    controversyLevel: 1,
+    policySignal:
+      '政府把自动驾驶车辆放在有期限的沙盒内管理，并以目前规模小、无需 COE 为由，暂不认为需要处理其对 COE 的影响。',
+    policySignalEn:
+      'The Government manages AVs within a time-limited sandbox and, citing their small number and the lack of a COE requirement, sees no COE impact to address for now.',
+    notableQuote: '这些获批的自动驾驶车辆目前无需取得拥车证（COE），因此对 COE 需求和溢价没有影响。',
+    notableQuoteEn:
+      'These authorised AVs do not need to obtain Certificates of Entitlement (COEs) for now, and thus there is no impact on COE demand and premiums.',
+    transcriptEn:
+      'Ms Gho Sze Kee asked the Minister for Transport whether the Government has assessed, or plans to assess, the impact of autonomous vehicles on COE demand and prices, given the planned launch of commercial autonomous ride-hailing. Mr Jeffrey Siow said AV deployment is regulated under the sandbox in the Road Traffic (Autonomous Motor Vehicles) Rules 2017. He said deployment is at an early stage, with 15 passenger AVs in Punggol and a few hundred more expected by end-2028, when the sandbox expires. He noted this is a small share of the 660,000 cars in Singapore. He said authorised AVs do not need COEs for now, so there is no impact on COE demand and premiums.',
+    sourceUrl: 'https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-25438',
+    addedAt: '2026-12-19',
+  },
+  {
     id: 'oral-answer-4231',
     titleEn:
       'Ensuring Safety of Frontier AI Models Deployed in Singapore, and Setting Up Framework for Tracking and Reporting Serious AI Incidents',
@@ -19152,7 +19785,7 @@ Madam, last year, I encouraged people to sign up as an SAF Volunteer in this Hou
 ];
 
 export const DEBATE_STATS = {
-  total: 250,
+  total: 261,
   yearRange: { from: 2015, to: 2026 },
   byYear: {
     '2015': 2,
@@ -19166,29 +19799,29 @@ export const DEBATE_STATS = {
     '2023': 21,
     '2024': 34,
     '2025': 28,
-    '2026': 128,
+    '2026': 139,
   },
   byType: {
-    'Written Answers to Questions': 118,
-    'Oral Answers to Questions': 64,
+    'Written Answers to Questions': 128,
+    'Oral Answers to Questions': 65,
     Budget: 59,
     Motions: 9,
   },
   byTopic: {
-    'AI Economy & Industry': 107,
-    'AI Governance & Regulation': 108,
-    'AI & National Security': 89,
-    'AI in Public Sector': 83,
-    'AI Safety & Ethics': 74,
-    'AI & Employment': 73,
-    'AI Infrastructure & Research': 62,
-    'AI in Education': 52,
+    'AI Economy & Industry': 110,
+    'AI Governance & Regulation': 113,
+    'AI & National Security': 92,
+    'AI in Public Sector': 86,
+    'AI Safety & Ethics': 78,
+    'AI & Employment': 75,
+    'AI Infrastructure & Research': 64,
+    'AI in Education': 53,
     'AI in Healthcare': 26,
-    'AI Strategy': 25,
+    'AI Strategy': 27,
     'Deepfakes & Disinformation': 20,
   },
   topSpeakers: {
-    'Josephine Teo': 50,
+    'Josephine Teo': 56,
     'Gerald Giam Yean Song': 35,
     'Sylvia Lim': 28,
     'Patrick Tay Teck Guan': 28,
@@ -19196,7 +19829,7 @@ export const DEBATE_STATS = {
     'Jamus Jerome Lim': 25,
     'Vikram Nair': 22,
     'Saktiandi Supaat': 24,
-    'Sharael Taha': 20,
+    'Sharael Taha': 23,
     'He Ting Ru': 20,
     'Janil Puthucheary': 17,
     'Desmond Choo': 16,

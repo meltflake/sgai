@@ -1,0 +1,210 @@
+Source: https://www.imda.gov.sg/activities/activities-catalogue/international-scientific-exchange
+Fetched: 2026-12-19
+Policies: international-scientific-exchange-on-ai-safety
+Raw sha256: 6824569059c3ab791085f1e3448b141e67bbfb8ac7dda756fd9122bfa572ee1f
+
+- Architects of SG's Digital Future
+- Activities
+- Activity Catalogue
+- International Scientific Exchange on AI Safety (ISE)
+Date and time 18 to 19 May 2026
+Location The Events Centre, Village Hotel Sentosa
+Link to register Registration closed.
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+Yoshua Bengio speaking at ISE.
+As artificial intelligence continues to advance rapidly in capability and deployment, new risks and potential misuse are also emerging, particularly with increasingly powerful frontier models. To keep pace with advancements in AI capabilities, there is a need to accelerate the state of sciences in AI safety through global discussions and technical collaborations. Cooperation amongst countries will also be necessary to optimise resources, maximise collective impact, and ensure that AI systems remain aligned with human intentions and societal values.
+In recognition of this, the inaugural International Scientific Exchange (ISE) on AI Safety was convened in April 2025, bringing together leading scientists and practitioners to advance global collaboration in AI safety research. A key outcome was the Singapore Consensus on Global AI Safety Research Priorities (Singapore Consensus), which presents a shared global understanding of the AI safety research problem statements considered to be of highest priority.
+One year on, the AI landscape has evolved significantly. As highlighted in the 2026 International AI Safety Report (published in February 2026), there has been significant improvement in capabilities due to new training methods such as distillation. Agent deployments are anticipated to increase rapidly. At the same time, there has been growing misuse and incidents involving AI, including AI-enabled scams, and cyber-attacks.
+Held 18-19 May, ISE 2026 discussed and presented a set of updated priorities in light of these new developments. These are defined in the 2026 Singapore Consensus on Global AI Safety Research Priorities, which will continue to be the foundational document to facilitate international dialogue and collaboration amongst scientists, developers, and policymakers.
+Since the release of the first edition in May 2025, the 2026 Singapore Consensus on Global AI Safety Research Priorities (Singapore Consensus) presents the latest understanding of global scientific research problems, priorities and areas for more R&D investments. The updated report is based on new developments in the AI risk landscape, including the increasing deployment of autonomous AI agents, as well as the growth of misuse and incidents.
+With contributions from frontier AI developers, government safety institutes, academics and civil society across the world, the 2026 Singapore Consensus also complements the 2026 International AI Safety Report , which was published in February 2026. Understanding that agentic deployment has become a major industry focus, the 2026 Singapore Consensus also goes beyond scientific research priorities to include emerging risk management practices in the development and deployment of autonomous agents. The findings and discussions are captured in the Companion Report on Agentic Risk Management.
+Read the 2026 Singapore Consensus
+Expand all
+ISE Main Conference Date
+18 May 2026
+Summary
+- 08:00 - 09:00 Registration and Breakfast
+- 09:00 - 09:45 Opening Session
+- Opening Address and Keynote
+- 09:45 - 10:30 Session 1: Addressing Threats of AI Frontier Misuse
+- 10:30 - 10:45 Coffee Break
+- 10:45 - 11:15 Session 2: Shared Interests & Cooperation
+- 11:15 - 12:15 Session 3: AI (Out of) Control: What do we know and what do we do about self-improving AI?
+- 12:15 - 13:00 Lunch
+- 13:00 - 14:15 Breakout 1: Singapore Consensus on Global AI Safety Research Priorities
+- 14:15 - 15:15 Session 4: Managing Risks in Agentic AI Systems
+- 15:15 - 15:30 Coffee Break
+- 15:30 - 16:45 Breakout 2: Companion Report on Agentic Risk Management
+- 16:45 - 17:00 Coffee Break
+- 17:00 - 17:30 Concluding Session
+- Summary of key takeaways and closing remarks
+- 17:30 - 19:30 Networking Drinks
+ISE Workshops Date
+19 May 2026
+Summary
+Expand all
+Yoshua BENGIO
+Université de Montréal | LawZero | MILA
+STEERING COMMITTEE
+Mohan KANKANHALLI
+National University of Singapore
+STEERING COMMITTEE
+LEE Wan Sie
+STEERING COMMITTEE
+Tegan MAHARAJ
+HEC Montréal | MILA
+STEERING COMMITTEE
+Chris MESEROLE
+Frontier Model Forum
+STEERING COMMITTEE
+Luke ONG
+Nanyang Technological University of Singapore
+STEERING COMMITTEE
+Stuart RUSSELL
+University of California, Berkeley
+STEERING COMMITTEE
+Dawn SONG
+University of California, Berkeley
+STEERING COMMITTEE
+Max TEGMARK
+Massachusetts Institute of Technology | Future of Life Institute
+STEERING COMMITTEE
+Brian TSE
+Concordia AI
+STEERING COMMITTEE
+XUE Lan
+Tsinghua University
+STEERING COMMITTEE
+Andrew YAO
+Shanghai Qi Zhi Institute
+STEERING COMMITTEE
+ZHANG Ya-Qin
+Tsinghua University
+STEERING COMMITTEE
+ZHOU Bowen
+Shanghai AI Lab
+STEERING COMMITTEE
+Expand all
+A - H
+- Abhishek Aggarwal , Ministry of Electronics and IT, India
+- Adam Gleave , FAR.AI
+- Alan Chan , GovAI
+- Alex Leung , Vulcan/AIFT
+- Alvin Kwock , Vulcan/AIFT
+- Anthony Tung , National University of Singapore
+- Arisa Siong , Infocomm Media Development Authority
+- Arthur Tea , Centific
+- Ben Bucknall , University of Oxford
+- Benjamin Weinstein-Raun , Palisade Research
+- Bryan Kian Hsiang Low , National University of Singapore
+- Chris Ngo , Knovel Engineering
+- Clement Neo , Neo Research (SASH)
+- Cyrus Hodes , AI Safety Connect
+- Dan Hendrycks , Center for AI Safety
+- Daniel Ross , Dynamo AI
+- Denise Wong , Infocomm Media Development Authority
+- Djordje Zikelic , Singapore Management University
+- Elham Tabassi , Brookings Institution
+- Erica Liaw , Infocomm Media Development Authority
+- Fabien Le Voyer , INRIA
+- Fazl Barez , University of Oxford
+- Gabriel Nicholas , Anthropic
+- He Bing Sheng , National University of Singapore
+- Henry Papadatos , SaferAI
+- Hu Naying , China Academy of Information and Communications Technology (CAICT)
+- Hu Xia , Shanghai AI Lab
+O - S
+- Ong Chen Hui , Infocomm Media Development Authority
+- Oskar Galeev , Concordia AI
+- Pan Xudong , Fudan University / Shanghai Innovation Institute
+- Pradeep Varakantham , Singapore Management University
+- Rebecca Finlay , Partnership on AI
+- Renata Dwan , Simon Institute for Longterm Governance
+- Robert Opp , UN Development Programme (UNDP)
+- Rumman Chowdhury , Humane Intelligence
+- Saad Siddiqui , Safe AI Forum
+- Sabina Nong , Future of Life Institute
+- Sam Ramadori , LawZero
+- Sami Jawhar , Trajectory Labs
+- Samuel Boger , Singapore AI Safety Hub (SASH)
+- Sara Hooker , Adaption Labs
+- Sebastian Hallensleben , Resaro
+- Shao Jing , Shanghai AI Lab
+- Shinyuk Kang , Korea AI Safety Institute
+- Sophie Toura , ControlAI
+- Sören Mindermann (Lead Writer) , University of Cambridge
+- Sreejith Balakrishnan , G42
+- Stephanie Kasaon , Action Lab
+- Stephen Casper (Lead Writer) , Harvard University / Singapore Consensus Writer
+- Stephen Clare , International AI Safety Report
+- Summer Yue , Meta
+- Sun Jun , Singapore Management University
+- Sunny Yuqing Sun , ByteDance
+- Supheakmungkol Sarin , AI Safety Asia
+I - N
+- Ima (Imane) Bello , Future of Life Institute
+- Jaan Tallinn , Future of Life Institute
+- James Petrie , Future of Life Institute and University of Oxford
+- Jonathan Barry , MILA
+- Jonathan Lee , Concordia AI
+- Julia Chen , Simon Institute for Longterm Governance
+- Karson Elmgren , Institute for AI Policy and Strategy (IAPS)
+- Kat Lyness , AI Security Institute (UK)
+- Katherine Lee , OpenAI
+- Kim Myuhng Joo , Korea AI Safety Institute
+- Kristy Loke , MATS Research
+- Lee Kwee Geak , Infocomm Media Development Authority
+- Leslie Teo , AI Singapore
+- Lisa Soder , EU AI Office
+- Liu Bo , China Academy of Information and Communications Technology (CAICT)
+- Liu Dapeng , Alibaba
+- Lu Wei , Nanyang Technological University
+- Madhulika Srikumar , Partnership on AI
+- Malcolm Murray , SaferAI
+- Mark Brakel , Future of Life Institute
+- Mark Nitzberg , Center for Human-Compatible AI / IASEAI
+- Mary Phuong , Google DeepMind
+- Matthew Jagielski , Anthropic
+- Max Fenkell , Scale AI
+- Meng Ling Yu , Shanghai AI Lab
+- Miro Plueckebaum , Singapore AI Safety Hub (SASH)
+- Neil Davison , HD Centre
+- Ng Kwan Yee , Concordia AI
+- Nicolas Miailhe , AI Safety Connect
+- Niki Iliadis , The Future Society
+- Nur Syahidah Sahrom , Ministry of Digital Development and Information
+T - Z
+- Tan Yong Khiam , NTU / A*STAR
+- Tan Zhi Xuan , National University of Singapore
+- Tian Tian , RealAI
+- Tim Schreier , MATS Research
+- Tori Westerhoff , Microsoft
+- Urvashi Aneja , Digital Futures Lab
+- Vanessa Wilfred , Infocomm Media Development Authority
+- Wayne Tee , Singapore AI Safety Hub (SASH)
+- Xiao Yajun , Huawei Technologies Co., Ltd.
+- Xu Jia , Shanghai AI Lab
+- Xu Wei , Tsinghua University
+- Yang Xiaofang , Ant Group
+- Yifan Jia , AIDX Tech
+- Ying Shao Wei , NCS Pte Ltd
+- Yuejin Du , Zhejiang University, P.R. China
+- Yuma Kurihara , Japan AI Safety Institute
+- Zhang Wenxuan , Singapore University of Technology and Design (SUTD)
+Read about the 2025 International Scientific Exchange on AI Safety and the Singapore Consensus .
+Explore all
+Events
+Asia Creator Summit
+Connect with creators, brands, platforms and industry leaders to create stronger content, unlock new opportunities and grow across markets.
+04 - 05 Dec 2026
+Highlight Event
+13th Singapore Media Festival
+Connecting Asian talent, stories and ideas with the world.
+VARIOUS TIMINGS
+Event
+Technical Sharing Session with AI Wednesdays | IMDA
+IMDA’s Technical Sharing Session is a regular platform where esteemed researchers are invited to present on the latest emerging tech topics.
+VARIOUS TIMINGS
+Stay tuned for our newsletter
+Subscribe now

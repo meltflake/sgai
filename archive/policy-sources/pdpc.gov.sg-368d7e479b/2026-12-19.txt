@@ -1,0 +1,22 @@
+Source: https://www.pdpc.gov.sg/organisations/regulations-decisions/regulatory-guidance/advisory-guidelines-on-use-of-personal-data-in-ai-recommendation-and-decision-systems
+Fetched: 2026-12-19
+Policies: pdpc-advisory-guidelines-on-use-of-personal-data-in-ai
+Raw sha256: eedd6624cadff2ccea92508778d40f0e2707418db37f602da23f100e5936daad
+
+Be aware of scammers impersonating as PDPC officers and report any suspicious activities to the Police. Do not reveal personal information to unknown parties. You may call PDPC (6377 3131) to verify the identity of the alleged PDPC officer. For scam-related advice, visit www.scamshield.gov.sg .
+Close notifications
+These Advisory Guidelines provide:
+- Organisations with more clarity on the use of personal data to train or develop AI to support their efforts to implement AI;
+- Guidance on information to be provided to consumers when seeking consent;
+- Guidance to third-party developers of bespoke AI Systems who may occupy the role of data intermediaries on their obligations under the PDPA; and
+- Guidance on best practices to support businesses in their compliance with the PDPA.
+These Guidelines should be read in conjunction with the following two Advisory Guidelines:
+Advisory Guidelines on Key Concepts in the PDPA
+Advisory Guidelines on the Personal Data Protection Act for Selected Topics
+Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems
+Understand when organisations can use personal data to develop and deploy systems that embed machine learning models (“AI Systems")
+Access Document
+Browse related tag: - Artificial Intelligence (AI)
+Share: - facebook
+- linkedin
+- whatsapp

@@ -1,0 +1,86 @@
+Source: https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/gen-ai-and-digital-foss-ai-governance-playbook
+Fetched: 2026-12-19
+Policies: proposed-model-ai-governance-framework-for-generative-ai
+Raw sha256: 2278ff1964f7a3688d6a28a777c45e8c3e02d6d1ccb764703a0903107e29280f
+
+Close
+Be aware of scammers impersonating as IMDA officers or misrepresenting our policies. Government officials will NEVER call you to transfer money, verify refunds, disclose bank log-in details or request for your personal information. For scam-related advice, please call the ScamShield Helpline at 1799 or go to www.ScamShield.gov.sg
+- Architects of SG's Digital Future
+- Resources
+- Press Releases, Factsheets and Speeches
+- SG launches Gen AI and AI Governance Playbook for Digital FOSS
+Singapore launches Model AI Governance Framework (Gen AI) and AI Governance Playbook for Digital Forum of Small States (Digital FOSS)
+SINGAPORE – 30 MAY 2024
+Model AI Governance Framework (Generative AI)
+1. In 2019, Singapore was among the world’s first to articulate AI governance principles through
+the publication of the Model AI Governance Framework (MGF) 1 , updated in 2020, to promote the responsible use of Traditional AI.
+2. The advent of Generative AI has reinforced existing risks and introduced new ones. In January
+2024, AI Verify Foundation and IMDA extended the work done for Traditional AI and proposed
+the first comprehensive framework for Generative AI governance, pulling together different
+strands of global conversation. The Proposed Model AI Governance Framework for Generative
+AI (MGF-Gen AI) was announced at Davos by Minister for Communications and Information
+for international views.
+- The MGF-Gen AI sets forth a systematic and balanced approach to address generative AI
+concerns while facilitating innovation. It comprises nine dimensions (see Annex A) to be
+looked at in totality, to foster a trusted ecosystem. Within these nine dimensions, the
+framework calls for all key stakeholders, including policymakers, industry, the research
+community, and the broader public, to collectively do their part.
+3. AI Verify Foundation and IMDA have since received over 70 responses on the MGF-Gen AI,
+from a mix of local and international companies (Mediacorp, SIA), tech MNCs (Microsoft,
+OpenAI, Google), audit firms (KPMG, Ernst & Young) and Government agencies (A*STAR, US
+Department of Commerce). Respondents endorsed the MGF-Gen AI as a comprehensive and
+robust approach to Generative AI concerns.
+4. The MGF-Gen AI is finalised today and can be accessed here:
+https://aiverifyfoundation.sg/resources/mgf-gen-ai/ .
+Digital Forum for Small States (Digital FOSS) AI Governance Playbook
+1. The development and adoption of AI poses unique challenges for small states. To enable
+small states to harness AI positively, Singapore will be working with Rwanda to lead the
+development of a Digital Forum of Small States (Digital FOSS) AI Governance Playbook.
+2. Tailored for small states, the playbook will address the challenges associated with the
+secure design, development, evaluation, and implementation of AI systems, taking into
+consideration the unique constraints that small states face.
+3. The aim is to facilitate collaboration among policymakers in FOSS, to establish a trusted
+ecosystem where AI technologies are utilised for the benefit of the public.
+4. Singapore, as the convenor of Digital FOSS, will facilitate the consultation of small states
+on an outline of the playbook during the Digital FOSS Fellowship Programme, which is
+in its second run this year 2 . The outline has been developed in collaboration with
+Rwanda, following preliminary consultations with a few small states at the beginning of
+the year.
+5. The input received from Digital FOSS will play a pivotal role in shaping the playbook as a
+useful guide for small states and foster an inclusive global discourse on AI.
+6. The playbook will be available in end-2024.
+Resource
+- Annex A: Nine Dimensions of the Model AI Governance Framework for Generative AI (408.25KB)
+Footnotes 1 For more information on the first and second editions of MGF: https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework
+2 Established in 1992, FOSS is an informal platform at the UN for small states to discuss issues of mutual concern.
+In 2022, Singapore (one of the founding members of FOSS) introduced Digital as a new pillar of FOSS
+engagement. The Digital FOSS Fellowship Programme is a one-week programme for high-level representatives
+of FOSS member states. The inaugural Fellowship Programme was held in 2023 and the 2024 edition is expected
+to receive at least 14 Digital FOSS Fellows.
+Share:
+-
+-
+Issued by the Infocomm Media Development Authority
+About the Infocomm Media Development Authority (IMDA)
+The Infocomm Media Development Authority (IMDA) leads Singapore’s digital transformation by developing a vibrant digital economy and an inclusive digital society. As Architects of Singapore’s Digital Future, we foster growth in Infocomm Technology and Media sectors in concert with progressive regulations, harnessing frontier technologies, and developing local talent and digital infrastructure ecosystems to establish Singapore as a digital metropolis.
+For more news and information, visit www.imda.gov.sg or follow IMDA on LinkedIn (@IMDA), Facebook (@IMDAsg) and Instagram (@IMDAsg).
+For media clarifications, please contact:
+(Ms) Brenda Tan
+Manager
+(Communications and Marketing)
+IMDA
+Email: media@imda.gov.sg
+Explore more
+Related Programmes
+5G Open Testbed Programme
+5G Open Testbed
+More than just connectivity, 5G is a game changer in this digital journey. It is the foundation which will enable transformative...
+Tropical Data Centre (DC) Standard Programme
+Tropical Data Centre (DC) Standard
+Data centres in tropical climates face unique cooling challenges. Learn how Singapore's Tropical Data Centre standard (SS...
+IMDA Accreditation Certification +1 - Programme
+IMDA Accreditation
+We accredit promising technology firms to qualify them for government and large enterprise buyers. Both supplier and customer win...
+View all programmes
+Stay tuned for our newsletter
+Subscribe now
