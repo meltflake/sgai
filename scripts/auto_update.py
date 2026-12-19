@@ -873,6 +873,44 @@ def _restore_checkout(branch: str, logger):
         logger.warning(f"⚠ checkout 无法从 {current} 恢复到 {branch}: {r.stderr.strip()[:200]}")
 
 
+def sync_main(logger, cwd: Path = PROJECT_ROOT) -> str:
+    """Fast-forward the local main to origin/main before a run.
+
+    launchd starts the run in the local checkout and nothing pulled it, so
+    every data-refresh PR branched from a stale main (2026-12-19: the Mac
+    was one release behind). Only a clean main is moved, and only by a
+    fast-forward; any other state is left as it is and logged.
+    Returns one of: updated, current, skipped:<reason>, failed:<step>.
+    """
+    import subprocess
+
+    def git(*args: str) -> "subprocess.CompletedProcess[str]":
+        return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True)
+
+    branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    if branch != "main":
+        logger.warning(f"⚠ 未更新 main：当前在分支 {branch or '?'}")
+        return "skipped:branch"
+    if git("status", "--porcelain", "--untracked-files=no").stdout.strip():
+        logger.warning("⚠ 未更新 main：有未提交的改动")
+        return "skipped:dirty"
+    before = git("rev-parse", "HEAD").stdout.strip()
+    r = git("fetch", "--quiet", "origin", "main")
+    if r.returncode != 0:
+        logger.warning(f"⚠ 未更新 main：git fetch 失败 {r.stderr.strip()[:200]}")
+        return "failed:fetch"
+    r = git("merge", "--ff-only", "--quiet", "origin/main")
+    if r.returncode != 0:
+        logger.warning(f"⚠ 未更新 main：无法快进 {r.stderr.strip()[:200]}")
+        return "failed:merge"
+    after = git("rev-parse", "HEAD").stdout.strip()
+    if after == before:
+        logger.info("main 已是最新")
+        return "current"
+    logger.info(f"main 已更新 {before[:7]} → {after[:7]}")
+    return "updated"
+
+
 # ── 管线选择 + 运行（normal / --schedule / --due 共用）─────────────────────────
 def select_pipelines(registry: dict, schedules: set[str] | None, only_set: set[str] | None) -> list[dict]:
     """Filter registry entries by schedule set (None = all) and an optional id allowlist."""
@@ -1186,6 +1224,12 @@ def main():
     logger.info("=" * 50)
     logger.info("AISG 数据自动更新开始")
     logger.info("=" * 50)
+
+    # Pipelines run the code and data of the local checkout. Bring main up to
+    # date first; the registry is read again so a new pipeline list applies.
+    if not args.dry_run:
+        sync_main(logger)
+        registry = load_registry()
 
     state = load_state()
     start_time = time.time()
