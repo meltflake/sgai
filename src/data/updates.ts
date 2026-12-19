@@ -96,6 +96,28 @@ const MANUAL_TYPES = new Set<UpdateType>(['site', 'fix', 'longform']);
 // sort regardless. Add new entries at the top.
 export const MANUAL_UPDATES: Update[] = [
   {
+    date: '2026-12-20',
+    type: 'site',
+    title: '六个维度的数字和三处摘要更新到 2026 年 12 月',
+    titleEn: 'Six tracker dimensions and three summary pages updated to December 2026',
+    summary:
+      '六个维度的每个数字都对照官方原文重新核对，找不到出处的数字已删除。企业 AI 采用率改为 2025 年的数字：非中小企业 70.4%，中小企业 23.4%。创业者页补上美国 2026 年 11 月的芯片许可证规则、EDGE 津贴和金管局的 AI 指南。',
+    summaryEn:
+      'Each number in the six dimensions was checked against the official text again, and numbers with no source were removed. Enterprise AI adoption now shows 2025 data: 70.4% of non-SMEs and 23.4% of SMEs. The founders guide adds the US chip licence rule of November 2026, the EDGE Grant and the MAS guidelines on AI.',
+    links: [
+      {
+        href: '/tracker/',
+        label: '六个维度',
+        labelEn: 'Six dimensions',
+      },
+      {
+        href: '/guides/founders/',
+        label: '在新加坡做 AI 公司',
+        labelEn: 'Building an AI company in Singapore',
+      },
+    ],
+  },
+  {
     date: '2026-12-19',
     type: 'site',
     title: '新增“政府的 AI 目标”：10 个目标的期限和最新进度',
