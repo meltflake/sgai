@@ -50,15 +50,7 @@ const { socialLinks = [], links = [], footNote = '' } = Astro.props;
     <div
       class="flex flex-col gap-3 border-t border-subtle py-6 text-sm text-muted md:flex-row md:items-center md:justify-between"
     >
-      <div>
-        {footNote}
-        <span>
-          · Powered by{' '}
-          <a href="https://tealseed.com" target="_blank" rel="noopener" class="underline-offset-4 hover:underline">
-            TealSeed
-          </a>
-        </span>
-      </div>
+      <div>{footNote}</div>
       <div class="-ml-2 flex items-center gap-1">
         {
           socialLinks.map(({ ariaLabel, href, icon }) => (
