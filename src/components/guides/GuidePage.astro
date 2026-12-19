@@ -1,0 +1,110 @@
+---
+// /guides/<id>/ body. Questions grouped in sections. Each question has a
+// short answer, then the records behind the answer, then official pages.
+import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+import RecordRows from '~/components/record/RecordRows.astro';
+import type { Guide } from '~/data/guides';
+import { questionRecords } from '~/utils/guides';
+import { toRow } from '~/utils/record';
+
+interface Props {
+  guide: Guide;
+  lang: Lang;
+}
+const { guide, lang } = Astro.props;
+const text = <T extends object>(record: T, field: string) => pickLocalized<string>(record, field, lang) ?? '';
+---
+
+<section class="obs-container pb-10 pt-12 md:pt-16">
+  <p class="obs-eyebrow mb-5">
+    <a class="hover:text-primary" href={localizedHref('/guides/', lang)}>{t(lang, 'guidesTitle')}</a>
+  </p>
+  <h1 class="t-h1">{text(guide, 'title')}</h1>
+  <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{text(guide, 'lead')}</p>
+  <p class="mt-4 max-w-2xl text-sm text-muted">
+    {t(lang, 'guideReviewed')}
+    {guide.reviewedAt} · {t(lang, 'guideNotAdvice')}
+  </p>
+
+  <nav class="mt-10" aria-label={t(lang, 'guideContents')}>
+    {
+      guide.sections.map((s) => (
+        <div class="mt-6">
+          <h2 class="text-sm text-muted">{text(s, 'title')}</h2>
+          <ol class="mt-1">
+            {s.questions.map((q) => (
+              <li class="border-b border-subtle">
+                <a class="block py-3 leading-snug hover:text-primary" href={`#${q.id}`}>
+                  {text(q, 'question')}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))
+    }
+  </nav>
+</section>
+
+{
+  guide.sections.map((s) => (
+    <section class="obs-container obs-section">
+      <h2 class="obs-eyebrow">{text(s, 'title')}</h2>
+      {s.questions.map((q) => {
+        const rows = questionRecords(q).map((e) => toRow(e, lang));
+        return (
+          <article class="mt-10 scroll-mt-24" id={q.id}>
+            <h3 class="t-h3">{text(q, 'question')}</h3>
+            <p class="mt-4 max-w-2xl leading-relaxed">{text(q, 'answer')}</p>
+            {rows.length > 0 && (
+              <div class="mt-6">
+                <h4 class="text-sm text-muted">{t(lang, 'guideRecords')}</h4>
+                <RecordRows rows={rows} lang={lang} />
+              </div>
+            )}
+            {q.sources && q.sources.length > 0 && (
+              <div class="mt-6">
+                <h4 class="text-sm text-muted">{t(lang, 'guideOfficialSources')}</h4>
+                <ul class="mt-1">
+                  {q.sources.map((src) => (
+                    <li class="py-1">
+                      <a class="obs-link" href={src.url} rel="noopener">
+                        {text(src, 'label')} ↗
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {q.more && q.more.length > 0 && (
+              <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                {q.more.map((m) => (
+                  <a class="obs-link" href={localizedHref(m.href, lang)}>
+                    {text(m, 'label')} →
+                  </a>
+                ))}
+              </p>
+            )}
+          </article>
+        );
+      })}
+    </section>
+  ))
+}
+
+<section class="obs-container obs-section">
+  <h2 class="t-h3">{t(lang, 'guideOfficialTitle')}</h2>
+  <p class="mb-6 mt-2 max-w-2xl text-muted">{t(lang, 'guideOfficialDesc')}</p>
+  <ul>
+    {
+      guide.official.map((o) => (
+        <li class="border-b border-subtle py-3">
+          <a class="hover:text-primary" href={o.url} rel="noopener">
+            {text(o, 'label')} ↗
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-8 max-w-2xl text-sm text-muted">{t(lang, 'guideCorrection')}</p>
+</section>

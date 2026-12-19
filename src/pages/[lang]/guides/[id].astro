@@ -1,0 +1,30 @@
+---
+// /<lang>/guides/<id>/ — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import GuidePage from '~/components/guides/GuidePage.astro';
+import { guides, type Guide } from '~/data/guides';
+import { NON_DEFAULT_ROUTE_LOCALES, t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+
+export function getStaticPaths() {
+  return NON_DEFAULT_ROUTE_LOCALES.flatMap((lang) =>
+    guides.map((guide) => ({ params: { lang, id: guide.id }, props: { guide } }))
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { guide } = Astro.props as { guide: Guide };
+---
+
+<Layout
+  metadata={{
+    title: pickLocalized<string>(guide, 'title', lang) ?? guide.title,
+    description: pickLocalized<string>(guide, 'summary', lang) ?? guide.summary,
+  }}
+  breadcrumbs={[
+    { label: t(lang, 'guidesTitle'), href: localizedHref('/guides/', lang) },
+    { label: pickLocalized<string>(guide, 'title', lang) ?? guide.title },
+  ]}
+  lang={lang}
+>
+  <GuidePage guide={guide} lang={lang} />
+</Layout>

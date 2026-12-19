@@ -1,0 +1,20 @@
+---
+// /<lang>/guides/ — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import GuidesIndex from '~/components/guides/GuidesIndex.astro';
+import { NON_DEFAULT_ROUTE_LOCALES, t, type Lang } from '~/i18n';
+
+export function getStaticPaths() {
+  return NON_DEFAULT_ROUTE_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'guidesTitle'), description: t(lang, 'guidesDesc') }}
+  breadcrumbs={[{ label: t(lang, 'guidesTitle') }]}
+  lang={lang}
+>
+  <GuidesIndex lang={lang} />
+</Layout>

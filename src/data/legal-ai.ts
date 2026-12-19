@@ -36,6 +36,10 @@ export interface LegalItem {
    *  Set automatically by emit pipelines; manual additions must set it too.
    *  Old records may be undefined → not surfaced. */
   addedAt?: string;
+  /** YYYY-MM: the month Parliament passed the Act. Set it only on a statute
+   *  that has no entry in src/data/policies.ts. The item then shows in the
+   *  record's "done" layer (src/utils/record.ts) and on the year pages. */
+  recordDate?: string;
   topicIds?: string[]; // controlled topic ids (src/data/topics.ts); explicit values override topic-mappings
 }
 
@@ -168,6 +172,7 @@ export const sections: LegalSection[] = [
         titleJa: 'オンライン犯罪危害法令（OCHA）',
         titleEn: 'Online Criminal Harms Act (OCHA)',
         date: '2023-07',
+        recordDate: '2023-07',
         authority: 'MHA',
         authorityEn: 'Ministry of Home Affairs (MHA)',
         authorityUrl: 'https://www.mha.gov.sg/',
@@ -197,6 +202,7 @@ export const sections: LegalSection[] = [
         titleJa: '選挙（オンライン広告の完全性）（改正）法案',
         titleEn: 'Elections (Integrity of Online Advertising) (Amendment) Bill',
         date: '2024-09',
+        recordDate: '2024-09',
         authority: 'MDDI / Elections Department',
         authorityEn: 'MDDI / Elections Department',
         authorityUrl: 'https://www.mddi.gov.sg/',
@@ -227,6 +233,7 @@ export const sections: LegalSection[] = [
         titleJa: '刑事法（雑則改正）法 2025',
         titleEn: 'Criminal Law (Miscellaneous Amendments) Act 2025',
         date: '2025-11 通过，AI 相关条款 2026-08-17 生效',
+        recordDate: '2025-11',
         dateEn: 'Passed 2025-11; AI provisions in force 2026-08-17',
         dateJa: '2025-11 可決、AI 関連条項は 2026-08-17 施行',
         dateKo: '2025-11 통과, AI 관련 조항 2026-08-17 시행',
@@ -260,6 +267,7 @@ export const sections: LegalSection[] = [
         titleJa: 'オンライン安全（救済と説明責任）法 2025',
         titleEn: 'Online Safety (Relief and Accountability) Act 2025',
         date: '2025-11 通过，2026-06-29 生效',
+        recordDate: '2025-11',
         dateEn: 'Passed 2025-11, in force 2026-06-29',
         dateJa: '2025-11 可決、2026-06-29 施行',
         dateKo: '2025-11 통과, 2026-06-29 시행',
@@ -308,6 +316,7 @@ export const sections: LegalSection[] = [
         titleJa: 'デジタルインフラ法案（DIB、草案）',
         titleEn: 'Digital Infrastructure Act 2026',
         date: '2026-10 通过，生效日期待公布',
+        recordDate: '2026-10',
         dateEn: 'Passed 2026-10; commencement date not yet set',
         authority: '数码发展及新闻部 (MDDI) / 资讯通信媒体发展局 (IMDA)',
         authorityKo: '디지털 개발 및 정보부(MDDI) / 정보통신미디어개발청(IMDA)',

@@ -1,0 +1,16 @@
+---
+// /guides/ (en) — thin wrapper.
+import Layout from '~/layouts/PageLayout.astro';
+import GuidesIndex from '~/components/guides/GuidesIndex.astro';
+import { t } from '~/i18n';
+
+const lang = 'en' as const;
+---
+
+<Layout
+  metadata={{ title: t(lang, 'guidesTitle'), description: t(lang, 'guidesDesc') }}
+  breadcrumbs={[{ label: t(lang, 'guidesTitle') }]}
+  lang={lang}
+>
+  <GuidesIndex lang={lang} />
+</Layout>

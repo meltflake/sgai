@@ -1,0 +1,32 @@
+---
+// /guides/ body. One row per guide.
+import { t, pickLocalized, localizedHref, type Lang } from '~/i18n';
+import { guides } from '~/data/guides';
+import { questionCount } from '~/utils/guides';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<section class="obs-container pb-16 pt-12 md:pt-16">
+  <h1 class="t-h1">{t(lang, 'guidesTitle')}</h1>
+  <p class="mt-4 max-w-2xl text-lg text-muted">{t(lang, 'guidesDesc')}</p>
+  <ul class="mt-10">
+    {
+      guides.map((g) => (
+        <li class="border-b border-subtle py-6">
+          <a class="group block" href={localizedHref(`/guides/${g.id}/`, lang)}>
+            <h2 class="t-h3 group-hover:text-primary">{pickLocalized(g, 'title', lang)}</h2>
+            <p class="mt-2 max-w-2xl text-muted">{pickLocalized(g, 'summary', lang)}</p>
+            <p class="mt-2 text-sm text-muted">
+              {t(lang, 'guideQuestionCount').replace('{n}', String(questionCount(g)))} · {t(lang, 'guideReviewed')}
+              {g.reviewedAt}
+            </p>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</section>

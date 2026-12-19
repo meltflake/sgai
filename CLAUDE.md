@@ -11,7 +11,7 @@
 目的、范围和不做的事见 [`docs/intent.md`](docs/intent.md)，行为和验收见 [`docs/spec.md`](docs/spec.md)。要点：
 
 - **定位**：一份长期记录。记录新加坡政府在 AI 上说了什么、做了什么、结果怎样。国会是时间主轴。
-- **四层**：说（国会辩论、部长演讲）、做（政策、法案、征询）、果（固定指标）、判断（文章、年度观察）。分层逻辑在 [src/utils/record.ts](src/utils/record.ts)，首页、年份页和议题页都从这里取数。
+- **四层**：说（国会辩论、部长演讲）、做（政策、法律、法案、征询）、果（固定指标）、判断（文章、年度观察）。分层逻辑在 [src/utils/record.ts](src/utils/record.ts)，首页、年份页和议题页都从这里取数。
 - **语言**：`en`、`zh`、`zh-tw` 三种。英文是默认路由，简体中文是数据基础字段，繁体由 OpenCC 派生。**日文和韩文版已下线**（`/ja/*`、`/ko/*` 在 `public/_redirects` 301 到英文页）。数据文件里已有的 `*Ja` / `*Ko` 字段保留但不再渲染，新记录不用写。
 - **导航**：页头只有六项：年份、议题、国会、政策、数据、文章。其余栏目在页脚。
 - **存档栏目**：videos、signals、benchmarking、opensource、community-opensource、fieldnotes、challenges、evolution、references。页面和网址保留，不再更新，页面顶部有存档提示（[PageLayout.astro](src/layouts/PageLayout.astro) 的 `ARCHIVED`）。视频页另加 noindex。不要给存档栏目加新记录。
@@ -409,6 +409,7 @@ author: '新加坡 AI 观察'
 
 - 头部/底部导航：`src/navigation.ts`
 - 首页：`src/components/home/HomePage.astro`，内容全部从数据派生（[src/utils/record.ts](src/utils/record.ts)），无需手动维护。年度观察在 `record.ts` 的 `ANNUAL_REVIEW_SLUG` 里按年份登记文章 slug
+- 按问题读：`/guides/` 的数据在 `src/data/guides.ts`（创业者、居民各一页）。回答只写记录里有的内容并标明日期；`records` 填记录 key（`debate:<id>`、`policy:<id>`、`law:<slug>`、`essay:<slug>`），key 不存在时构建失败；`sources` 里的官方链接要核对状态码和页面内容；改完更新 `reviewedAt`。已通过的法律要进年份页，就在 `src/data/legal-ai.ts` 的条目上填 `recordDate`
 
 ## 国会辩论数据更新（Hansard Pipeline）
 
