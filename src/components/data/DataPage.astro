@@ -63,6 +63,7 @@ const DOWNLOADS = ['debates.json', 'debates.csv', 'policies.json', 'tracker.json
             <tr class="border-b border-subtle">
               <th class="py-3 font-normal" scope="row">
                 {formatMonth(month, lang)}
+                {s?.partial && ' *'}
               </th>
               {s ? (
                 <>
@@ -80,6 +81,11 @@ const DOWNLOADS = ['debates.json', 'debates.csv', 'policies.json', 'tracker.json
       }
     </tbody>
   </table>
+  {
+    months.some((m) => byMonth.get(m)?.partial) && (
+      <p class="mt-4 max-w-2xl text-sm text-muted">{t(lang, 'dataJobsPartial')}</p>
+    )
+  }
   <p class="mt-6 max-w-2xl text-sm text-muted">
     {t(lang, 'dataJobsMethod')}
     {

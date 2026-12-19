@@ -1074,6 +1074,7 @@ export const zh = {
   dataJobsMedian: '月薪中位数',
   dataJobsMonth: '月份',
   dataJobsMissing: '未采集',
+  dataJobsPartial: '* 当月采集中断，只存下职位总数和月薪中位数。',
   dataJobsMethod: '口径：四个固定搜索词的职位去重合计；月薪取披露区间的中点。',
   dataDimensionsTitle: '六个维度',
   dataDimensionsDesc: '投入、人才、算力、产业、研究、治理。每个维度列出关键指标和出处。',
@@ -1864,6 +1865,7 @@ export const en: Partial<Record<keyof typeof zh, string>> = {
   dataJobsMedian: 'Median monthly salary',
   dataJobsMonth: 'Month',
   dataJobsMissing: 'Not collected',
+  dataJobsPartial: '* The run stopped partway that month. Only the total and the median salary were recorded.',
   dataJobsMethod:
     'Method: postings from four fixed search terms, counted once each. Salary is the midpoint of the disclosed range.',
   dataDimensionsTitle: 'Six dimensions',
