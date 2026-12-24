@@ -95,6 +95,11 @@
     "date": "2022-03-08",
     "decidedAt": "2026-12-16"
   },
+  "cos-2023-speech": {
+    "reason": "pre-floor",
+    "date": "2023-02-24",
+    "decidedAt": "2026-12-23"
+  },
   "mas--building-trusted-foundations-for-digital-finance": {
     "reason": "non-ai",
     "decidedAt": "2026-11-11",
@@ -184,6 +189,11 @@
     "reason": "non-ai",
     "decidedAt": "2026-12-16",
     "note": "Speech concerns precious metals market infrastructure, gold trading, clearing systems and vaulting in Singapore; tokenis"
+  },
+  "mas--remarks-by-minister-chee-hong-tat-at-the-book-launch-for-17th-s-r-nathan-fellow": {
+    "reason": "non-ai",
+    "decidedAt": "2026-12-23",
+    "note": "The speech is about Singapore's equities market review and growth capital ecosystem, and mentions technology only in pas"
   },
   "moh--addenda-to-president-s-address-caring-society": {
     "reason": "pre-floor",
