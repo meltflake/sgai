@@ -12,6 +12,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import { extractParagraphs, extractDate, extractH1, splitMasPoints } from '../fetch.ts';
 
@@ -148,4 +149,40 @@ test('MAS splitter: dates and decimals do not trigger false splits', () => {
   // point markers (digit-dot-space followed by a capital) do.
   const out = splitMasPoints(p);
   assert.equal(out.length, 1);
+});
+
+test('PMO: people and topic tags are dropped, hex entities are decoded', () => {
+  const html = `<main><h1>PM Lawrence Wong at the Fireside Chat</h1>
+<p class="prose-label-sm-medium text-base-content">17 December 2026</p>
+<p class="prose-label-sm">People</p>
+<p class="prose-label-sm-medium line-clamp-1">PM Lawrence Wong</p>
+<p class="prose-label-sm">Topics</p>
+<p class="prose-label-sm-medium line-clamp-1">Science and technology</p>
+<p class="prose-title-lg">Transcript of the dialogue in Ottawa.</p>
+<p>We&#x27;ve always regarded Singapore as an improbable country.</p>
+<p>&#X201C;Winter&#xA0;is Coming&#x201D;</p>
+<p>&bull; First, a reliable partner.</p>
+<p>It&#39;s true.</p>
+<p>Thank you.</p></main>`;
+  assert.deepEqual(
+    extractParagraphs(html, {
+      sourceUrl: 'https://www.pmo.gov.sg/newsroom/x/',
+      title: 'PM Lawrence Wong at the Fireside Chat',
+    }),
+    [
+      'Transcript of the dialogue in Ottawa.',
+      "We've always regarded Singapore as an improbable country.",
+      '“Winter is Coming”',
+      '• First, a reliable partner.',
+      "It's true.",
+      'Thank you.',
+    ]
+  );
+});
+
+test('speech data files contain no raw HTML entities', () => {
+  for (const file of ['src/data/voices.ts', 'src/data/speech-transcripts.ts']) {
+    const hits = readFileSync(file, 'utf8').match(/&(?:#x?[0-9a-f]+|[a-z]{2,});/gi) ?? [];
+    assert.equal(hits.length, 0, `${file}: ${hits.length} raw entities, first: ${hits[0]}`);
+  }
 });

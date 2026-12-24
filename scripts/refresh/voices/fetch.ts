@@ -66,6 +66,10 @@ const NOISE_LINES = new Set(['***', '.  .  .  .  .', '. . . . .', 'Topics', 'Sum
 // date marker, not speech text.
 const PUBLISHED_ON_RE = /^Published on:/i;
 
+// PMO renders the date and the People / Topics tags above the speech as
+// <p class="prose-label-…">. Body text never uses these classes.
+const LABEL_CLASS_RE = /\bprose-label-/;
+
 function sleep(ms: number): Promise<void> {
   return new Promise((r) => setTimeout(r, ms));
 }
@@ -87,7 +91,10 @@ function decodeEntities(s: string): string {
     .replace(/&hellip;/g, '…')
     .replace(/&mdash;/g, '—')
     .replace(/&ndash;/g, '–')
-    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)));
+    .replace(/&bull;/g, '•')
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/\u00a0/g, ' ');
 }
 
 function stripInlineTags(html: string): string {
@@ -181,8 +188,9 @@ export interface ExtractOptions {
  *  / NOISE_LINES / the MDDI breadcrumb header / title fragments. */
 function extractPs(chunk: string, opts: ExtractOptions = {}): string[] {
   const out: string[] = [];
-  for (const m of chunk.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)) {
-    const text = stripInlineTags(m[1]);
+  for (const m of chunk.matchAll(/<p([^>]*)>([\s\S]*?)<\/p>/gi)) {
+    if (LABEL_CLASS_RE.test(m[1])) continue;
+    const text = stripInlineTags(m[2]);
     if (!text) continue;
     if (NOISE_LINES.has(text)) continue;
     if (SKIP_SUBSTRINGS.some((s) => text.includes(s))) continue;
