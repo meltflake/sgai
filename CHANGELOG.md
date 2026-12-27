@@ -4,7 +4,17 @@
 
 ---
 
-## 0.35.1 — 2026-12-24
+## 0.35.2 — 2026-12-27
+
+### 修正：周度评估的两个长期误报和四条死链
+
+背景：0.30.0（2026-12-18）下线了日文和韩文版，路由 301 到英文页。但 `i18n-coverage` 评估脚本没有跟着改，仍然要求 `*Ja` / `*Ko` 字段和日文页面。每次周度评估都因此报错：Layer A 报 454 个“无配对”字段，Layer B/C/D 报上千个“缺 ja 兄弟页”。这是评估脚本与站点现状脱节，不是站点缺陷。
+
+- `scripts/evals/i18n-coverage/check.ts`：四个层级都改为三语现状——Layer A 只要求 `*En` 兄弟；Layer B 站点地图只要求 zh + en；Layer C hreflang 只要求 zh-CN / en / x-default；Layer D 纯度只扫 en 和 zh-tw。日韩字段保留不动。
+- `scripts/lib/url-check.ts`：URL 检查器两个误报根源已修复。其一，HEAD 返回 4xx 时现在会用 GET 复核（mindline.sg HEAD 400、GET 200）。其二，改用两套 User-Agent：完整 Chrome UA 先试，失败后用裸 `Mozilla/5.0` 复试。某些站点的防火墙会识别“过于完美”的 Chrome UA 并切断 HTTP/2 连接（oxfordinsights.com 每周报 ERR，simonchesterman.com 每周报 502，自 2026-11 起），裸 UA 能通过；而 moovita.com 只认完整 UA。每个 URL 两套都试过才判定失效。
+- 死链替换：`opensource.ts` 的 SEA-Guard 集合页已删（404，且无存档），主链接改为 Hugging Face 搜索页；`tracker.ts` 的 AI Verify 认证测试机构改引 AI Verify 官方页（原 Allen & Gledhill 页 404）；`references.ts` 的 Tortoise Global AI Index 改为 2025-03 存档快照（原页所在栏目整体 500）；`signals.ts` 的 CNA 文章改 2026-11-26 存档快照（原页 404）。
+
+---
 
 ### 修正：演讲页的撇号乱码和多余标签
 

@@ -5,23 +5,23 @@
 //
 // Layer A — DATA (this file's primary scope, --layer=a):
 //   For every src/data/*.ts, walk the AST and assert every record's
-//   user-visible CJK string AND array field has `*En`, `*Ja`, and `*Ko`
-//   siblings. Wraps lib/i18n-pair.ts:findUnpairedFields with
-//   locales=['en','ja','ko'] over the full data dir, and produces a
-//   coverage % per file.
+//   user-visible CJK string AND array field has an `*En` sibling.
+//   Wraps lib/i18n-pair.ts:findUnpairedFields with locales=['en'] over
+//   the full data dir, and produces a coverage % per file.
+//   (ja/ko retired with 0.30.0 — 2026-12-18; their routes 301 to en and
+//   new records no longer carry *Ja/*Ko siblings.)
 //
 // Layer B — SITEMAP parity (--layer=b):
 //   After build, parse dist/sitemap-*.xml and assert every URL has
-//   a zh / en / ja sibling. Allow-list single-locale blog posts.
+//   a zh / en sibling. Allow-list single-locale blog posts.
 //
 // Layer C — HREFLANG parity (--layer=c):
 //   Walk dist/**/*.html, assert <link rel=alternate hreflang=...> covers
-//   zh-CN / en / ja / x-default.
+//   zh-CN / en / x-default.
 //
 // Layer D — PURITY (--layer=d):
-//   en pages: no Chinese/Japanese/Korean script.
-//   ja pages: must contain hiragana/katakana (catches "shipped en text
-//   under /ja/ slug" mistakes).
+//   en pages: no Chinese/Japanese/Korean script. Delegates to
+//   scripts/i18n-check.mjs (en, zh-tw).
 //
 // Default (no --layer flag) runs Layer A only — the only zero-cost,
 // no-build-required gate. Layers B/C/D require `npm run build` first.
@@ -51,7 +51,7 @@ const DATA_DIR = join(REPO_ROOT, 'src', 'data');
 const DIST_DIR = join(REPO_ROOT, 'dist');
 const REPORT_DIR = join(import.meta.dirname, 'reports');
 
-const LOCALES = ['en', 'ja', 'ko'] as const;
+const LOCALES = ['en'] as const;
 
 type Layer = 'a' | 'b' | 'c' | 'd';
 
@@ -304,20 +304,18 @@ function runLayerB(): { issues: SitemapIssue[]; totalUrls: number; passed: boole
   }
 
   // Single-locale-allowed paths: blog/fieldnotes/updates can be partially translated.
-  // Everywhere else, three-language parity is required.
+  // Everywhere else, two-language parity is required.
   const SINGLE_OK = /^\/(blog|fieldnotes|updates)\//;
 
-  // Parity is enforced for the mandatory trio only — zh (source) + en + ja
-  // (CLAUDE.md: only *En + *Ja data fields are required). ko and zh-tw are
-  // best-effort locales (ko backfilling, zh-tw OpenCC-derived); their pages are
-  // still recorded above so they don't pollute the en bucket, but their absence
-  // is not a parity failure.
+  // Parity is enforced for zh (source) + en only. ja and ko routes retired
+  // with 0.30.0 (2026-12-18, 301 to en). zh-tw is OpenCC-derived and
+  // best-effort; its pages are still recorded above so they don't pollute
+  // the en bucket, but its absence is not a parity failure.
   const issues: SitemapIssue[] = [];
   for (const [path, langs] of byPath) {
     const missing: string[] = [];
     if (!langs.has('en')) missing.push('en');
     if (!langs.has('zh')) missing.push('zh');
-    if (!langs.has('ja')) missing.push('ja');
     if (missing.length === 0) continue;
     if (SINGLE_OK.test(path)) continue;
     issues.push({ url: `${origin}${path}`, missing });
@@ -402,7 +400,7 @@ function isCrossPageCanonical(html: string, file: string): boolean {
 
 function runLayerC(): { issues: HreflangIssue[]; totalPages: number; passed: boolean; skipped: boolean } {
   if (!existsSync(DIST_DIR)) return { issues: [], totalPages: 0, passed: false, skipped: true };
-  const required = ['zh-CN', 'en', 'ja', 'x-default'];
+  const required = ['zh-CN', 'en', 'x-default'];
   const issues: HreflangIssue[] = [];
   let total = 0;
   for (const file of walkHtml(DIST_DIR)) {
@@ -427,10 +425,9 @@ function runLayerC(): { issues: HreflangIssue[]; totalPages: number; passed: boo
 // heuristic for ja pages. Reinventing that here was producing thousands
 // of false positives on the language toggle widget.
 //
-// Layer D runs i18n-check.mjs once per non-default locale (en, ja, zh-tw, ko)
-// and rolls up exit codes + line counts. zh-tw / ko were added for the 5-locale
-// site — i18n-check.mjs now scans EN-sentence residue + marker-violations there
-// against its own ratchet baseline.
+// Layer D runs i18n-check.mjs once per non-default locale (en, zh-tw).
+// ja/ko routes retired with 0.30.0 (2026-12-18) — dist no longer builds
+// those trees, so scanning them would fail on a missing directory.
 
 interface PurityRunResult {
   locale: string;
@@ -445,7 +442,7 @@ function runLayerD(): {
 } {
   if (!existsSync(DIST_DIR)) return { results: [], passed: false, skipped: true };
   const results: PurityRunResult[] = [];
-  for (const lang of ['en', 'ja', 'zh-tw', 'ko']) {
+  for (const lang of ['en', 'zh-tw']) {
     const r = spawnSync('node', ['scripts/i18n-check.mjs', '--lang', lang], {
       cwd: REPO_ROOT,
       encoding: 'utf8',

@@ -122,19 +122,28 @@ async function checkWithRetry(url: string, timeoutMs: number, retries: number): 
   return status;
 }
 
-const BROWSER_UA =
+const FULL_BROWSER_UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 13_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
-/**
- * HTTP status via the system curl, or null when curl is missing, fails to
- * connect, or prints something that is not a status code. HEAD first; a
- * 4xx/5xx HEAD is re-tried as GET because some servers reject HEAD.
- * `curlBin` is injectable for tests.
- */
+// Two UA personalities, tried in order. The full Chrome UA keeps bot-walled
+// hosts happy (LinkedIn 404, several .gov.sg pages 403, moovita.com 406 with a
+// bare UA). But some WAFs fingerprint the "too perfect" Chrome UA over HTTP/2
+// and kill the stream: oxfordinsights.com → ERR_HTTP2_STREAM_ERROR and
+// simonchesterman.com → 502, both stable since 2026-11 and flagged as broken
+// by every weekly url-health run. A bare `Mozilla/5.0` passes those. Every URL
+// gets both personalities before the checker calls it broken.
+const USER_AGENTS = [FULL_BROWSER_UA, 'Mozilla/5.0'];
+
+/** HTTP status via the system curl, or null when curl is missing or every
+ *  attempt fails to produce a status code. Per UA: HEAD first; a >=400 HEAD is
+ *  re-tried as GET because some servers reject HEAD or answer GET 200 where
+ *  HEAD 400 (mindline.sg). The first "good" result (<400 or a soft-wall code)
+ *  wins; otherwise the last status seen is returned.
+ *  `curlBin` is injectable for tests. */
 export function curlStatus(url: string, timeoutMs: number, curlBin = 'curl'): number | null {
   const maxTime = String(Math.max(1, Math.ceil(timeoutMs / 1000)));
-  const run = (method: 'HEAD' | 'GET'): number | null => {
-    const args = ['-sS', '-o', '/dev/null', '-w', '%{http_code}', '-L', '-m', maxTime, '-A', BROWSER_UA];
+  const run = (ua: string, method: 'HEAD' | 'GET'): number | null => {
+    const args = ['-sS', '-o', '/dev/null', '-w', '%{http_code}', '-L', '-m', maxTime, '-A', ua];
     if (method === 'HEAD') args.push('-I');
     args.push(url);
     const r = spawnSync(curlBin, args, { encoding: 'utf8', timeout: timeoutMs * 2 + 2000 });
@@ -142,25 +151,25 @@ export function curlStatus(url: string, timeoutMs: number, curlBin = 'curl'): nu
     const code = Number((r.stdout || '').trim());
     return Number.isInteger(code) && code >= 100 && code <= 599 ? code : null;
   };
-  const head = run('HEAD');
-  if (head !== null && head < 400) return head;
-  const get = run('GET');
-  return get ?? head;
+  let last: number | null = null;
+  for (const ua of USER_AGENTS) {
+    const head = run(ua, 'HEAD');
+    if (head !== null && head < 400) return head;
+    const get = run(ua, 'GET');
+    const code = get ?? head;
+    if (code !== null && (code < 400 || code === 401 || code === 403 || code === 429 || code === 999)) return code;
+    if (code !== null) last = code;
+  }
+  return last;
 }
 
 async function checkOne(url: string, timeoutMs: number): Promise<number | string> {
-  // Browser-shaped User-Agent. A bare "sgai url-check" UA gets bot-walled
-  // (LinkedIn 404, several .gov.sg pages 403). Sites that block bots on
-  // a real browser UA via JS challenge already return 999 / 403, which
-  // isReachable treats as soft-warn anyway.
-  const headers = {
-    'User-Agent':
-      'Mozilla/5.0 (Macintosh; Intel Mac OS X 13_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+  const baseHeaders = {
     Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     'Accept-Language': 'en-US,en;q=0.9',
   };
 
-  async function fetchOnce(method: 'HEAD' | 'GET'): Promise<Response> {
+  async function fetchOnce(method: 'HEAD' | 'GET', headers: Record<string, string>): Promise<Response> {
     const controller = new AbortController();
     const t = setTimeout(() => controller.abort(), timeoutMs);
     try {
@@ -170,38 +179,47 @@ async function checkOne(url: string, timeoutMs: number): Promise<number | string
     }
   }
 
-  try {
-    let resp = await fetchOnce('HEAD');
-    // Some servers reject HEAD or return wrong status for HEAD.
-    if (resp.status === 405 || resp.status === 501 || resp.status === 404) {
-      try {
-        const getResp = await fetchOnce('GET');
-        // Only override if GET reveals the page is actually live.
-        if (getResp.status < 400 || getResp.status === 401 || getResp.status === 403 || getResp.status === 429) {
-          resp = getResp;
-        } else if (resp.status === 405 || resp.status === 501) {
-          resp = getResp;
+  let last: number | string = 'ERR:fetch';
+  for (const ua of USER_AGENTS) {
+    const headers = { ...baseHeaders, 'User-Agent': ua };
+    try {
+      let resp = await fetchOnce('HEAD', headers);
+      // Some servers reject HEAD or return wrong status for HEAD. Retry with
+      // GET whenever HEAD looks failed — e.g. mindline.sg answers HEAD 400
+      // but GET 200 (2026-12-27). Only override when GET reveals the page is
+      // actually live or behind a soft wall; a GET 404 must not mask a HEAD 400.
+      if (resp.status >= 400) {
+        try {
+          const getResp = await fetchOnce('GET', headers);
+          if (isReachable(getResp.status)) {
+            resp = getResp;
+          }
+        } catch {
+          /* keep HEAD result */
         }
-      } catch {
-        /* keep HEAD result */
       }
-    }
-    return resp.status;
-  } catch (err) {
-    const e = err as { name?: string };
-    // Slow / flaky server → AbortError. Retry once with GET; servers
-    // sometimes stall on HEAD but stream a quick GET.
-    if (e.name === 'AbortError') {
-      try {
-        const resp = await fetchOnce('GET');
-        return resp.status;
-      } catch (err2) {
-        const e2 = err2 as { name?: string };
-        return `ERR:${e2.name ?? 'fetch'}`;
+      if (isReachable(resp.status)) return resp.status;
+      last = resp.status;
+    } catch (err) {
+      const e = err as { name?: string };
+      // Slow / flaky server → AbortError. Retry once with GET; servers
+      // sometimes stall on HEAD but stream a quick GET.
+      if (e.name === 'AbortError') {
+        try {
+          const resp = await fetchOnce('GET', headers);
+          if (isReachable(resp.status)) return resp.status;
+          last = resp.status;
+          continue;
+        } catch (err2) {
+          const e2 = err2 as { name?: string };
+          last = `ERR:${e2.name ?? 'fetch'}`;
+          continue;
+        }
       }
+      last = `ERR:${e.name ?? 'fetch'}`;
     }
-    return `ERR:${e.name ?? 'fetch'}`;
   }
+  return last;
 }
 
 /**

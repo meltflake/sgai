@@ -1620,10 +1620,9 @@ export const dimensions: Dimension[] = [
         nameEn: 'AI Tester Accreditation Programme (AI TAP)',
         value: '2026 年 10 月推出，首批 5 家认证测试机构',
         valueEn: 'Started in October 2026 with a first cohort of five accredited testers',
-        source: 'AI Verify Foundation（Allen & Gledhill 摘要）, 2026.10',
-        sourceEn: 'AI Verify Foundation (per Allen & Gledhill), 2026-10',
-        sourceUrl:
-          'https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives',
+        source: 'AI Verify Foundation, 2026.10',
+        sourceEn: 'AI Verify Foundation, 2026-10',
+        sourceUrl: 'https://aiverifyfoundation.sg/ai-assurance/accredited-testers/',
         asOfDate: '2026-10',
       },
       {

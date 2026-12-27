@@ -122,7 +122,7 @@ export const signals: Signal[] = [
     whyItMattersKo:
       '말레이시아 투자 개발청이 데이터 센터에 블랙리스트 기업 7곳과의 연계를 끊도록 명령했으나, 연루된 싱가포르 회사 Megaspeed에 대해 현지 규제 당국은 입장을 밝히지 않고 있습니다.',
     sourceUrl:
-      'https://www.channelnewsasia.com/asia/malaysia-data-centres-cut-links-us-blacklisted-firms-megaspeed-6577321',
+      'https://web.archive.org/web/20261126010011/https://www.channelnewsasia.com/asia/malaysia-data-centres-cut-links-us-blacklisted-firms-megaspeed-6577321',
     sourceName: 'CNA',
     topicIds: ['national-security', 'infrastructure-research', 'international'],
     addedAt: '2026-11-25',

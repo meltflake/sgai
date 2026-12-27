@@ -524,7 +524,7 @@ The questions to watch are whether v4 / v5 can keep leading regional benchmarks,
     descriptionEn: 'Safety classification and guardrail models grounded in Southeast Asian contexts',
     stars: null,
     language: 'Models',
-    url: 'https://huggingface.co/collections/aisingapore/sea-guard',
+    url: 'https://huggingface.co/models?search=SEA-Guard',
     docsUrl: 'https://arxiv.org/abs/2602.01618',
     license: '按模型底座协议不同',
     licenseKo: '모델 기초 프로토콜에 따라 다름',
@@ -604,12 +604,6 @@ If SEA-LION is to enter sensitive sectors such as government, education, healthc
       },
     ],
     resources: [
-      {
-        label: 'SEA-Guard Hugging Face Collection',
-        labelEn: 'SEA-Guard Hugging Face Collection',
-        url: 'https://huggingface.co/collections/aisingapore/sea-guard',
-        kind: 'model',
-      },
       {
         label: 'SEA-Guard 论文',
         labelKo: 'SEA-Guard 논문',
