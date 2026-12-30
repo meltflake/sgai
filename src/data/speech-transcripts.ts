@@ -37922,7 +37922,7 @@ export const speechTranscripts: Record<string, SpeechTranscript> = {
       `在数字企业蓝图下，政府提供“SMEs Go Digital”、CTO-as-a-Service平台及其“Go Digital Advisor”，并提供预先批准的数字工具。`,
       `自2016年起，TechSkills Accelerator（TeSA）提供实操培训，帮助非技术专业人员建立技术技能和AI应用能力。`,
       `SCCCI是新成立的网络韧性中心的创始成员之一，该中心将为中小企业提供一站式网络韧性服务；首批CRC Cyber Plus合作伙伴诊所在活动这两天期间举办。`,
-      `演讲提出中小企业数字化转型的两个步骤：从一个具体问题起步，再通过持续学习提升技能。`,
+      `演讲提出中小企业数字化转型的三个步骤：从具体问题起步、持续学习提升技能、坚持转型。`,
     ],
     tldrEn: [
       `SMEs form 99% of Singapore’s enterprises and employ over 70% of the workforce, and 95% have adopted at least one digital solution; AI usage tripled to about 15% between 2023 and 2024.`,
@@ -37930,7 +37930,7 @@ export const speechTranscripts: Record<string, SpeechTranscript> = {
       `Under the Digital Enterprise Blueprint, government offers SMEs “SMEs Go Digital”, the CTO-as-a-Service platform with a “Go Digital Advisor”, and pre-approved digital tools.`,
       `Since 2016, the TechSkills Accelerator (TeSA) has offered hands-on training to help non-tech professionals build technical skills and AI fluency.`,
       `SCCCI is a founding member of the new Cyber Resilience Centre, which will provide a one-stop shop for SMEs to strengthen cyber resilience, with inaugural CRC Cyber Plus Partner Clinics held over these two days.`,
-      `The speech sets out two steps for SME digital transformation: begin with one specific problem, then refine skills through continuous learning.`,
+      `The speech gives three steps for SME digital transformation: begin with one specific problem, refine skills through continuous learning, and persist.`,
     ],
     tldrJa: [
       `中小企業はシンガポールの企業の99%を占め、労働力の70%以上を雇用しています。95%が少なくとも1つのデジタルソリューションを導入しており、2023年から2024年の間にAIの利用は3倍の約15%に増えました。`,
@@ -37938,7 +37938,7 @@ export const speechTranscripts: Record<string, SpeechTranscript> = {
       `Digital Enterprise Blueprintの下で、政府は中小企業に対し、「SMEs Go Digital」、「Go Digital Advisor」を備えたCTO-as-a-Serviceプラットフォーム、そして事前承認済みのデジタルツールを提供しています。`,
       `2016年以来、TechSkills Accelerator（TeSA）は、技術職以外の専門家が技術スキルとAI活用力を身につけられるよう、実践型の研修を提供しています。`,
       `SCCCIは新設のCyber Resilience Centreの設立メンバーです。同センターは、中小企業がサイバーレジリエンスを強化するためのワンストップの窓口となります。今回の2日間には、CRC Cyber Plus Partner Clinicsの初回が開催されます。`,
-      `スピーチは、中小企業のデジタルトランスフォーメーションに向けた2つのステップを示しています。まず、1つの具体的な課題から始めます。次に、継続的な学習を通じてスキルを磨きます。`,
+      `スピーチは、中小企業のデジタルトランスフォーメーションに向けた3つのステップを示しています。具体的な課題から始め、継続的な学習でスキルを磨き、粘り強く続けることです。`,
     ],
     tldrKo: [
       `중소기업(SME)은 싱가포르 기업의 99%를 차지하며 전체 노동력의 70% 이상을 고용하고 있습니다. 또한 95%가 최소 하나 이상의 디지털 솔루션을 도입했으며, AI 사용률은 2023년과 2024년 사이에 약 15%로 세 배가 되었습니다.`,
@@ -37946,7 +37946,7 @@ export const speechTranscripts: Record<string, SpeechTranscript> = {
       `디지털 기업 청사진(Digital Enterprise Blueprint)에 따라 정부는 중소기업에 “SMEs Go Digital”, “Go Digital Advisor”를 갖춘 CTO-as-a-Service 플랫폼, 그리고 사전 승인된 디지털 도구를 제공합니다.`,
       `2016년부터 TechSkills Accelerator(TeSA)는 비기술 직군 전문가가 기술 역량과 AI 활용 능력을 기를 수 있도록 실습 중심 교육을 제공해 왔습니다.`,
       `SCCCI는 새로 설립된 Cyber Resilience Centre의 창립 회원입니다. 이 센터는 중소기업이 사이버 복원력을 강화할 수 있도록 원스톱 지원 창구를 제공할 예정입니다. 이번 이틀간 첫 CRC Cyber Plus Partner Clinics가 개최되었습니다.`,
-      `이 연설은 중소기업의 디지털 전환을 위한 두 가지 단계를 제시합니다. 먼저 하나의 구체적인 문제에서 출발하고, 그다음 지속적인 학습을 통해 역량을 다듬어 나가라는 것입니다.`,
+      `이 연설은 중소기업의 디지털 전환을 위한 세 가지 단계를 제시합니다. 하나의 구체적인 문제에서 출발하고, 지속적인 학습으로 역량을 다듬고, 끈기 있게 계속하는 것입니다.`,
     ],
     translatedAt: `2026-12-30`,
     translationSource: 'claude',
