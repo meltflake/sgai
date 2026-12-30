@@ -3180,4 +3180,23 @@ export const mddiSpeeches: MddiSpeech[] = [
     addedAt: '2026-12-23',
     ministry: 'PMO',
   },
+  {
+    titleEn: "GOH Address by MOS Jasmin Lau at Singapore Chinese Chamber of Commerce and Industry's Tech Symposium",
+    title: 'GOH 致辞：MOS 刘洁敏在新加坡中华总商会科技研讨会上的致辞',
+    titleJa: "Singapore Chinese Chamber of Commerce and Industry's Tech Symposiumにおける、MOS Jasmin LauによるGOH演説",
+    titleKo:
+      '싱가포르 중화상공회의소(Singapore Chinese Chamber of Commerce and Industry) 기술 심포지엄에서 재스민 라우 MOS(국무장관)의 GOH 주빈 연설',
+    speaker: 'Jasmin Lau',
+    speakerTitle: 'MDDI 兼教育部政务部长',
+    speakerTitleJa: 'MDDI・教育省政務次官',
+    speakerTitleEn: 'Minister of State, MDDI and MOE',
+    speakerTitleKo: 'MDDI·교육부 정무차관',
+    date: '2026-01-21',
+    url: 'https://www.mddi.gov.sg/newsroom/goh-address-by-mos-jasmin-lau-at-singapore-chinese-chamber-of-commerce-and-industry-s-tech-symposium/',
+    eventEn: "Singapore Chinese Chamber of Commerce and Industry's Tech Symposium",
+    event: '新加坡中华总商会科技研讨会',
+    eventJa: 'Singapore Chinese Chamber of Commerce and Industry の Tech Symposium',
+    eventKo: '싱가포르 중화상공회의소(Singapore Chinese Chamber of Commerce and Industry)의 Tech Symposium',
+    addedAt: '2026-12-30',
+  },
 ];
