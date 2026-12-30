@@ -8,6 +8,9 @@ Jasmin Lau 在 2026 年 1 月 21 日提出三个步骤。
 原文与本地全文均列出第三步 persist。
 修改前的断言确认摘要仍写 two steps，检查失败。
 
+同一条目的中文职务写成“政务次长”。
+Minister of State 的中文职务是“政务部长”，本次一并更正。
+
 来源：https://www.mddi.gov.sg/newsroom/goh-address-by-mos-jasmin-lau-at-singapore-chinese-chamber-of-commerce-and-industry-s-tech-symposium/
 
 ## 验证

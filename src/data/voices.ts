@@ -3187,7 +3187,7 @@ export const mddiSpeeches: MddiSpeech[] = [
     titleKo:
       '싱가포르 중화상공회의소(Singapore Chinese Chamber of Commerce and Industry) 기술 심포지엄에서 재스민 라우 MOS(국무장관)의 GOH 주빈 연설',
     speaker: 'Jasmin Lau',
-    speakerTitle: 'MDDI 兼教育部政务次长',
+    speakerTitle: 'MDDI 兼教育部政务部长',
     speakerTitleJa: 'MDDI・教育省政務次官',
     speakerTitleEn: 'Minister of State, MDDI and MOE',
     speakerTitleKo: 'MDDI·교육부 정무차관',
